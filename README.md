@@ -19,8 +19,8 @@ Copyright (c) 2026 1oT OÜ. Authored by Hampus Hellsberg.
 
 # UrdOS
 
-UrdOS is a SIM operating system written in C. It is a UICC with a USIM and an ISIM, an SGP.32 IoT eUICC with its
-IPAe, GlobalPlatform security domains, and a seam for a Java Card runtime. One core library runs in two
+UrdOS is a bare-metal, no-heap SIM operating system written in C. It is a UICC with a USIM and an ISIM, an SGP.32 IoT
+eUICC with its IPAe, GlobalPlatform security domains, and a seam for a Java Card runtime. One core library runs in two
 places: as a process on a workstation, a card behind a PC/SC virtual reader that unmodified tools and a modem can use,
 and as the card OS on a Raspberry Pi Pico 2. It is written from the specifications, with a test bench around it.
 
