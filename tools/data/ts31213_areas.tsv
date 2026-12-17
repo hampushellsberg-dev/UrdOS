@@ -1,0 +1,58 @@
+# 3GPP TS 31.213 V19 clause 5, read by tools/api_conformance.py: test area, title, group, its title, conformance requirements (CRRN), test cases
+5.2.2.1	Method getSecuredDataLength	5.2	Package uicc.usim.toolkit package	11	33
+5.2.2.2	Method getSecuredDataOffset	5.2	Package uicc.usim.toolkit package	10	24
+5.2.2.3	Method getShortMessageLength	5.2	Package uicc.usim.toolkit package	11	27
+5.2.2.4	Method getShortMessageOffset	5.2	Package uicc.usim.toolkit package	9	31
+5.2.2.5	Method getTPUDLOffset	5.2	Package uicc.usim.toolkit package	7	22
+5.2.2.6	Method getUserDataLength	5.2	Package uicc.usim.toolkit package	7	29
+5.2.2.7	Method getItemIdentifier	5.2	Package uicc.usim.toolkit package	4	7
+5.2.2.8	Method getChannelIdentifier	5.2	Package uicc.usim.toolkit package	4	7
+5.2.2.9	Method getChannelStatus	5.2	Package uicc.usim.toolkit package	4	10
+5.2.2.10	Method getSize	5.2	Package uicc.usim.toolkit package	1	3
+5.2.2.11	Method getTag	5.2	Package uicc.usim.toolkit package	1	3
+5.2.2.12	Method compareValue	5.2	Package uicc.usim.toolkit package	3	18
+5.2.2.13	Method copy	5.2	Package uicc.usim.toolkit package	2	16
+5.2.2.14	Method copyValue	5.2	Package uicc.usim.toolkit package	2	16
+5.2.2.15	Method findAndCompareValue(byte tag, byte[] compareBuffer, short	5.2	Package uicc.usim.toolkit package	6	17
+5.2.2.16	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset,	5.2	Package uicc.usim.toolkit package	6	26
+5.2.2.17	Method findAndCopyValue(byte tag, byte[] dstBuffer, short dstOffset)	5.2	Package uicc.usim.toolkit package	4	17
+5.2.2.18	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset,	5.2	Package uicc.usim.toolkit package	4	25
+5.2.2.19	Method findTLV	5.2	Package uicc.usim.toolkit package	5	13
+5.2.2.20	Method getCapacity	5.2	Package uicc.usim.toolkit package	1	1
+5.2.2.21	Method getLength	5.2	Package uicc.usim.toolkit package	1	4
+5.2.2.22	Method getValueByte	5.2	Package uicc.usim.toolkit package	1	8
+5.2.2.23	Method getValueLength	5.2	Package uicc.usim.toolkit package	1	4
+5.2.2.24	Method getValueShort	5.2	Package uicc.usim.toolkit package	1	8
+5.2.4.1	Method getTheHandler	5.2	Package uicc.usim.toolkit package	2	3
+5.2.5.1	Method clearEvent	5.2	Package uicc.usim.toolkit package	4	2
+5.2.5.2	Method isEventSet	5.2	Package uicc.usim.toolkit package	2	2
+5.2.5.3	Method setEvent	5.2	Package uicc.usim.toolkit package	2	6
+5.2.5.4	Method setEventList	5.2	Package uicc.usim.toolkit package	2	7
+5.3.1.1	ProactiveHandler	5.3	(U)SAT Framework	4	19
+5.3.1.2	ProactiveResponseHandler	5.3	(U)SAT Framework	2	20
+5.3.1.3	EnvelopeHandler	5.3	(U)SAT Framework	2	10
+5.3.1.4	EnvelopeResponseHandler	5.3	(U)SAT Framework	2	11
+5.3.1.5	USATEnvelopeHandler	5.3	(U)SAT Framework	2	10
+5.3.1.6	Applet triggering with ongoing proactive session	5.3	(U)SAT Framework	3	10
+5.3.2.1	ProactiveResponseHandler	5.3	(U)SAT Framework	1	1
+5.3.2.2	EnvelopeHandler	5.3	(U)SAT Framework	2	10
+5.3.2.3	USATEnvelopeHandler	5.3	(U)SAT Framework	6	16
+5.3.3.1	General Behaviour	5.3	(U)SAT Framework	3	5
+5.3.3.2	Interaction with Multiple Triggering	5.3	(U)SAT Framework	1	5
+5.3.4.1	EVENT_FORMATTED_SMS_PP_ENV	5.3	(U)SAT Framework	2	2
+5.3.4.2	EVENT_UNFORMATTED_SMS_PP_ENV	5.3	(U)SAT Framework	2	2
+5.3.4.3	EVENT_FORMATTED_SMS_PP_UPD	5.3	(U)SAT Framework	2	2
+5.3.4.4	EVENT_UNFORMATTED_SMS_PP_UPD	5.3	(U)SAT Framework	2	2
+5.3.4.5	EVENT_FORMATTED_SMS_CB	5.3	(U)SAT Framework	2	2
+5.3.4.6	EVENT_UNFORMATTED_SMS_CB	5.3	(U)SAT Framework	2	0
+5.3.5.1	EVENT_MO_SHORT_MESSAGE_CONTROL_BY_SIM	5.3	(U)SAT Framework	1	2
+5.3.6.1	Minimum security level	5.3	(U)SAT Framework	5	4
+5.3.6.2	TAR	5.3	(U)SAT Framework	5	10
+5.3.6.3	Access domain	5.3	(U)SAT Framework	6	3
+5.3.7.1	A handler is a temporary JCRE Entry Point object	5.3	(U)SAT Framework	1	2
+5.3.8.1	Input data	5.3	(U)SAT Framework	5	12
+5.3.8.2	Output data	5.3	(U)SAT Framework	1	8
+5.3.9.1	Concatenation processing	5.3	(U)SAT Framework	5	0
+5.3.10.1	Multiple message reassembling	5.3	(U)SAT Framework	3	0
+5.4.1.1	Method getInstance (byte, boolean)	5.4	Package uicc.usim.gba_u package	0	0
+5.4.2.1	Method doFinal(byte[] inBuff, short inOffset, short inLength, byte[] outBuff,	5.4	Package uicc.usim.gba_u package	4	8

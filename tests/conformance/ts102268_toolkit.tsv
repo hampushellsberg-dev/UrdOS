@@ -1,0 +1,229 @@
+# TS 102 268 v7.3 clauses 5.2 (uicc.toolkit) and 5.5 (the CAT runtime): the test areas of its contents pages (pages 3 to 26), one row each,
+# with what of UrdOS reaches the API or behaviour the area tests. The areas' test procedures (their applets are
+# Annex D's sources, not in the library as code) are not transcribed step by step: verdict 'not run' for every row; 'reached' names
+# the project's own test that runs the method or behaviour (TS 102 241 v18.1 Annex A as the expected answer).
+# Where an applet runtime reaches a row, 'reached by' says 'applet runtime': the one in subprojects/urdos-rt, which
+# carries the toolkit and the other uicc.toolkit classes and tests them by requirement.
+clause	title	page	verdict	reached by
+5.2.2.1	Method getItemIdentifier	124	not run	applet runtime
+5.2.2.2	Method getLength	125	not run	applet runtime
+5.2.2.3	Method copy	126	not run	applet runtime
+5.2.2.4	Method findTLV	128	not run	applet runtime
+5.2.2.5	Method getValueLength	130	not run	applet runtime
+5.2.2.6	Method getValueByte	131	not run	applet runtime
+5.2.2.7	Method copyValue	132	not run	applet runtime
+5.2.2.8	Method compareValue	135	not run	applet runtime
+5.2.2.9	Method findAndCopyValue(byte tag, byte[] dstBuffer, short dstOffset)	137	not run	applet runtime
+5.2.2.10	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset, byte[] dstBuffer, short	0	not run	applet runtime
+5.2.2.11	Method findAndCompareValue(byte tag, byte[] compareBuffer, short compareOffset)	143	not run	applet runtime
+5.2.2.12	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset, byte[]	0	not run	applet runtime
+5.2.2.13	Method getCapacity	149	not run	applet runtime
+5.2.2.14	Method getChannelIdentifier	150	not run	applet runtime
+5.2.2.15	Method getChannelStatus	152	not run	applet runtime
+5.2.2.16	Method getValueShort	154	not run	applet runtime
+5.2.2.17	Method getSize	155	not run	applet runtime
+5.2.2.18	Method getTag	156	not run	applet runtime
+5.2.3.1	Method post	157	not run	applet runtime
+5.2.3.2	Method postAsBERTLV	159	not run	applet runtime
+5.2.3.3	Method getLength	161	not run	applet runtime
+5.2.3.4	Method copy	162	not run	applet runtime
+5.2.3.5	Method findTLV	164	not run	applet runtime
+5.2.3.6	Method getValueLength	166	not run	applet runtime
+5.2.3.7	Method getValueByte	167	not run	applet runtime
+5.2.3.8	Method copyValue	169	not run	applet runtime
+5.2.3.9	Method compareValue	171	not run	applet runtime
+5.2.3.10	Method findAndCopyValue(byte tag, byte[] dstBuffer, short valueOffset)	175	not run	applet runtime
+5.2.3.11	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset, byte[] dstBuffer, short	0	not run	applet runtime
+5.2.3.12	Method findAndCompareValue(byte tag, byte[] compareBuffer, short compareOffset)	181	not run	applet runtime
+5.2.3.13	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset, byte[]	0	not run	applet runtime
+5.2.3.14	Method appendArray	188	not run	applet runtime
+5.2.3.15	Method appendTLV(byte tag, byte value)	190	not run	applet runtime
+5.2.3.16	Method appendTLV(byte tag, byte value1, byte value2)	191	not run	applet runtime
+5.2.3.17	Method appendTLV(byte tag, byte[ ] value, short valueoffset, short valuelength)	193	not run	applet runtime
+5.2.3.18	Method appendTLV(byte tag, byte value1, byte[ ] value2, short value2offset, short value2length) .. 195	0	not run	applet runtime
+5.2.3.19	Method clear	198	not run	applet runtime
+5.2.3.20	Method getCapacity	199	not run	applet runtime
+5.2.3.21	Method getValueShort	200	not run	applet runtime
+5.2.3.22	Method appendTLV(byte tag, byte value1, short value2)	201	not run	applet runtime
+5.2.3.23	Method appendTLV(byte tag, short value)	203	not run	applet runtime
+5.2.3.24	Method appendTLV(byte tag, short value1, short value2)	204	not run	applet runtime
+5.2.3.25	Method appendTLV(byte tag, byte[] value1, short value1Offset, short value1Length, byte[]	0	not run	applet runtime
+5.2.4.1	Method init	210	not run	applet runtime
+5.2.4.2	Method initDisplayText	211	not run	applet runtime
+5.2.4.3	Method initGetInkey	215	not run	applet runtime
+5.2.4.4	Method initGetInput	218	not run	applet runtime
+5.2.4.5	Method send	222	not run	applet runtime
+5.2.4.6	Method getLength	224	not run	applet runtime
+5.2.4.7	Method copy	225	not run	applet runtime
+5.2.4.8	Method findTLV	227	not run	applet runtime
+5.2.4.9	Method getValueLength	229	not run	applet runtime
+5.2.4.10	Method getValueByte	230	not run	applet runtime
+5.2.4.11	Method copyValue	232	not run	applet runtime
+5.2.4.12	Method compareValue	234	not run	applet runtime
+5.2.4.13	Method findAndCopyValue(byte tag, byte[] dstBuffer, short valueOffset)	237	not run	applet runtime
+5.2.4.14	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset, byte[] dstBuffer, short	0	not run	applet runtime
+5.2.4.15	Method findAndCompareValue(byte tag, byte[] compareBuffer, short compareOffset)	243	not run	applet runtime
+5.2.4.16	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset, byte[]	0	not run	applet runtime
+5.2.4.17	Method appendArray	250	not run	applet runtime
+5.2.4.18	Method appendTLV(byte tag, byte value)	252	not run	applet runtime
+5.2.4.19	Method appendTLV(byte tag, byte value1, byte value2)	254	not run	applet runtime
+5.2.4.20	Method appendTLV(byte tag, byte[ ] value, short valueoffset, short valuelength)	255	not run	applet runtime
+5.2.4.21	Method appendTLV(byte tag, byte value1, byte[ ] value2, short value2offset, short value2length) .. 258	0	not run	applet runtime
+5.2.4.22	Method clear	261	not run	applet runtime
+5.2.4.23	Method getCapacity	262	not run	applet runtime
+5.2.4.24	Method initCloseChannel	263	not run	applet runtime
+5.2.4.25	Method getValueShort	265	not run	applet runtime
+5.2.4.26	Method appendTLV(byte tag, byte value1, short value2)	266	not run	applet runtime
+5.2.4.27	Method appendTLV(byte tag, short value)	268	not run	applet runtime
+5.2.4.28	Method appendTLV(byte tag, short value1, short value2)	270	not run	applet runtime
+5.2.4.29	Method appendTLV(byte tag, byte[] value1, short value1Offset, short value1Length, byte[]	0	not run	applet runtime
+5.2.4.30	Method initMoreTime	275	not run	applet runtime
+5.2.5.1	Method copyAdditionalInformation	276	not run	applet runtime
+5.2.5.2	Method copyTextString	280	not run	applet runtime
+5.2.5.3	Method getAdditionalInformationLength	284	not run	applet runtime
+5.2.5.4	Method getGeneralResult	286	not run	applet runtime
+5.2.5.5	Method getItemIdentifier	288	not run	applet runtime
+5.2.5.6	Method getTextStringCodingScheme	290	not run	applet runtime
+5.2.5.7	Method GetTextStringLength	292	not run	applet runtime
+5.2.5.8	Method getLength	294	not run	applet runtime
+5.2.5.9	Method copy	295	not run	applet runtime
+5.2.5.10	Method findTLV	297	not run	applet runtime
+5.2.5.11	Method getValueLength	299	not run	applet runtime
+5.2.5.12	Method getValueByte	300	not run	applet runtime
+5.2.5.13	Method copyValue	302	not run	applet runtime
+5.2.5.14	Method compareValue	304	not run	applet runtime
+5.2.5.15	Method findAndCopyValue(byte tag, byte[] dstBuffer, short valueOffset)	307	not run	applet runtime
+5.2.5.16	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset, byte[] dstBuffer, short	0	not run	applet runtime
+5.2.5.17	Method findAndCompareValue(byte tag, byte[] compareBuffer, short compareOffset)	313	not run	applet runtime
+5.2.5.18	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset, byte[]	0	not run	applet runtime
+5.2.5.19	Method getCapacity	320	not run	applet runtime
+5.2.5.20	Method getChannelIdentifier	321	not run	applet runtime
+5.2.5.21	Method copyChannelData	323	not run	applet runtime
+5.2.5.22	Method getValueShort	326	not run	applet runtime
+5.2.5.23	Method getChannelStatus	327	not run	applet runtime
+5.2.6.1	Constants	330	not run	applet runtime
+5.2.7.1	Method processToolkit	331	not run	applet runtime
+5.2.8.1	Method allocateTimer	331	not run	applet runtime
+5.2.8.2	Method changeMenuEntry	333	not run	applet runtime
+5.2.8.3	Method clearEvent	340	not run	applet runtime
+5.2.8.4	Method disableMenuEntry	342	not run	applet runtime
+5.2.8.5	Method enableMenuEntry	344	not run	applet runtime
+5.2.8.6	Method getPollInterval	346	not run	applet runtime
+5.2.8.7	Method initMenuEntry	347	not run	applet runtime
+5.2.8.8	Method isEventSet	352	not run	applet runtime
+5.2.8.9	Method releaseTimer	355	not run	applet runtime
+5.2.8.10	Method requestPollInterval	356	not run	applet runtime
+5.2.8.11	Method setEvent	358	not run	applet runtime
+5.2.8.12	Method setEventList	361	not run	applet runtime
+5.2.8.13	Method allocateServiceIdentifier	365	not run	applet runtime
+5.2.8.14	Method releaseServiceIdentifier	368	not run	applet runtime
+5.2.8.15	Method registerFileEvent(short event, byte[] baFileList, short sOffset1, short sLength1, byte[]	0	not run	applet runtime
+5.2.8.16	Method registerFileEvent(short event, FileView aFileView)	376	not run	applet runtime
+5.2.8.17	Method deregisterFileEvent(short event, byte[] baFileList, short sOffset1, short sLength1, byte[]	0	not run	applet runtime
+5.2.8.18	Method deregisterFileEvent(short event, FileView aFileView)	386	not run	applet runtime
+5.2.8.19	Method setMenuEntryTextAttribute	391	not run	applet runtime
+5.2.10.1	Method setTag	393	not run	applet runtime
+5.2.10.2	Method getTag	394	not run	applet runtime
+5.2.10.3	Method getSize	395	not run	applet runtime
+5.2.10.4	Method getLength	396	not run	applet runtime
+5.2.10.5	Method copy	397	not run	applet runtime
+5.2.10.6	Method findTLV	399	not run	applet runtime
+5.2.10.7	Method getValueLength	401	not run	applet runtime
+5.2.10.8	Method getValueByte	402	not run	applet runtime
+5.2.10.9	Method copyValue	403	not run	applet runtime
+5.2.10.10	Method compareValue	406	not run	applet runtime
+5.2.10.11	Method findAndCopyValue(byte tag, byte[] dstBuffer, short valueOffset)	409	not run	applet runtime
+5.2.10.12	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset, byte[] dstBuffer, short	0	not run	applet runtime
+5.2.10.13	Method findAndCompareValue(byte tag, byte[] compareBuffer, short compareOffset)	415	not run	applet runtime
+5.2.10.14	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset, byte[]	0	not run	applet runtime
+5.2.10.15	Method getCapacity	422	not run	applet runtime
+5.2.10.16	Method getValueShort	423	not run	applet runtime
+5.2.10.17	Method appendArray	425	not run	applet runtime
+5.2.10.18	Method appendTLV(byte tag, byte value)	427	not run	applet runtime
+5.2.10.19	Method appendTLV(byte tag, byte value1, byte value2)	428	not run	applet runtime
+5.2.10.20	Method appendTLV(byte tag, byte[ ] value, short valueoffset, short valuelength)	430	not run	applet runtime
+5.2.10.21	Method appendTLV(byte tag, byte value1, byte[ ] value2, short value2offset, short value2length) .. 433	0	not run	applet runtime
+5.2.10.22	Method appendTLV(byte tag, byte value1, short value2)	436	not run	applet runtime
+5.2.10.23	Method appendTLV(byte tag, short value)	438	not run	applet runtime
+5.2.10.24	Method appendTLV(byte tag, short value1, short value2)	439	not run	applet runtime
+5.2.10.25	Method appendTLV(byte tag, byte[] value1, short value1Offset, short value1Length, byte[]	0	not run	applet runtime
+5.2.10.26	Method clear	445	not run	applet runtime
+5.2.12.1	Method getTheHandler	446	not run	applet runtime
+5.2.13.1	Method getTheHandler	447	not run	applet runtime
+5.2.14.1	Method getTheHandler	448	not run	applet runtime
+5.2.15.1	Method getTheHandler	449	not run	applet runtime
+5.2.16.1	Method check(byte index)	450	not run	applet runtime
+5.2.16.2	Method check(byte [] mask, short offset, short length)	451	not run	applet runtime
+5.2.16.3	Method check(short index)	453	not run	applet runtime
+5.2.16.4	Method getValue(short indexMSB, short indexLSB)	454	not run	applet runtime
+5.2.16.5	Method copy(short startOffset, byte[] dstBuffer, short dstOffset, short dstLength)	456	not run	applet runtime
+5.2.17.1	Method getEntry	458	not run	applet runtime
+5.2.17.2	Method isPrioritizedProactiveHandlerAvailableEventSet	459	not run	applet runtime
+5.2.18.1	ToolkitException Constructor	460	not run	applet runtime
+5.2.18.2	Method throwIt	461	not run	applet runtime
+5.2.18.3	Reason Codes	462	not run	applet runtime
+5.5.1.1	Minimum Handler Availability: ProactiveHandler	540	not run	tests/test_cat_runtime.c test_table_2; applet runtime
+5.5.1.2	Minimum Handler Availability: ProactiveResponseHandler	556	not run	tests/test_cat_runtime.c test_table_2; applet runtime
+5.5.1.3	Minimum Handler Availability: EnvelopeHandler	576	not run	tests/test_cat_runtime.c test_table_2; applet runtime
+5.5.1.4	Minimum Handler Availability: EnvelopeResponseHandler	584	not run	tests/test_cat_runtime.c test_table_2; applet runtime
+5.5.2.1	Handler Integrity: ProactiveHandler	593	not run	applet runtime
+5.5.2.2	Handler Integrity: ProactiveResponseHandler	595	not run	applet runtime
+5.5.2.3	Handler Integrity: EnvelopeHandler	597	not run	applet runtime
+5.5.2.4	Handler Integrity: EnvelopeResponseHandler	613	not run	applet runtime
+5.5.3.1	Applet Triggering: General behaviour	614	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.2	Applet Triggering: EVENT_PROFILE_DOWNLOAD	615	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.3	Applet Triggering: EVENT_MENU_SELECTION	617	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.4	Applet Triggering: EVENT_MENU_SELECTION_HELP_REQUEST	619	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.5	Applet Triggering: EVENT_CALL_CONTROL_BY_NAA	622	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.6	Applet Triggering: EVENT_TIMER_EXPIRATION	623	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.7	Applet Triggering: EVENT_EVENT_DOWNLOAD_MT_CALL	624	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.8	Applet Triggering: EVENT_EVENT_DOWNLOAD_CALL_CONNECTED	626	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.9	Applet Triggering: EVENT_EVENT_DOWNLOAD_CALL_DISCONNECTED	627	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.10	Applet Triggering: EVENT_EVENT_DOWNLOAD_LOCATION_STATUS	629	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.11	Applet Triggering: EVENT_EVENT_DOWNLOAD_USER_ACTIVITY	630	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.12	Applet Triggering: EVENT_EVENT_DOWNLOAD_IDLE_SCREEN_AVAILABLE	631	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.13	Applet Triggering: EVENT_EVENT_DOWNLOAD_CARD_READER_STATUS	633	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.14	Applet Triggering: EVENT_UNRECOGNIZED_ENVELOPE	634	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.15	Applet Triggering: EVENT_STATUS_COMMAND	635	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.16	Applet Triggering: EVENT_EVENT_DOWNLOAD_LANGUAGE_SELECTION	637	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.17	Applet Triggering: EVENT_EVENT_DOWNLOAD_BROWSER_TERMINATION	639	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.18	Applet Triggering: EVENT_FIRST_COMMAND_AFTER_ATR	640	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.19	Applet Triggering: EVENT_EVENT_DOWNLOAD_DATA_AVAILABLE	642	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.20	Applet Triggering: EVENT_EVENT_DOWNLOAD_CHANNEL_STATUS	645	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.21	Applet Triggering: EVENT_EVENT_DOWNLOAD_ACCESS_TECHNOLOGY_CHANGE	648	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.22	Applet Triggering: EVENT_EVENT_DOWNLOAD_DISPLAY_PARAMETERS_CHANGED	649	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.23	Applet Triggering: EVENT_EVENT_DOWNLOAD_LOCAL_CONNECTION	651	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.24	Applet Triggering: EVENT_APPLICATION_DESELECT	654	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.25	Applet Triggering: EVENT_PROACTIVE_HANDLER_AVAILABLE	655	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.26	Applet Triggering: EVENT_EVENT_DOWNLOAD_NETWORK_SEARCH_MODE_CHANGE	658	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.27	Applet Triggering: EVENT_EVENT_DOWNLOAD_BROWSING_STATUS	659	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.3.28	Applet Triggering: EVENT_EXTERNAL_FILE_UPDATE	661	not run	tests/test_cat_runtime.c test_table_1, test_priority
+5.5.4.1	Proactive Command Sending by the CAT Runtime Environment: System Proactive Commands	663	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.4.2	Proactive Command Sending by the CAT Runtime Environment: Interaction with GSM commands	669	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.4.3	Proactive Command Sending by the CAT Runtime Environment: Proactive Command Control	671	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.5.1	Exception Handling: General Behaviour	674	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.5.2	Exception Handling: Interaction with Multiple Triggering	675	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.6.1	Envelope Response Posting: General Behaviour	677	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.6.2	Envelope Response Posting: EVENT_CALL_CONTROL_BY_NAA	678	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.6.3	Envelope Response Posting: EVENT_UNRECOGNIZED_ENVELOPE	679	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.7.1	Toolkit Installation: General Behaviour	680	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.7.2	Toolkit Installation: Timers Allocation	681	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.7.3	Toolkit Installation: Item Identifier	683	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.7.4	Toolkit Installation: Item Position	685	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.7.5	Toolkit Installation: Maximum Text Length for a menu entry	689	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.7.6	Toolkit Installation: Maximum number of menu entries	691	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.7.7	Toolkit Installation: Access Domain	692	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.7.8	Toolkit Installation: Priority Level	704	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.7.9	Toolkit Installation: Channel Allocation	707	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.7.10	Toolkit Installation: Minimum Security Level	709	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.7.11	Toolkit Installation: TAR Value(s) of the Toolkit Application instance	710	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.7.12	Toolkit Installation: Services Allocation	711	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.8.1	UICC File Access: FileView	712	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.8.2	UICC File Access: File Access	716	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.9.1	Other parts transferred to framework from API: A handler is a temporary JCRE Entry Point object	717	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.9.2	Other parts transferred to framework from API: Transaction	718	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.9.3	Other parts transferred to framework from API: Timer Id between Applets	719	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.10.1	Registration: Event registration	720	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.11.1	UICC Toolkit Applet: Data and function sharing	722	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.11.2	UICC Toolkit Applet: Package deletion	723	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own
+5.5.11.3	UICC Toolkit Applet: Applet deletion	725	not run	tests/test_cat_runtime.c (the runtime's rule), no applet of the area's own

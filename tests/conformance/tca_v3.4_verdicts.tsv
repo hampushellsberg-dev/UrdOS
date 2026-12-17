@@ -1,0 +1,125 @@
+# TCA test specification v3.4: the verdict of each test case and package version that applies now: case, version, the offline count line (tests/test_tca_cases.py runs it), the RSP count line (tools/tca_run.py on the flash of the Local SM-DP+ shell's download, with clause 6.6.2's post-conditions), the installation result. Written by tests/test_tca_cases.py --write.
+8.2.1.2	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 5 identification 512 offset 20;not installed;
+8.2.1.4	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 5 identification 131 offset 0;not installed;
+8.2.2.1	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 10 offset 45;not installed;
+8.2.2.5	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	with its metadata, from 8.2.2.5-v3-metadata.run2.txt
+8.2.3.1	v3	13 held, 0 failed, 0 waiting	14 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.2	v3	13 held, 0 failed, 0 waiting	14 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.3	v3	13 held, 0 failed, 0 waiting	14 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.4	v3	13 held, 0 failed, 0 waiting	14 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.9	v3	8 held, 0 failed, 0 waiting	not run	-
+8.2.3.11	v3	17 held, 0 failed, 0 waiting	18 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.12	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.13	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.14	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 10 offset 43;not installed;
+8.2.3.15	v3	6 held, 0 failed, 0 waiting	7 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.16	v3	6 held, 0 failed, 0 waiting	7 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.17	v3	5 held, 0 failed, 2 waiting	not run	-
+8.2.3.19	v3	4 held, 0 failed, 0 waiting	5 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.20	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.22	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.23	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.24	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.25	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.26	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.28	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.29	v3	9 held, 0 failed, 0 waiting	10 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.30	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.32	v3	9 held, 0 failed, 0 waiting	10 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.33	v3	9 held, 0 failed, 0 waiting	10 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.34	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.36	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.37	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.38	v3	9 held, 0 failed, 0 waiting	10 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.39	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.40	v3	4 held, 0 failed, 0 waiting	not run	-
+8.2.4.1	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.4.2	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.4.3	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.4.4	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.4.6	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.4.8	v3	23 held, 0 failed, 1 waiting, 2 skipped	25 held, 0 failed, 0 waiting, 2 skipped	status 0;installed;
+8.2.4.9	v3	9 held, 0 failed, 0 waiting	10 held, 0 failed, 0 waiting	status 0;installed;
+8.2.4.10	v3	9 held, 0 failed, 0 waiting	10 held, 0 failed, 0 waiting	status 0;installed;
+8.2.4.11	v3	15 held, 0 failed, 0 waiting	16 held, 0 failed, 0 waiting	status 0;installed;
+8.2.4.12	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.4.16	v3	15 held, 0 failed, 0 waiting	16 held, 0 failed, 0 waiting	status 0;installed;
+8.2.4.17	v3	12 held, 0 failed, 0 waiting	13 held, 0 failed, 0 waiting	status 0;installed;
+8.2.4.18	v3	19 held, 0 failed, 0 waiting	20 held, 0 failed, 0 waiting	status 0;installed;
+8.2.4.21	v3	4 held, 0 failed, 13 waiting	not run	-
+8.2.4.22	v3	4 held, 0 failed, 13 waiting	not run	-
+8.2.5.1	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.5.2	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.5.3	v3	26 held, 0 failed, 0 waiting	27 held, 0 failed, 0 waiting	status 0;installed;
+8.2.5.4	v3	15 held, 0 failed, 0 waiting	16 held, 0 failed, 0 waiting	status 0;installed;
+8.2.5.5	v3	16 held, 0 failed, 0 waiting	17 held, 0 failed, 0 waiting	status 0;installed;
+8.2.5.6	v3	12 held, 0 failed, 0 waiting	13 held, 0 failed, 0 waiting	status 0;installed;
+8.2.5.7	v3	13 held, 0 failed, 0 waiting	14 held, 0 failed, 0 waiting	status 0;installed;
+8.2.5.8	v3	12 held, 0 failed, 0 waiting	13 held, 0 failed, 0 waiting	status 0;installed;
+8.2.5.9	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 11 identification 82 offset 0;not installed;
+8.2.5.10	v3	20 held, 0 failed, 0 waiting	21 held, 0 failed, 0 waiting	status 0;installed;
+8.2.5.11	v3	19 held, 0 failed, 0 waiting	20 held, 0 failed, 0 waiting	status 0;installed;
+8.2.5.12	v3	20 held, 0 failed, 0 waiting	not run	-
+8.2.5.13	v3	20 held, 0 failed, 0 waiting	not run	-
+8.2.5.14	v3	18 held, 0 failed, 0 waiting	not run	-
+8.2.5.15	v3	14 held, 0 failed, 0 waiting	not run	-
+8.2.6.1	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.6.2	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.6.3	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 10 identification 103 offset 119;not installed;
+8.2.6.4	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.6.8	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.6.9	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.6.10	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 10 identification 107 offset 214;not installed;
+8.2.6.12	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.6.13	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.6.17	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.6.18	v3	9 held, 0 failed, 0 waiting	10 held, 0 failed, 0 waiting	status 0;installed;
+8.2.8.1	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.8.2	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.8.3	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.8.4	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.9.2	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 1 identification 152 offset 2;not installed;
+8.2.9.3	v3	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 1 identification 151 offset 2;status 0;installed;
+8.2.11.1	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 31 offset 2;not installed;
+8.2.11.2	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 9 offset 45;not installed;
+8.2.11.3	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 9 offset 45;not installed;
+8.2.11.4	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 6 identification 245 offset 92;not installed;
+8.2.11.12	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 9 identification 2110 offset 12;not installed;
+8.2.11.13	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 9 identification 2111 offset 10;not installed;
+8.2.11.14	v3	3 held, 0 failed, 0 waiting	4 held, 0 failed, 0 waiting	status 9 identification 5131 offset 11;not installed;
+8.2.11.15	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 9 identification 532 offset 8;status 0;installed;
+8.2.12.1	v3	8 held, 0 failed, 0 waiting	9 held, 0 failed, 0 waiting	status 0;installed;
+8.2.12.2	v3	8 held, 0 failed, 0 waiting	9 held, 0 failed, 0 waiting	status 0;installed;
+8.2.12.3	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.12.4	v3	8 held, 0 failed, 0 waiting	9 held, 0 failed, 0 waiting	status 0;installed;
+8.2.12.5	v3	8 held, 0 failed, 0 waiting	9 held, 0 failed, 0 waiting	status 0;installed;
+8.2.12.6	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.12.7	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.12.8	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.12.9	v3	7 held, 0 failed, 0 waiting	8 held, 0 failed, 0 waiting	status 0;installed;
+8.2.13.1	v3	9 held, 0 failed, 0 waiting	not run	-
+8.2.13.2	v3	9 held, 0 failed, 0 waiting	not run	-
+8.2.13.4	v3	8 held, 0 failed, 3 waiting	not run	-
+8.2.13.5	v3	11 held, 0 failed, 0 waiting	not run	-
+8.2.13.6	v3	3 held, 0 failed, 4 waiting	not run	-
+8.2.13.7	v3	3 held, 0 failed, 4 waiting	not run	-
+8.2.13.8	v3	3 held, 0 failed, 4 waiting	not run	-
+8.2.13.9	v3	3 held, 0 failed, 4 waiting	not run	-
+8.2.3.2	v2	13 held, 0 failed, 0 waiting	14 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.3	v2	13 held, 0 failed, 0 waiting	14 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.4	v2	13 held, 0 failed, 0 waiting	14 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.11	v2	17 held, 0 failed, 0 waiting	18 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.12	v2	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.13	v2	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.19	v2	4 held, 0 failed, 0 waiting	5 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.20	v2	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.27	v2	5 held, 0 failed, 0 waiting	6 held, 0 failed, 0 waiting	status 0;installed;
+8.2.3.31	v2	15 held, 0 failed, 0 waiting	not run	-
+8.2.3.31	v3	15 held, 0 failed, 0 waiting	not run	-
+8.2.11.11	v3	4 held, 0 failed, 1 waiting	not run	-
+8.2.12.10	v3	8 held, 0 failed, 0 waiting	not run	-
+8.2.12.11	v3	8 held, 0 failed, 0 waiting	not run	-
+8.2.12.12	v3	7 held, 0 failed, 0 waiting	not run	-
+8.2.12.13	v3	8 held, 0 failed, 0 waiting	not run	-
+8.2.12.14	v3	8 held, 0 failed, 0 waiting	not run	-
+8.2.12.15	v3	7 held, 0 failed, 0 waiting	not run	-

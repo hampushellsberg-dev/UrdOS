@@ -1,0 +1,11 @@
+# GSMA SGP.32 v1.3 clause 3.4.2 Disable Profile (Figure 14): the
+# PSMO disable, with ESep Disable (clause 5.13.2). Pages 76 to 78.
+step	actor	receives	checks	produces	results	page	verdict	code	test
+start	ISD-R	LoadEuiccPackage with a disable (iccid)	the eIM signature, the EID and the replay counter (clause 3.3.1)	-	-	p077	card	core/src/eim_package.c:423 (checks)	sgp33 4.2.32.2.2 #01
+-	ISD-R	a disable after a disable or an enable in the package	"If a Disable or an Enable command has already been processed in this eUICC Package ... a failure"	PSMO result	disableProfileResult=undefinedError(127)	p077	card	core/src/psmo.c:484-488 (URDOS_EIM_DISABLE_UNDEFINED_ERROR)	tests/test_psmo.c:test_disable
+-	ISD-R	a disable while CAT is busy	SGP.22 v2.7 clause 5.7.17	PSMO result	disableProfileResult=catBusy(5)	p077	card	core/src/psmo.c:490-491 (URDOS_EIM_DISABLE_CAT_BUSY)	tests/test_psmo.c:test_disable
+1	ISD-R	iccid	the target Profile found	PSMO result	disableProfileResult=iccidOrAidNotFound(1)	p078	card	core/src/psmo.c:493-495 (URDOS_EIM_DISABLE_ICCID_OR_AID_NOT_FOUND)	sgp33 4.2.32.2.2 #02; tests/test_psmo.c:test_disable
+2	ISD-R	the target's state	"If the target Profile is not in Enabled state"	PSMO result	disableProfileResult=profileNotInEnabledState(2)	p078	card	core/src/psmo.c:496-502 (URDOS_EIM_DISABLE_PROFILE_NOT_IN_ENABLED_STATE)	sgp33 4.2.32.2.2 #03; tests/test_psmo.c:test_disable
+2	ISD-R	the target's PPR1	SGP.22 v2.7 clause 5.7.17 (ESep 5.13.2)	PSMO result	disableProfileResult=disallowedByPolicy(3)	p078	card	core/src/psmo.c:511-513 (URDOS_EIM_DISABLE_DISALLOWED_BY_POLICY)	tests/test_psmo.c:test_disable
+3	ISD-R	-	-	the target marked "to be disabled" (a Test Profile gives way to the Operational Profile enabled before it, SGP.22 v2.7 clause 5.7.17)	disableProfileResult=undefinedError(127) when the state cannot be written	p078	card	core/src/psmo.c:515-529 (URDOS_EIM_DISABLE_OK)	sgp33 4.2.32.2.1 #01,#02,#03; tests/test_psmo.c:test_scenarios
+4	ISD-R	-	-	the PSMO result in the eUICC Package Result	disableProfileResult=ok(0)	p078	card	core/src/psmo.c:321-327 (answer)	sgp33 4.2.32.2.1 #01

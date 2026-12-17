@@ -1,0 +1,18 @@
+# TS 102 223 v18.3 clause 8.12.11, read by tools/cat_tables.py: the additional information of the general result '3A' (any other value the UICC reads as '00'), its meaning.
+00	No specific cause can be given
+01	No channel available
+02	Channel closed
+03	Channel identifier not valid
+04	Requested buffer size not available
+05	Security error (unsuccessful authentication)
+06	Requested UICC/terminal interface transport level not available
+07	Remote device is not reachable (not present, not physically connected, switched off, etc.)
+08	Service error (service not available on remote device)
+09	Service identifier unknown
+10	Port not available (applicable for OPEN CHANNEL related to UICC Server Mode) and Terminal Server Mode
+11	Launch parameters missing or incorrect (applicable for OPEN CHANNEL or SEND DATA related to Terminal Server Mode)
+12	Application launch failed (applicable for SEND DATA related to Terminal Server Mode)
+13	Reserved by 3GPP (Channel cannot be established permanently)
+14	Reserved by 3GPP (IPv4 only allowed)
+15	Reserved by 3GPP (IPv6 only allowed)
+16	Reserved by 3GPP (IPv6 not allowed due to IP layer failures)

@@ -1,0 +1,15 @@
+# Where the replay of the recorded bring-up may differ from the recorded card, and why.
+# instruction	file or *	label	reason
+# Labels: toolkit, file set, malformed, not built yet.  A row labelled "not built yet" has to
+# be gone. No file is added to or taken out of the image to make a row
+# of this table vanish.
+FETCH	*	toolkit	the recorded card ran a proactive session (PROVIDE LOCAL INFORMATION, TIMER MANAGEMENT, SET UP MENU, SET UP EVENT LIST, POLL INTERVAL); UrdOS issues no proactive command in the replay, so a terminal has nothing to fetch
+TERMINAL_RESPONSE	*	toolkit	answers to the proactive commands of the recorded card
+ENVELOPE	*	toolkit	event downloads for an event list that the recorded card had set up
+SELECT	7FFF/6FC3	file set	EF.HiddenKey is a file of the TS.48 profile; the recorded card did not have it
+SELECT	7F10/5F3A/4F4A	file set	a phone book file named by the recorded card's own EF.PBR; the phone book of TS.48 has other files
+SELECT	7F10/5F3A/4F20	file set	a phone book file named by the recorded card's own EF.PBR; the phone book of TS.48 has other files
+READ_BINARY	7F10/5F3A:sfi=22	file set	the SFI the recorded card's EF.PBR gave its phone book synchronisation counter; in TS.48 that file has SFI 13
+READ_BINARY	7F10/5F3A:sfi=23	file set	the SFI the recorded card's EF.PBR gave a phone book file; TS.48 gives it another
+READ_BINARY	7F10/5F3A:sfi=24	file set	the SFI the recorded card's EF.PBR gave a phone book file; TS.48 gives it another
+TERMINAL_CAPABILITY	template=80	malformed	in two of the fifteen recorded sessions the length byte of the template was '80', which is no length of TS 101 220 v19 Table 7.6; the recorded card answered '90 00', UrdOS answers '6A 80' (TS 102 221 v18.4 Table 10.16) and keeps nothing of it

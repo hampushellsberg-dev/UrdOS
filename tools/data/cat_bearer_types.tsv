@@ -1,0 +1,16 @@
+# TS 102 223 v18.3 clause 8.52 with TS 31.111 v19.4 clause 8.52.0, read by tools/cat_tables.py: bearer type, its meaning in TS 102 223, in TS 31.111 ('-': none).
+01	reserved for GSM/3GPP	CSD
+02	reserved for GSM/3GPP	GPRS / UTRAN packet service / E-UTRAN / Satellite E-UTRAN / NG-RAN / Satelite NG-RAN
+03	default bearer for requested transport layer	-
+04	local link technology independent	-
+05	Bluetooth	-
+06	IrDA	-
+07	RS232	-
+08	cdma2000 packet data service [57]	-
+09	reserved for GSM/3GPP	UTRAN packet service with extended parameters / HSDPA / E-UTRAN / Satellite E-UTRAN / NG-RAN / Satelite NG-RAN
+0A	reserved for 3GPP (I-WLAN)	(I-)WLAN
+0B	reserved for 3GPP (E-UTRAN/Satellite E-UTRAN/NG-RAN/Satellite NG-RAN/Mapped UTRAN packet service)	E-UTRAN / Satellite E-UTRAN / NG-RAN / Satelite NG-RAN / mapped UTRAN packet service
+0C	reserved for 3GPP (NG-RAN/Satellite NG-RAN)	NG-RAN / Satellite NG-RAN
+0D	reserved for 3GPP (for future usage)	reserved for 3GPP (for future usage)
+0E	reserved for 3GPP (for future usage)	reserved for 3GPP (for future usage)
+10	USB	-

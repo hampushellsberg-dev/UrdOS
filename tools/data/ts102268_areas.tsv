@@ -1,0 +1,264 @@
+# ETSI TS 102 268 V7.3.0 clause 5, read by tools/api_conformance.py: test area, title, group, its title, conformance requirements (CRRN), test cases
+5.1.1.1	Method activateFile	5.1	Package uicc.access	1	4
+5.1.1.2	Method deactivateFile	5.1	Package uicc.access	1	4
+5.1.1.3	Method increase	5.1	Package uicc.access	2	16
+5.1.1.4	Method readBinary	5.1	Package uicc.access	2	12
+5.1.1.5	Method readRecord	5.1	Package uicc.access	10	23
+5.1.1.6	Method searchRecord	5.1	Package uicc.access	14	36
+5.1.1.7	Method select (byte sfi)	5.1	Package uicc.access	4	7
+5.1.1.8	Method select (short fid)	5.1	Package uicc.access	10	9
+5.1.1.9	Method select(short fid, byte[] fcp, short fcpOffset, short fcpLength)	5.1	Package uicc.access	14	24
+5.1.1.10	Method status	5.1	Package uicc.access	3	11
+5.1.1.11	Method updateBinary	5.1	Package uicc.access	1	13
+5.1.1.12	Method updateRecord	5.1	Package uicc.access	8	25
+5.1.3.1	Method getTheUICCView	5.1	Package uicc.access	5	7
+5.1.3.2	Method getTheFileView	5.1	Package uicc.access	6	8
+5.1.3.3	Method getTheFileView	5.1	Package uicc.access	6	10
+5.1.5.1	Context tests	5.1	Package uicc.access	5	19
+5.2.2.1	Method getItemIdentifier	5.2	Package uicc.toolkit	4	6
+5.2.2.2	Method getLength	5.2	Package uicc.toolkit	1	4
+5.2.2.3	Method copy	5.2	Package uicc.toolkit	2	15
+5.2.2.4	Method findTLV	5.2	Package uicc.toolkit	5	14
+5.2.2.5	Method getValueLength	5.2	Package uicc.toolkit	1	5
+5.2.2.6	Method getValueByte	5.2	Package uicc.toolkit	1	8
+5.2.2.7	Method copyValue	5.2	Package uicc.toolkit	2	16
+5.2.2.8	Method compareValue	5.2	Package uicc.toolkit	3	18
+5.2.2.9	Method findAndCopyValue(byte tag, byte[] dstBuffer, short dstOffset)	5.2	Package uicc.toolkit	4	17
+5.2.2.10	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset,	5.2	Package uicc.toolkit	4	26
+5.2.2.11	Method findAndCompareValue(byte tag, byte[] compareBuffer, short	5.2	Package uicc.toolkit	6	17
+5.2.2.12	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset,	5.2	Package uicc.toolkit	6	26
+5.2.2.13	Method getCapacity	5.2	Package uicc.toolkit	1	1
+5.2.2.14	Method getChannelIdentifier	5.2	Package uicc.toolkit	4	6
+5.2.2.15	Method getChannelStatus	5.2	Package uicc.toolkit	4	9
+5.2.2.16	Method getValueShort	5.2	Package uicc.toolkit	1	9
+5.2.2.17	Method getSize	5.2	Package uicc.toolkit	1	3
+5.2.2.18	Method getTag	5.2	Package uicc.toolkit	1	3
+5.2.3.1	Method post	5.2	Package uicc.toolkit	4	9
+5.2.3.2	Method postAsBERTLV	5.2	Package uicc.toolkit	5	9
+5.2.3.3	Method getLength	5.2	Package uicc.toolkit	1	6
+5.2.3.4	Method copy	5.2	Package uicc.toolkit	2	14
+5.2.3.5	Method findTLV	5.2	Package uicc.toolkit	5	14
+5.2.3.6	Method getValueLength	5.2	Package uicc.toolkit	1	7
+5.2.3.7	Method getValueByte	5.2	Package uicc.toolkit	1	9
+5.2.3.8	Method copyValue	5.2	Package uicc.toolkit	2	16
+5.2.3.9	Method compareValue	5.2	Package uicc.toolkit	3	18
+5.2.3.10	Method findAndCopyValue(byte tag, byte[] dstBuffer, short valueOffset)	5.2	Package uicc.toolkit	4	17
+5.2.3.11	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset,	5.2	Package uicc.toolkit	4	26
+5.2.3.12	Method findAndCompareValue(byte tag, byte[] compareBuffer, short	5.2	Package uicc.toolkit	6	17
+5.2.3.13	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset,	5.2	Package uicc.toolkit	6	27
+5.2.3.14	Method appendArray	5.2	Package uicc.toolkit	2	12
+5.2.3.15	Method appendTLV(byte tag, byte value)	5.2	Package uicc.toolkit	2	5
+5.2.3.16	Method appendTLV(byte tag, byte value1, byte value2)	5.2	Package uicc.toolkit	2	5
+5.2.3.17	Method appendTLV(byte tag, byte[ ] value, short valueoffset, short	5.2	Package uicc.toolkit	2	14
+5.2.3.18	Method appendTLV(byte tag, byte value1, byte[ ] value2, short value2offset,	5.2	Package uicc.toolkit	2	14
+5.2.3.19	Method clear	5.2	Package uicc.toolkit	1	3
+5.2.3.20	Method getCapacity	5.2	Package uicc.toolkit	1	1
+5.2.3.21	Method getValueShort	5.2	Package uicc.toolkit	1	9
+5.2.3.22	Method appendTLV(byte tag, byte value1, short value2)	5.2	Package uicc.toolkit	2	5
+5.2.3.23	Method appendTLV(byte tag, short value)	5.2	Package uicc.toolkit	2	5
+5.2.3.24	Method appendTLV(byte tag, short value1, short value2)	5.2	Package uicc.toolkit	2	5
+5.2.3.25	Method appendTLV(byte tag, byte[] value1, short value1Offset, short	5.2	Package uicc.toolkit	2	21
+5.2.4.1	Method init	5.2	Package uicc.toolkit	5	4
+5.2.4.2	Method initDisplayText	5.2	Package uicc.toolkit	6	22
+5.2.4.3	Method initGetInkey	5.2	Package uicc.toolkit	6	22
+5.2.4.4	Method initGetInput	5.2	Package uicc.toolkit	6	22
+5.2.4.5	Method send	5.2	Package uicc.toolkit	5	16
+5.2.4.6	Method getLength	5.2	Package uicc.toolkit	1	5
+5.2.4.7	Method copy	5.2	Package uicc.toolkit	2	13
+5.2.4.8	Method findTLV	5.2	Package uicc.toolkit	5	13
+5.2.4.9	Method getValueLength	5.2	Package uicc.toolkit	1	6
+5.2.4.10	Method getValueByte	5.2	Package uicc.toolkit	1	8
+5.2.4.11	Method copyValue	5.2	Package uicc.toolkit	2	15
+5.2.4.12	Method compareValue	5.2	Package uicc.toolkit	3	18
+5.2.4.13	Method findAndCopyValue(byte tag, byte[] dstBuffer, short valueOffset)	5.2	Package uicc.toolkit	4	16
+5.2.4.14	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset,	5.2	Package uicc.toolkit	4	24
+5.2.4.15	Method findAndCompareValue(byte tag, byte[] compareBuffer, short	5.2	Package uicc.toolkit	6	17
+5.2.4.16	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset,	5.2	Package uicc.toolkit	6	25
+5.2.4.17	Method appendArray	5.2	Package uicc.toolkit	2	12
+5.2.4.18	Method appendTLV(byte tag, byte value)	5.2	Package uicc.toolkit	2	5
+5.2.4.19	Method appendTLV(byte tag, byte value1, byte value2)	5.2	Package uicc.toolkit	2	5
+5.2.4.20	Method appendTLV(byte tag, byte[ ] value, short valueoffset, short	5.2	Package uicc.toolkit	2	14
+5.2.4.21	Method appendTLV(byte tag, byte value1, byte[ ] value2, short value2offset,	5.2	Package uicc.toolkit	2	14
+5.2.4.22	Method clear	5.2	Package uicc.toolkit	2	2
+5.2.4.23	Method getCapacity	5.2	Package uicc.toolkit	1	1
+5.2.4.24	Method initCloseChannel	5.2	Package uicc.toolkit	4	5
+5.2.4.25	Method getValueShort	5.2	Package uicc.toolkit	1	8
+5.2.4.26	Method appendTLV(byte tag, byte value1, short value2)	5.2	Package uicc.toolkit	2	5
+5.2.4.27	Method appendTLV(byte tag, short value)	5.2	Package uicc.toolkit	2	5
+5.2.4.28	Method appendTLV(byte tag, short value1, short value2)	5.2	Package uicc.toolkit	2	5
+5.2.4.29	Method appendTLV(byte tag, byte[] value1, short value1Offset, short	5.2	Package uicc.toolkit	2	20
+5.2.4.30	Method initMoreTime	5.2	Package uicc.toolkit	2	2
+5.2.5.1	Method copyAdditionalInformation	5.2	Package uicc.toolkit	5	24
+5.2.5.2	Method copyTextString	5.2	Package uicc.toolkit	3	21
+5.2.5.3	Method getAdditionalInformationLength	5.2	Package uicc.toolkit	2	15
+5.2.5.4	Method getGeneralResult	5.2	Package uicc.toolkit	2	14
+5.2.5.5	Method getItemIdentifier	5.2	Package uicc.toolkit	2	10
+5.2.5.6	Method getTextStringCodingScheme	5.2	Package uicc.toolkit	2	14
+5.2.5.7	Method GetTextStringLength	5.2	Package uicc.toolkit	2	15
+5.2.5.8	Method getLength	5.2	Package uicc.toolkit	1	2
+5.2.5.9	Method copy	5.2	Package uicc.toolkit	2	13
+5.2.5.10	Method findTLV	5.2	Package uicc.toolkit	5	15
+5.2.5.11	Method getValueLength	5.2	Package uicc.toolkit	1	6
+5.2.5.12	Method getValueByte	5.2	Package uicc.toolkit	1	8
+5.2.5.13	Method copyValue	5.2	Package uicc.toolkit	2	14
+5.2.5.14	Method compareValue	5.2	Package uicc.toolkit	3	17
+5.2.5.15	Method findAndCopyValue(byte tag, byte[] dstBuffer, short valueOffset)	5.2	Package uicc.toolkit	4	14
+5.2.5.16	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset,	5.2	Package uicc.toolkit	4	22
+5.2.5.17	Method findAndCompareValue(byte tag, byte[] compareBuffer, short	5.2	Package uicc.toolkit	6	15
+5.2.5.18	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset,	5.2	Package uicc.toolkit	6	23
+5.2.5.19	Method getCapacity	5.2	Package uicc.toolkit	1	0
+5.2.5.20	Method getChannelIdentifier	5.2	Package uicc.toolkit	0	0
+5.2.5.21	Method copyChannelData	5.2	Package uicc.toolkit	4	15
+5.2.5.22	Method getValueShort	5.2	Package uicc.toolkit	1	8
+5.2.5.23	Method getChannelStatus	5.2	Package uicc.toolkit	3	9
+5.2.6.1	Constants	5.2	Package uicc.toolkit	1	0
+5.2.7.1	Method processToolkit	5.2	Package uicc.toolkit	2	0
+5.2.8.1	Method allocateTimer	5.2	Package uicc.toolkit	5	5
+5.2.8.2	Method changeMenuEntry	5.2	Package uicc.toolkit	11	16
+5.2.8.3	Method clearEvent	5.2	Package uicc.toolkit	4	4
+5.2.8.4	Method disableMenuEntry	5.2	Package uicc.toolkit	4	5
+5.2.8.5	Method enableMenuEntry	5.2	Package uicc.toolkit	3	5
+5.2.8.6	Method getPollInterval	5.2	Package uicc.toolkit	2	4
+5.2.8.7	Method initMenuEntry	5.2	Package uicc.toolkit	10	23
+5.2.8.8	Method isEventSet	5.2	Package uicc.toolkit	2	10
+5.2.8.9	Method releaseTimer	5.2	Package uicc.toolkit	3	7
+5.2.8.10	Method requestPollInterval	5.2	Package uicc.toolkit	2	7
+5.2.8.11	Method setEvent	5.2	Package uicc.toolkit	5	14
+5.2.8.12	Method setEventList	5.2	Package uicc.toolkit	4	22
+5.2.8.13	Method allocateServiceIdentifier	5.2	Package uicc.toolkit	5	4
+5.2.8.14	Method releaseServiceIdentifier	5.2	Package uicc.toolkit	2	8
+5.2.8.15	Method registerFileEvent(short event, byte[] baFileList, short sOffset1, short	5.2	Package uicc.toolkit	6	24
+5.2.8.16	Method registerFileEvent(short event, FileView aFileView)	5.2	Package uicc.toolkit	5	10
+5.2.8.17	Method deregisterFileEvent(short event, byte[] baFileList, short sOffset1,	5.2	Package uicc.toolkit	7	22
+5.2.8.18	Method deregisterFileEvent(short event, FileView aFileView)	5.2	Package uicc.toolkit	5	12
+5.2.8.19	Method setMenuEntryTextAttribute	5.2	Package uicc.toolkit	3	9
+5.2.10.1	Method setTag	5.2	Package uicc.toolkit	1	1
+5.2.10.2	Method getTag	5.2	Package uicc.toolkit	1	0
+5.2.10.3	Method getSize	5.2	Package uicc.toolkit	1	7
+5.2.10.4	Method getLength	5.2	Package uicc.toolkit	1	7
+5.2.10.5	Method copy	5.2	Package uicc.toolkit	2	14
+5.2.10.6	Method findTLV	5.2	Package uicc.toolkit	5	14
+5.2.10.7	Method getValueLength	5.2	Package uicc.toolkit	1	7
+5.2.10.8	Method getValueByte	5.2	Package uicc.toolkit	1	9
+5.2.10.9	Method copyValue	5.2	Package uicc.toolkit	2	16
+5.2.10.10	Method compareValue	5.2	Package uicc.toolkit	3	19
+5.2.10.11	Method findAndCopyValue(byte tag, byte[] dstBuffer, short valueOffset)	5.2	Package uicc.toolkit	4	17
+5.2.10.12	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset,	5.2	Package uicc.toolkit	4	25
+5.2.10.13	Method findAndCompareValue(byte tag, byte[] compareBuffer, short	5.2	Package uicc.toolkit	6	18
+5.2.10.14	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset,	5.2	Package uicc.toolkit	6	26
+5.2.10.15	Method getCapacity	5.2	Package uicc.toolkit	1	1
+5.2.10.16	Method getValueShort	5.2	Package uicc.toolkit	1	9
+5.2.10.17	Method appendArray	5.2	Package uicc.toolkit	2	13
+5.2.10.18	Method appendTLV(byte tag, byte value)	5.2	Package uicc.toolkit	2	7
+5.2.10.19	Method appendTLV(byte tag, byte value1, byte value2)	5.2	Package uicc.toolkit	2	6
+5.2.10.20	Method appendTLV(byte tag, byte[ ] value, short valueoffset, short	5.2	Package uicc.toolkit	2	15
+5.2.10.21	Method appendTLV(byte tag, byte value1, byte[ ] value2, short value2offset,	5.2	Package uicc.toolkit	2	15
+5.2.10.22	Method appendTLV(byte tag, byte value1, short value2)	5.2	Package uicc.toolkit	2	6
+5.2.10.23	Method appendTLV(byte tag, short value)	5.2	Package uicc.toolkit	2	6
+5.2.10.24	Method appendTLV(byte tag, short value1, short value2)	5.2	Package uicc.toolkit	2	6
+5.2.10.25	Method appendTLV(byte tag, byte[] value1, short value1Offset, short	5.2	Package uicc.toolkit	2	22
+5.2.10.26	Method clear	5.2	Package uicc.toolkit	2	3
+5.2.12.1	Method getTheHandler	5.2	Package uicc.toolkit	2	0
+5.2.13.1	Method getTheHandler	5.2	Package uicc.toolkit	2	4
+5.2.14.1	Method getTheHandler	5.2	Package uicc.toolkit	2	3
+5.2.15.1	Method getTheHandler	5.2	Package uicc.toolkit	2	0
+5.2.16.1	Method check(byte index)	5.2	Package uicc.toolkit	2	5
+5.2.16.2	Method check(byte [] mask, short offset, short length)	5.2	Package uicc.toolkit	2	11
+5.2.16.3	Method check(short index)	5.2	Package uicc.toolkit	2	5
+5.2.16.4	Method getValue(short indexMSB, short indexLSB)	5.2	Package uicc.toolkit	1	9
+5.2.16.5	Method copy(short startOffset, byte[] dstBuffer, short dstOffset, short	5.2	Package uicc.toolkit	2	11
+5.2.17.1	Method getEntry	5.2	Package uicc.toolkit	2	3
+5.2.17.2	Method isPrioritizedProactiveHandlerAvailableEventSet	5.2	Package uicc.toolkit	2	2
+5.2.18.1	ToolkitException Constructor	5.2	Package uicc.toolkit	1	1
+5.2.18.2	Method throwIt	5.2	Package uicc.toolkit	2	6
+5.3.1.1	Method createFile(ViewHandler viewHandler)	5.3	Package uicc.access.fileadministration	1	7
+5.3.1.2	Method deleteFile(short fid)	5.3	Package uicc.access.fileadministration	1	7
+5.3.1.3	Method resizeFile(ViewHandler viewHandler)	5.3	Package uicc.access.fileadministration	1	8
+5.3.1.4	Method select (byte sfi)	5.3	Package uicc.access.fileadministration	4	5
+5.3.1.5	Method select(short fid, byte[] fcp, short fcpOffset, short fcpLength)	5.3	Package uicc.access.fileadministration	14	22
+5.3.1.6	Method select (short fid)	5.3	Package uicc.access.fileadministration	10	7
+5.3.1.7	Method status	5.3	Package uicc.access.fileadministration	3	11
+5.3.1.8	Method readBinary	5.3	Package uicc.access.fileadministration	2	12
+5.3.1.9	Method updateBinary	5.3	Package uicc.access.fileadministration	1	13
+5.3.1.10	Method readRecord	5.3	Package uicc.access.fileadministration	10	23
+5.3.1.11	Method updateRecord	5.3	Package uicc.access.fileadministration	8	24
+5.3.1.12	Method searchRecord	5.3	Package uicc.access.fileadministration	14	35
+5.3.1.13	Method increase	5.3	Package uicc.access.fileadministration	2	15
+5.3.1.14	Method deactivateFile	5.3	Package uicc.access.fileadministration	1	4
+5.3.1.15	Method activateFile	5.3	Package uicc.access.fileadministration	1	4
+5.3.2.1	Method getTheUICCAdminFileView	5.3	Package uicc.access.fileadministration	5	7
+5.3.2.2	Method getTheAdminFileView(javacard.framework.AID aid, byte event)	5.3	Package uicc.access.fileadministration	6	8
+5.3.2.3	Method getTheAdminFileView(byte[] buffer, short bOffset, short bLength,	5.3	Package uicc.access.fileadministration	6	10
+5.3.3.1	Constructor	5.3	Package uicc.access.fileadministration	1	1
+5.3.3.2	Method throwIt	5.3	Package uicc.access.fileadministration	2	0
+5.4.1.1	Method buildTLVHandler(byte type, short capacity)	5.4	Package uicc.system	1	5
+5.4.1.2	Method buildTLVHandler(byte type, short capacity, byte[] buffer , short offset,	5.4	Package uicc.system	3	11
+5.4.2.1	Method getTheVolatileByteArray	5.4	Package uicc.system	1	5
+5.5.1.1	ProactiveHandler	5.5	CAT Runtime Environment	4	49
+5.5.1.2	ProactiveResponseHandler	5.5	CAT Runtime Environment	2	49
+5.5.1.3	EnvelopeHandler	5.5	CAT Runtime Environment	2	29
+5.5.1.4	EnvelopeResponseHandler	5.5	CAT Runtime Environment	4	30
+5.5.2.1	ProactiveHandler	5.5	CAT Runtime Environment	3	5
+5.5.2.2	ProactiveResponseHandler	5.5	CAT Runtime Environment	4	2
+5.5.2.3	EnvelopeHandler	5.5	CAT Runtime Environment	5	13
+5.5.2.4	EnvelopeResponseHandler	5.5	CAT Runtime Environment	0	0
+5.5.3.1	General behaviour	5.5	CAT Runtime Environment	3	4
+5.5.3.2	EVENT_PROFILE_DOWNLOAD	5.5	CAT Runtime Environment	3	3
+5.5.3.3	EVENT_MENU_SELECTION	5.5	CAT Runtime Environment	1	1
+5.5.3.4	EVENT_MENU_SELECTION_HELP_REQUEST	5.5	CAT Runtime Environment	3	2
+5.5.3.5	EVENT_CALL_CONTROL_BY_NAA	5.5	CAT Runtime Environment	3	3
+5.5.3.6	EVENT_TIMER_EXPIRATION	5.5	CAT Runtime Environment	2	2
+5.5.3.7	EVENT_EVENT_DOWNLOAD_MT_CALL	5.5	CAT Runtime Environment	2	2
+5.5.3.8	EVENT_EVENT_DOWNLOAD_CALL_CONNECTED	5.5	CAT Runtime Environment	2	2
+5.5.3.9	EVENT_EVENT_DOWNLOAD_CALL_DISCONNECTED	5.5	CAT Runtime Environment	2	2
+5.5.3.10	EVENT_EVENT_DOWNLOAD_LOCATION_STATUS	5.5	CAT Runtime Environment	2	2
+5.5.3.11	EVENT_EVENT_DOWNLOAD_USER_ACTIVITY	5.5	CAT Runtime Environment	2	2
+5.5.3.12	EVENT_EVENT_DOWNLOAD_IDLE_SCREEN_AVAILABLE	5.5	CAT Runtime Environment	2	2
+5.5.3.13	EVENT_EVENT_DOWNLOAD_CARD_READER_STATUS	5.5	CAT Runtime Environment	2	2
+5.5.3.14	EVENT_UNRECOGNIZED_ENVELOPE	5.5	CAT Runtime Environment	2	2
+5.5.3.15	EVENT_STATUS_COMMAND	5.5	CAT Runtime Environment	2	3
+5.5.3.16	EVENT_EVENT_DOWNLOAD_LANGUAGE_SELECTION	5.5	CAT Runtime Environment	2	2
+5.5.3.17	EVENT_EVENT_DOWNLOAD_BROWSER_TERMINATION	5.5	CAT Runtime Environment	2	2
+5.5.3.18	EVENT_FIRST_COMMAND_AFTER_ATR	5.5	CAT Runtime Environment	3	4
+5.5.3.19	EVENT_EVENT_DOWNLOAD_DATA_AVAILABLE	5.5	CAT Runtime Environment	4	5
+5.5.3.20	EVENT_EVENT_DOWNLOAD_CHANNEL_STATUS	5.5	CAT Runtime Environment	4	5
+5.5.3.21	EVENT_EVENT_DOWNLOAD_ACCESS_TECHNOLOGY_CHANGE	5.5	CAT Runtime Environment	2	2
+5.5.3.22	EVENT_EVENT_DOWNLOAD_DISPLAY_PARAMETERS_CHANGED	5.5	CAT Runtime Environment	2	2
+5.5.3.23	EVENT_EVENT_DOWNLOAD_LOCAL_CONNECTION	5.5	CAT Runtime Environment	2	5
+5.5.3.24	EVENT_APPLICATION_DESELECT	5.5	CAT Runtime Environment	3	2
+5.5.3.25	EVENT_PROACTIVE_HANDLER_AVAILABLE	5.5	CAT Runtime Environment	5	3
+5.5.3.26	EVENT_EVENT_DOWNLOAD_NETWORK_SEARCH_MODE_CHANGE	5.5	CAT Runtime Environment	2	2
+5.5.3.27	EVENT_EVENT_DOWNLOAD_BROWSING_STATUS	5.5	CAT Runtime Environment	2	2
+5.5.3.28	EVENT_EXTERNAL_FILE_UPDATE	5.5	CAT Runtime Environment	6	3
+5.5.4.1	System Proactive Commands	5.5	CAT Runtime Environment	13	13
+5.5.4.2	Interaction with GSM commands	5.5	CAT Runtime Environment	1	3
+5.5.4.3	Proactive Command Control	5.5	CAT Runtime Environment	7	7
+5.5.5.1	General Behaviour	5.5	CAT Runtime Environment	3	3
+5.5.5.2	Interaction with Multiple Triggering	5.5	CAT Runtime Environment	1	5
+5.5.6.1	General Behaviour	5.5	CAT Runtime Environment	4	0
+5.5.6.2	EVENT_CALL_CONTROL_BY_NAA	5.5	CAT Runtime Environment	1	2
+5.5.6.3	EVENT_UNRECOGNIZED_ENVELOPE	5.5	CAT Runtime Environment	1	1
+5.5.7.1	General Behaviour	5.5	CAT Runtime Environment	6	3
+5.5.7.2	Timers Allocation	5.5	CAT Runtime Environment	1	8
+5.5.7.3	Item Identifier	5.5	CAT Runtime Environment	2	6
+5.5.7.4	Item Position	5.5	CAT Runtime Environment	3	10
+5.5.7.5	Maximum Text Length for a menu entry	5.5	CAT Runtime Environment	1	5
+5.5.7.6	Maximum number of menu entries	5.5	CAT Runtime Environment	1	3
+5.5.7.7	Access Domain	5.5	CAT Runtime Environment	6	6
+5.5.7.8	Priority Level	5.5	CAT Runtime Environment	2	11
+5.5.7.9	Channel Allocation	5.5	CAT Runtime Environment	1	7
+5.5.7.10	Minimum Security Level	5.5	CAT Runtime Environment	5	0
+5.5.7.11	TAR Value(s) of the Toolkit Application instance	5.5	CAT Runtime Environment	3	2
+5.5.7.12	Services Allocation	5.5	CAT Runtime Environment	1	8
+5.5.8.1	FileView	5.5	CAT Runtime Environment	13	7
+5.5.9.1	A handler is a temporary JCRE Entry Point object	5.5	CAT Runtime Environment	4	8
+5.5.9.2	Transaction	5.5	CAT Runtime Environment	3	2
+5.5.9.3	Timer Id between Applets	5.5	CAT Runtime Environment	0	0
+5.5.10.1	Event registration	5.5	CAT Runtime Environment	6	2
+5.5.11.1	Data and function sharing	5.5	CAT Runtime Environment	4	1
+5.5.11.2	Package deletion	5.5	CAT Runtime Environment	2	5
+5.5.11.3	Applet deletion	5.5	CAT Runtime Environment	3	5
+5.5.11.4	Object deletion	5.5	CAT Runtime Environment	1	1
+5.5.12.1	General behaviour	5.5	CAT Runtime Environment	2	0
+5.5.13.1	Context	5.5	CAT Runtime Environment	2	0
+5.5.14.1	AdminFile View	5.5	CAT Runtime Environment	4	0

@@ -1,0 +1,65 @@
+# The card's answer to each option of Table 1 of the TCA test specification v3.4 (tools/data/tca_v3.4_options.tsv): mnemonic, Y or N, and what it rests on: a switch of the build (SERVICE_* of core/src/pkg_build.c, its value through core/include/urdos/features.h), a test that shows the behaviour (test: <file>:<function>), or the reason (reason: ...); then the part of the card that has it (tools/conformance.py PARTS), for an option a build can add or the document mandates and this build does not have ("-" for none). tests/test_tca_table.py holds every switch row to the switch and every test row to a function that exists.
+O_USIM	Y	SERVICE_USIM	-
+O_ISIM	Y	SERVICE_ISIM	-
+O_CSIM	N	SERVICE_CSIM	-
+O_MILENAGE	Y	SERVICE_MILENAGE	-
+O_TUAK_128	Y	SERVICE_TUAK128	-
+O_CAVE	N	SERVICE_CAVE	-
+O_GBA_USIM	Y	SERVICE_GBA_USIM	-
+O_GBA_ISIM	Y	SERVICE_GBA_ISIM	-
+O_MBMS	Y	SERVICE_MBMS	-
+O_EAP	Y	SERVICE_EAP	-
+O_CONTACTLESS	N	SERVICE_CONTACTLESS	-
+O_JAVACARD	N	SERVICE_APPLET_RT	applet runtime: it runs the Java Card applications
+O_MULTOS	N	SERVICE_MULTOS	-
+O_CARDEMULATION	N	SERVICE_CONTACTLESS	-
+O_READER_MODE_TYPE_A	N	SERVICE_CONTACTLESS	-
+O_UICC_CONFIGURATION	N	reason: not claimed: the GlobalPlatform UICC Configuration, a feature of the security domains	-
+O_MEMORY_LIMIT	N	SERVICE_APPLET_RT	-
+O_HASHVALUE	N	SERVICE_APPLET_RT	-
+O_ERROR_FOR_PE_USIM_BEFORE PE_MF	Y	test: tests/test_pkg_files.c:test_template_members	-
+O_ERROR_FOR_PE_APPLICATION_BEFORE PE_SECURITYDOMAIN	Y	test: tests/test_pkg_t20.c:test_application_before_domain	-
+O_ERROR_FOR_PE_RFM_BEFORE PE_SECURITYDOMAIN	Y	test: tests/test_pkg_sd.c:test_rfm_refused	-
+O_BER_TLV	Y	SERVICE_BER_TLV	-
+O_SUPPORT_TAG_5C	Y	test: tests/test_sd_status.c:test_sd_status_tag_list	-
+O_SUPPORT_TAG_CF	N	reason: tag 'CF' in that tag list of GET STATUS: not among the members of GPCS v2.4 Table 11-35b the card's GET STATUS lists	-
+O_DF_LINK	Y	SERVICE_DF_LINK	-
+O_MEMO_MANAGEMENT	N	reason: not claimed: GlobalPlatform memory management of the security domains	-
+O_SCENARIO3_NIST	Y	test: tests/test_casd.c:test_casd_scenario3	-
+O_USIM_TEST_ALGORITHM	Y	SERVICE_USIM_TEST_ALGORITHM	-
+O_TUAK_256	Y	SERVICE_TUAK256	-
+O_EXTENDED_AUTH_PARAM_LEN	N	reason: the card takes the Tuak lengths of the 3GPP security architecture only	-
+O_CAT_TP	N	SERVICE_CAT_TP	-
+O_RESP_OFFSET	Y	test: tests/test_pkg_frame.c:ended	-
+O_ERROR_LOCALPINCODE_MISSING	Y	test: tests/test_pkg_files.c:test_pin_code_missing	-
+O_CSIM_SERVICES_8_AND_14_AND_15	N	SERVICE_CSIM	-
+O_AUTH_MAX	Y	test: tests/test_aka_milenage.c:test_options	-
+O_RSA_1024	N	reason: RSA keys of 1024 bits are not the card's for the scenario this option goes with: scenario #2.B takes 2048 bits and more (core/src/casd.c urdos_casd_push; TS 102 226 v19 clause 10.3: "RSA key sizes less than 2048 bits shall not be used"), and the test profile's RSA-1024 key set (PE-SecurityDomain-MNO-SD-7, key version '74', which CIC v2.1 Table 4-2 gives the CASD) is not kept by a profile's domain (core/src/sd.c urdos_sd_record_version): feature-not-supported, as case 8.2.6.10 (C039) asks	-
+O_SCENARIO2B	Y	test: tests/test_casd.c:test_casd_scenario2b	-
+O_MULTIPLE_USIM	N	SERVICE_MULTIPLE_USIM	-
+O_GET_IDENTITY	Y	SERVICE_GET_IDENTITY	-
+O_PROFILE_A	Y	SERVICE_PROFILE_A_X25519	-
+O_PROFILE_B	Y	SERVICE_PROFILE_B_P256	-
+O_PP_V2	Y	test: tests/test_package_install.py:main	-
+O_SD_SCP02_I55	N	reason: SCP02 of the security domains is not built	-
+O_GP_AMENDMENT_B_DNS SUPPORTED	N	SERVICE_DNS_RESOLUTION	-
+O_ETSI_DAP	Y	test: tests/test_sd_install.c:test_install_applet	-
+O_SD_PROCESSDATA	Y	test: tests/test_pkg_sd.c:test_installed	-
+O_SD_SCP11_AC	N	SERVICE_SCP11AC	-
+O_SD_SCP11_C_BF20	N	SERVICE_SCP11C_AUTHORIZATION_MECHANISM	-
+O_SD_SCP11_S16	N	SERVICE_S16MODE	-
+O_IOT_MINPROFILE	Y	test: tests/test_pkg_t20.c:test_iot	-
+O_CGM	N	reason: not claimed: the cumulative granted memory of the security domains	-
+O_CONTACTLESS_TYPE_A	N	SERVICE_CONTACTLESS	-
+O_CONTACTLESS_TYPE_B	N	SERVICE_CONTACTLESS	-
+O_CONTACTLESS_TYPE_F	N	SERVICE_CONTACTLESS	-
+O_READER_MODE_TYPE_B	N	SERVICE_CONTACTLESS	-
+O_SCP81	N	reason: not claimed: of GP UICC Configuration v2.0's one of SCP80 and SCP81 (its clause 3.1.2) this table answers for SCP80	-
+O_SUCI_NSWO	Y	SERVICE_SUCI_NSWO	-
+O_SUCI_NI_SNPN	Y	SERVICE_NETWORK_ID	-
+O_SD_SCP03_S16	N	reason: not claimed: S16 mode of SCP03 in the security domains	-
+O_5G_PROSE_UIR	N	SERVICE_UIR5_GPRO_SE	-
+O_GBA_U API	N	SERVICE_GBAU_API	-
+O_SCP82	N	SERVICE_COAP	-
+O_SSIM_EAP_AKA_PRIME	Y	SERVICE_SSIM_EAP_AKA_PRIME	-
+O_USAT_APP_PAIRING	N	SERVICE_USAT_APP_PAIRING	-

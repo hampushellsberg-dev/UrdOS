@@ -1,0 +1,15 @@
+# TS 102 223 v18.3 clause 8.56, read by tools/cat_tables.py: byte 3 (the kind of channel, its bits, their meaning) and byte 4 (its value, the meaning).
+byte 3	all	1 to 3	Channel identifier: 1 to 7; Channel identifier 0 means "No channel available"
+byte 3	CS, packet data service, local and Default (network) bearer	4 to 7	RFU
+byte 3	CS, packet data service, local and Default (network) bearer	8	0 = Link not established or Packet data service not activated; 1 = Link established or Packet data service activated
+byte 3	UICC Server Mode	4 to 6	RFU
+byte 3	UICC Server Mode	7, 8	00 = TCP in CLOSED state; 01 = TCP in LISTEN state; 10 = TCP in ESTABLISHED state; 11 = reserved
+byte 3	Terminal Server Mode and TCP or direct communication channel	4 to 6	RFU
+byte 3	Terminal Server Mode and TCP or direct communication channel	7, 8	00 = TCP in CLOSED state/direct communication channel closed; 01 = reserved; 10 = TCP in ESTABLISHED state/direct communication channel established; 11 = reserved
+byte 3	Terminal Server Mode and UDP	4 to 8	RFU
+byte 4	-	00	No further info can be given
+byte 4	-	01	Not used
+byte 4	-	02	Not used
+byte 4	-	03	Not used
+byte 4	-	04	Not used
+byte 4	-	05	Link dropped (network failure or user cancellation)

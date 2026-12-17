@@ -1,0 +1,9 @@
+# GSMA SGP.22 v2.7 procedures SGP.32 v1.3 cites that the card takes no part in: 3.1.1 Profile Download Initiation
+# (with 3.1.1.1 to 3.1.1.4), 3.1.6 Profile Lifecycle at SM-DP+, 3.6.1 Event Registration, 3.6.3 Event Deletion; and
+# 3.6.2 Event Retrieval, which is the IPA's (SGP.32 v1.3 clause 3.9.2.1). Pages 57 to 61, 83 to 86, 117 to 123.
+step	actor	receives	checks	produces	results	page	verdict	code	test
+3.1.1	Operator, SM-DP+	-	-	the download preparation, the contract, the subscription activation (ES2+.DownloadOrder, ConfirmOrder, ReleaseProfile)	-	p057-p061	others	-	-
+3.1.6	SM-DP+	-	-	the Profile's states Available to Unavailable at the SM-DP+	-	p083-p086	others	-	-
+3.6.1	SM-DP+, SM-DS	-	-	Event Registration, without and with cascade	-	p117-p119	others	-	-
+3.6.2	IPAe (the LPA), SM-DS	-	-	Event Retrieval: the Common Mutual Authentication with the SM-DS and the Event Records (the eUICC's part: design/procedures/sgp32_v1.3_3.9_smds.tsv)	-	p119-p121	card	core/src/esipa_download.c:724-726 (direct_trigger); core/src/esipa_download.c:1648-1650 (events_answered)	tests/test_ipae_direct.py:run_case
+3.6.3	SM-DP+, SM-DS	-	-	Event Deletion, without and with cascade	-	p121-p123	others	-	-

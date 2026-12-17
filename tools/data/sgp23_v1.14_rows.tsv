@@ -1,0 +1,11 @@
+# SGP.23 v1.14's applicability (column "V2.4 and V2.5", the last; pages 14 to 16, the TCA row page 28) of the cases SGP.33-1 v1.2 Table 5 marks "SGP.23": case, the sequences the row takes (as tools/data/sgp33_v1.2_applicability.tsv writes them), applicability, page.
+4.2.2.2.1	all	M	14
+4.2.3.2.1	all	M	14
+4.2.4.2.1	all	M	14
+4.2.5.2.1	all	M	14
+4.2.5.2.2	all	C057	14
+4.2.6.2.1	all	M	14
+4.2.7.2.1	all	M	14
+4.2.15.2.1	all but #5 and #15	M	15
+4.2.15.2.1	#5 and #15	C025	16
+7.1	all	M	28

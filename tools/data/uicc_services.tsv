@@ -1,0 +1,199 @@
+# table	service	name	verdict	function	reason	source
+UST	1	Local Phone Book	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	2	Fixed Dialling Numbers (FDN)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	3	Extension 2	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	4	Service Dialling Numbers (SDN)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	5	Extension3	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	6	Barred Dialling Numbers (BDN)	storage	-	Barred Dialling Numbers: files the terminal uses; cleared with service 30, Call Control by USIM, on which it relies (TS 31.102 v19.5 §4.2.44, page 64)	TS 31.102 v19.5 §4.2.8, page 34
+UST	7	Extension4	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	8	Outgoing Call Information (OCI and OCT)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	9	Incoming Call Information (ICI and ICT)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	10	Short Message Storage (SMS)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	11	Short Message Status Reports (SMSR)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	12	Short Message Service Parameters (SMSP)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	13	Advice of Charge (AoC)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	14	Capability Configuration Parameters 2 (CCP2)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	15	Cell Broadcast Message Identifier	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	16	Cell Broadcast Message Identifier Ranges	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	17	Group Identifier Level 1	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	18	Group Identifier Level 2	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	19	Service Provider Name	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	20	User controlled PLMN selector with Access Technology	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	21	MSISDN	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	22	Image (IMG)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	23	Support of Localised Service Areas (SoLSA)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	24	Enhanced Multi-Level Precedence and Pre-emption Service	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	25	Automatic Answer for eMLPP	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	26	RFU	storage	-	RFU	TS 31.102 v19.5 §4.2.8, page 34
+UST	27	GSM Access	code	-	GSM Access: AUTHENTICATE gives Kc in the 3G security context when the service is available (TS 31.102 v19.5 §7.1.2.1)	TS 31.102 v19.5 §4.2.8, page 34
+UST	28	Data download via SMS-PP	function	sms-pp-download	Data download via SMS-PP: an ENVELOPE of TS 31.111 v19.4 with the secured packet of TS 31.115 v19	TS 31.102 v19.5 §4.2.8, page 34
+UST	29	Data download via SMS-CB	function	sms-cb-download	Data download via SMS-CB: ENVELOPE (CELL BROADCAST DOWNLOAD) of TS 31.111 v19.4 §7.1.2.2 with the Command Packet of TS 31.115 v19 §5	TS 31.102 v19.5 §4.2.8, page 34
+UST	30	Call Control by USIM	function	toolkit	Call Control by USIM: an ENVELOPE of TS 31.111 v19.4	TS 31.102 v19.5 §4.2.8, page 34
+UST	31	MO-SMS Control by USIM	function	toolkit	MO-SMS Control by USIM: an ENVELOPE of TS 31.111 v19.4	TS 31.102 v19.5 §4.2.8, page 34
+UST	32	RUN AT COMMAND command	function	toolkit	RUN AT COMMAND: a proactive command of TS 31.111 v19.4	TS 31.102 v19.5 §4.2.8, page 34
+UST	33	shall be set to '1'	storage	-	shall be set to '1' (TS 31.102 v19.5 §4.2.8): left as the profile has it	TS 31.102 v19.5 §4.2.8, page 34
+UST	34	Enabled Services Table	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	35	APN Control List (ACL)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	36	Depersonalisation Control Keys	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	37	Co-operative Network List	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	38	GSM security context	code	-	GSM security context: the GSM context of AUTHENTICATE (TS 31.102 v19.5 §7.1.1.2)	TS 31.102 v19.5 §4.2.8, page 34
+UST	39	CPBCCH Information	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	40	Investigation Scan	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	41	MexE	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	42	Operator controlled PLMN selector with Access Technology	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	43	HPLMN selector with Access Technology	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	44	Extension 5	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	45	PLMN Network Name	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	46	Operator PLMN List	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	47	Mailbox Dialling Numbers	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	48	Message Waiting Indication Status	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	49	Call Forwarding Indication Status	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	50	Reserved and shall be ignored	storage	-	Reserved and shall be ignored	TS 31.102 v19.5 §4.2.8, page 34
+UST	51	Service Provider Display Information	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	52	Multimedia Messaging Service (MMS)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	53	Extension 8	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	54	Call control on GPRS by USIM	function	toolkit	Call control on GPRS by USIM: TS 31.111 v19.4	TS 31.102 v19.5 §4.2.8, page 34
+UST	55	MMS User Connectivity Parameters	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	56	Network's indication of alerting in the MS (NIA)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	57	VGCS Group Identifier List (EFVGCS and EFVGCSS)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	58	VBS Group Identifier List (EFVBS and EFVBSS)	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	59	Pseudonym	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	60	User Controlled PLMN selector for I-WLAN access	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	61	Operator Controlled PLMN selector for I-WLAN access	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	62	User controlled WSID list	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	63	Operator controlled WSID list	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	64	VGCS security	function	aka-vgcs	VGCS security: the VGCS/VBS context of AUTHENTICATE (TS 31.102 v19.5 §7.1.1.3)	TS 31.102 v19.5 §4.2.8, page 34
+UST	65	VBS security	function	aka-vgcs	VBS security: the VGCS/VBS context of AUTHENTICATE (TS 31.102 v19.5 §7.1.1.3)	TS 31.102 v19.5 §4.2.8, page 34
+UST	66	WLAN Reauthentication Identity	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 34
+UST	67	Multimedia Messages Storage	function	ber-tlv	Multimedia Messages Storage: EF MML and EF MMDF are BER-TLV files (TS 31.102 v19.5 §4.6.3)	TS 31.102 v19.5 §4.2.8, page 34
+UST	68	Generic Bootstrapping Architecture (GBA)	function	aka-gba	GBA: the GBA contexts of AUTHENTICATE (TS 31.102 v19.5 §7.1.1.4, §7.1.1.5)	TS 31.102 v19.5 §4.2.8, page 34
+UST	69	MBMS security	function	aka-mbms	MBMS security: the MBMS contexts of AUTHENTICATE (TS 31.102 v19.5 §7.1.1.6 to §7.1.1.10)	TS 31.102 v19.5 §4.2.8, page 35
+UST	70	Data download via USSD and USSD application mode	function	toolkit	Data download via USSD and USSD application mode (TS 31.102 v19.5 §5.4.6)	TS 31.102 v19.5 §4.2.8, page 35
+UST	71	Equivalent HPLMN	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	72	Additional TERMINAL PROFILE after UICC activation	function	toolkit	Additional TERMINAL PROFILE after UICC activation (TS 31.102 v19.5 §5.4.7): a profile is taken at any time and begins a new CAT session, not the procedure of TS 102 223 v18.3 §5.1	TS 31.102 v19.5 §4.2.8, page 35
+UST	73	Equivalent HPLMN Presentation Indication	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	74	Last RPLMN Selection Indication	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	75	OMA BCAST Smart Card Profile	function	bcast	OMA BCAST Smart Card Profile: a command of its own, INS '1B' (TS 31.102 v19.5)	TS 31.102 v19.5 §4.2.8, page 35
+UST	76	GBA-based Local Key Establishment Mechanism	function	aka-lke	GBA-based Local Key Establishment: the contexts of TS 31.102 v19.5 §7.1.1.11 and §7.1.1.12, with the odd instruction	TS 31.102 v19.5 §4.2.8, page 35
+UST	77	Terminal Applications	function	toolkit	Terminal Applications (TS 31.102 v19.5 §5.4.8)	TS 31.102 v19.5 §4.2.8, page 35
+UST	78	Service Provider Name Icon	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	79	PLMN Network Name Icon	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	80	Connectivity Parameters for USIM IP connections	function	ncp-ip	Connectivity Parameters for USIM IP connections: EF NCP-IP (TS 31.102 v19.5 §4.2.90), read by the BIP agent for a PUSH's TCP connection (TS 31.116 v19 §7.2)	TS 31.102 v19.5 §4.2.8, page 35
+UST	81	Home I-WLAN Specific Identifier List	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	82	I-WLAN Equivalent HPLMN Presentation Indication	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	83	I-WLAN HPLMN Priority Indication	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	84	I-WLAN Last Registered PLMN	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	85	EPS Mobility Management Information	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	86	Allowed CSG Lists and corresponding indications	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	87	Call control on EPS PDN connection by USIM	function	toolkit	Call control on EPS PDN connection by USIM (TS 31.102 v19.5 §5.4.9)	TS 31.102 v19.5 §4.2.8, page 35
+UST	88	HPLMN Direct Access	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	89	eCall Data	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	90	Operator CSG Lists and corresponding indications	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	91	Support for SM-over-IP	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	92	Support of CSG Display Control	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	93	Communication Control for IMS by USIM	function	toolkit	Communication Control for IMS by USIM (TS 31.102 v19.5 §5.4.10)	TS 31.102 v19.5 §4.2.8, page 35
+UST	94	Extended Terminal Applications	function	toolkit	Extended Terminal Applications (TS 31.102 v19.5 §5.4.12)	TS 31.102 v19.5 §4.2.8, page 35
+UST	95	Support of UICC access to IMS	function	toolkit	Support of UICC access to IMS: the procedures and command of TS 31.111 (TS 31.102 v19.5 §5.3.42)	TS 31.102 v19.5 §4.2.8, page 35
+UST	96	Non-Access Stratum configuration by USIM	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	97	PWS configuration by USIM	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	98	RFU	storage	-	RFU	TS 31.102 v19.5 §4.2.8, page 35
+UST	99	URI support by UICC	function	toolkit	URI support by UICC: the IMS URI data objects of the toolkit envelopes (TS 31.111 v19.4 §7.5.1A.2)	TS 31.102 v19.5 §4.2.8, page 35
+UST	100	Extended EARFCN support	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	101	ProSe	storage	-	ProSe: the files of DF ProSe; usage information reporting is service 9 of its EF PST, the rows PST below	TS 31.102 v19.5 §4.2.8, page 35
+UST	102	USAT Application Pairing	function	usat-pairing	USAT Application Pairing (TS 31.102 v19.5 §5.4.13): PROVIDE LOCAL INFORMATION and TS 33.187	TS 31.102 v19.5 §4.2.8, page 35
+UST	103	Media Type support	function	toolkit	Media Type support: a data object of call control (TS 31.111 v19.4)	TS 31.102 v19.5 §4.2.8, page 35
+UST	104	IMS call disconnection cause	function	toolkit	IMS call disconnection cause: a data object of event download (TS 31.111 v19.4 §8.133)	TS 31.102 v19.5 §4.2.8, page 35
+UST	105	URI support for MO SHORT MESSAGE CONTROL	function	toolkit	URI support for MO SHORT MESSAGE CONTROL (TS 31.111 v19.4)	TS 31.102 v19.5 §4.2.8, page 35
+UST	106	ePDG configuration Information support	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	107	ePDG configuration Information configured	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	108	ACDC support	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	109	Mission Critical Services	function	ber-tlv	Mission Critical Services: EF MCS_CONFIG is a BER-TLV file (TS 31.102 v19.5 §4.6.4.2)	TS 31.102 v19.5 §4.2.8, page 35
+UST	110	ePDG configuration Information for Emergency Service support	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	111	ePDG configuration Information for Emergency Service configured	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	112	eCall Data over IMS	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	113	URI support for SMS-PP DOWNLOAD as defined in TS 31.111 [12]	function	toolkit	URI support for SMS-PP DOWNLOAD (TS 31.111 v19.4)	TS 31.102 v19.5 §4.2.8, page 35
+UST	114	From Preferred	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	115	IMS configuration data	function	ber-tlv	IMS configuration data: EF IMSConfigData (TS 31.102 v19.5 §4.2.107) is a BER-TLV file (TS 31.103 v19 §4.2.18)	TS 31.102 v19.5 §4.2.8, page 35
+UST	116	TV configuration	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	117	3GPP PS Data Off	storage	-	3GPP PS Data Off: EF 3GPPPSDATAOFF, read by the terminal (TS 31.111 v19.4 Annex S)	TS 31.102 v19.5 §4.2.8, page 35
+UST	118	3GPP PS Data Off Service List	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	119	V2X	function	ber-tlv	V2X: EF V2X_CONFIG is a BER-TLV file (TS 31.102 v19.5 §4.6.5.3)	TS 31.102 v19.5 §4.2.8, page 35
+UST	120	XCAP Configuration Data	function	ber-tlv	XCAP Configuration Data: EF XCAPConfigData (TS 31.102 v19.5 §4.2.111) is a BER-TLV file (TS 31.103 v19 §4.2.19)	TS 31.102 v19.5 §4.2.8, page 35
+UST	121	EARFCN list for MTC/NB-IOT UEs	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	122	5GS Mobility Management Information	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	123	5G Security Parameters	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	124	Subscription identifier privacy support	code	-	Subscription identifier privacy support: EF SUCI_Calc_Info and the concealed identity (TS 31.102 v19.5 §7.5)	TS 31.102 v19.5 §4.2.8, page 35
+UST	125	SUCI calculation by the USIM	code	-	SUCI calculation by the USIM: GET IDENTITY (TS 31.102 v19.5 §7.5)	TS 31.102 v19.5 §4.2.8, page 35
+UST	126	UAC Access Identities support	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	127	Control plane-based steering of UE in VPLMN	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	128	Call control on PDU Session by USIM	function	toolkit	Call control on PDU Session by USIM (TS 31.102 v19.5 §5.4.14)	TS 31.102 v19.5 §4.2.8, page 35
+UST	129	5GS Operator PLMN List	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	130	Support for SUPI of type NSI or GLI or GCI	function	nai	SUPI of type NSI, GLI or GCI: GET IDENTITY for a SUPI in the form of a NAI (TS 31.102 v19.5 §7.5.2.1, TS 23.003 v19.7 §28.7.3)	TS 31.102 v19.5 §4.2.8, page 35
+UST	131	3GPP PS Data Off separate Home and Roaming lists	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	132	Support for URSP by USIM	function	ber-tlv	URSP: EF URSP is a BER-TLV file (TS 31.102 v19.5 §4.4.11.12)	TS 31.102 v19.5 §4.2.8, page 35
+UST	133	5G Security Parameters extended	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	134	MuD and MiD configuration data	function	ber-tlv	MuD and MiD configuration data: EF MuDMiDConfigData (TS 31.102 v19.5 §4.2.113) is a BER-TLV file (TS 31.103 v19 §4.2.21)	TS 31.102 v19.5 §4.2.8, page 35
+UST	135	Support for Trusted non-3GPP access networks by USIM	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	136	Support for multiple records of NAS security context storage for multiple registration	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 35
+UST	137	Pre-configured CAG information list	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 36
+UST	138	SOR-CMCI storage in USIM	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 36
+UST	139	5G ProSe	storage	-	5G ProSe: the files of DF 5G ProSe; usage information reporting is service 8 of its EF 5G_PROSE_ST, the rows 5GPST below	TS 31.102 v19.5 §4.2.8, page 36
+UST	140	Storage of disaster roaming information in USIM	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 36
+UST	141	Pre-configured eDRX parameters	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 36
+UST	142	5G NSWO support	function	suci-nswo	5G NSWO support: the terminal then asks GET IDENTITY for the SUCI 5G NSWO context (TS 31.102 v19.5 §7.5.2.2)	TS 31.102 v19.5 §4.2.8, page 36
+UST	143	PWS configuration for SNPN in USIM	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 36
+UST	144	Multiplier Coefficient for Higher Priority PLMN search via NG-RAN satellite access	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 36
+UST	145	KAUSF derivation configuration	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 36
+UST	146	Network Identifier for SNPN (NID)	function	network-id	Network Identifier for SNPN: the NID is then part of a SUCI NAI (TS 31.102 v19.5 §7.5.2.1); in an NSI's realm it stays as the profile wrote it	TS 31.102 v19.5 §4.2.8, page 36
+UST	147	5MBS UE pre-configuration	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 36
+UST	148	UE configured for using "Operator controlled signal threshold per access technology"	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 36
+UST	149	A2X	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 36
+UST	150	IMS Data Channel Indication	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 36
+UST	151	Operator-controlled-LSP-PLMN	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 36
+UST	152	PeriodicSearchTimerNonLSP	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.2.8, page 36
+IST	1	P-CSCF address	storage	-	files and data the terminal uses	TS 31.103 v19 §4.2.7, page 17
+IST	2	Generic Bootstrapping Architecture (GBA)	function	aka-gba	GBA: the GBA contexts of the ISIM's AUTHENTICATE	TS 31.103 v19 §4.2.7, page 17
+IST	3	HTTP Digest	function	aka-http	HTTP Digest: the HTTP Digest context of the ISIM's AUTHENTICATE	TS 31.103 v19 §4.2.7, page 17
+IST	4	GBA-based Local Key Establishment Mechanism	function	aka-lke	GBA-based Local Key Establishment: the contexts with the odd instruction	TS 31.103 v19 §4.2.7, page 17
+IST	5	Support of P-CSCF discovery for IMS Local Break Out	storage	-	files and data the terminal uses	TS 31.103 v19 §4.2.7, page 17
+IST	6	Short Message Storage (SMS)	storage	-	files and data the terminal uses	TS 31.103 v19 §4.2.7, page 17
+IST	7	Short Message Status Reports (SMSR)	storage	-	files and data the terminal uses	TS 31.103 v19 §4.2.7, page 17
+IST	8	Support for SM-over-IP including data download via SMS-PP as defined in TS 31.111 [31]	function	sms-pp-download	Support for SM-over-IP including data download via SMS-PP: the ENVELOPE (SMS-PP DOWNLOAD) of TS 31.111 v19.4 §7.1.1.2 with the secured packet of TS 31.115 v19, as UST 28	TS 31.103 v19 §4.2.7, page 17
+IST	9	Communication Control for IMS by ISIM	function	toolkit	Communication Control for IMS by ISIM (TS 31.111 v19.4)	TS 31.103 v19 §4.2.7, page 17
+IST	10	Support of UICC access to IMS	function	toolkit	Support of UICC access to IMS: the procedures and command of TS 31.111 (TS 31.103 v19 §5.3.3)	TS 31.103 v19 §4.2.7, page 17
+IST	11	URI support by UICC	function	toolkit	URI support by UICC: the IMS URI data objects of the toolkit envelopes (TS 31.111 v19.4 §7.5.1A.2)	TS 31.103 v19 §4.2.7, page 17
+IST	12	Media Type support	function	toolkit	Media Type support: a data object of call control (TS 31.111 v19.4)	TS 31.103 v19 §4.2.7, page 17
+IST	13	IMS call disconnection cause	function	toolkit	IMS call disconnection cause: a data object of event download (TS 31.111 v19.4 §8.133)	TS 31.103 v19 §4.2.7, page 17
+IST	14	URI support for MO SHORT MESSAGE CONTROL	function	toolkit	URI support for MO SHORT MESSAGE CONTROL (TS 31.111 v19.4)	TS 31.103 v19 §4.2.7, page 17
+IST	15	Mission Critical Services	function	ber-tlv	Mission Critical Services: EF MCS_CONFIG is a BER-TLV file (TS 31.102 v19.5 §4.6.4.2)	TS 31.103 v19 §4.2.7, page 17
+IST	16	URI support for SMS-PP DOWNLOAD as defined in 3GPP TS 31.111 [31]	function	toolkit	URI support for SMS-PP DOWNLOAD (TS 31.111 v19.4)	TS 31.103 v19 §4.2.7, page 17
+IST	17	From Preferred	storage	-	files and data the terminal uses	TS 31.103 v19 §4.2.7, page 17
+IST	18	IMS configuration data	function	ber-tlv	IMS configuration data: EF IMSConfigData is a BER-TLV file (TS 31.103 v19 §4.2.18)	TS 31.103 v19 §4.2.7, page 17
+IST	19	XCAP Configuration Data	function	ber-tlv	XCAP Configuration Data: EF XCAPConfigData is a BER-TLV file (TS 31.103 v19 §4.2.19)	TS 31.103 v19 §4.2.7, page 17
+IST	20	WebRTC URI	storage	-	files and data the terminal uses	TS 31.103 v19 §4.2.7, page 17
+IST	21	MuD and MiD configuration data	function	ber-tlv	MuD and MiD configuration data: EF MuDMiDConfigData is a BER-TLV file (TS 31.103 v19 §4.2.21)	TS 31.103 v19 §4.2.7, page 17
+IST	22	IMS Data Channel Indication	storage	-	files and data the terminal uses	TS 31.103 v19 §4.2.7, page 17
+PST	1	ProSe direct discovery parameters	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.8.11, page 194
+PST	2	HPLMN ProSe Function	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.8.11, page 194
+PST	3	ProSe Direct Communication radio parameters	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.8.11, page 194
+PST	4	ProSe Direct Discovery monitoring radio parameters	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.8.11, page 194
+PST	5	ProSe Direct Discovery announcing radio parameters	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.8.11, page 194
+PST	6	ProSe policy parameters	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.8.11, page 194
+PST	7	ProSe group counter	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.8.11, page 194
+PST	8	ProSe Usage Information Reporting configuration	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.8.11, page 194
+PST	9	UICC ProSe Direct Communication usage information reporting	function	prose-uir	UICC ProSe Direct Communication usage information reporting: ENVELOPE (ProSe Report) and the BIP upload (TS 31.111 v19.4 §7.12)	TS 31.102 v19.5 §4.4.8.11, page 194
+PST	10	ProSe Group Member Discovery parameters	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.8.11, page 194
+PST	11	ProSe Relay parameters	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.8.11, page 194
+5GPST	1	5G ProSe configuration data for direct discovery	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.13.2, page 231
+5GPST	2	5G ProSe configuration data for direct communication	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.13.2, page 231
+5GPST	3	5G ProSe configuration data for UE-to-network relay UE	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.13.2, page 231
+5GPST	4	5G ProSe configuration data for remote UE	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.13.2, page 231
+5GPST	5	5G ProSe configuration data for usage information reporting	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.13.2, page 231
+5GPST	6	5G ProSe configuration data for UE-to-UE relay UE	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.13.2, page 231
+5GPST	7	5G ProSe configuration data for end UE	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.13.2, page 231
+5GPST	8	UICC 5G ProSe direct communication usage information reporting	function	prose-uir	UICC 5G ProSe direct communication usage information reporting: ENVELOPE (5G ProSe Report) and the BIP upload (TS 31.111 v19.4 §7.13)	TS 31.102 v19.5 §4.4.13.2, page 231
+5GPST	9	5G ProSe configuration data for multi-hop UE-to-network relay UE	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.13.2, page 231
+5GPST	10	5G ProSe configuration data for intermediate UE-to-network relay UE	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.13.2, page 231
+5GPST	11	5G ProSe configuration data for multi-hop remote UE	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.13.2, page 231
+5GPST	12	5G ProSe configuration data for multi-hop UE-to-UE relay UE	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.13.2, page 231
+5GPST	13	5G ProSe configuration data for multi-hop UE-to-UE end UE	storage	-	files and data the terminal uses	TS 31.102 v19.5 §4.4.13.2, page 231

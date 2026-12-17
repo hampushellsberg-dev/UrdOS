@@ -1,0 +1,13 @@
+# GSMA SGP.32 v1.3 clause 5's functions the card takes no part in, or takes part in only by
+# the direct download or the Event Retrieval of the IPAe: 5.2 Server to Server Function
+# Commonalities, 5.3 ES2+, 5.6 ES9+ (IPA -- SM-DP+), 5.7 ES9+' (eIM -- SM-DP+), 5.10 ES11 (IPA
+# -- SM-DS), 5.11 ES11' (eIM -- SM-DS), 5.12 ES12. Pages 109 to 115, 120 to 123, 152 and 153.
+step	actor	receives	checks	produces	results	page	verdict	code	test
+5.1	-	-	-	the overview of the functions per interface (Table 7)	-	p109-p111	others	-	-
+5.2	SM-DP+, eIM, Operator	-	-	the common data types, the function headers, the status codes of server functions (Subject and Reason Codes)	-	p112-p115	others	-	-
+5.3	Operator, SM-DP+	-	-	ES2+ as SGP.22 v2.7 clause 5.3	-	p115	others	-	-
+5.6, 5.6.1	IPAe (the IPA), SM-DP+	-	-	ES9+ over HTTPS in server authentication mode; ES9+.AuthenticateClient by the IPA (the direct download)	-	p120-p121	card	core/src/esipa.c:2188-2189 (direct_target)	tests/test_ipae_direct.py:run_case
+5.7.1 to 5.7.5	eIM, SM-DP+	-	-	ES9+'.InitiateAuthentication, GetBoundProfilePackage, AuthenticateClient, HandleNotification, CancelSession: SGP.22 v2.7's with the eIM as the client	-	p121-p122	others	-	-
+5.10	IPAe (the IPA), SM-DS	-	-	ES11 over TLS in server authentication mode (Event Retrieval by the IPA)	-	p152	card	core/src/esipa_download.c:1648-1650 (events_answered)	tests/test_ipae_direct.py:run_case
+5.11.1, 5.11.2	eIM, SM-DS	-	-	ES11'.InitiateAuthentication, AuthenticateClient	-	p152-p153	others	-	-
+5.12	SM-DS, SM-DP+	-	-	ES12 as SGP.22 v2.7	-	p153	others	-	-

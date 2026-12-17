@@ -1,0 +1,30 @@
+{
+  "platform": {
+    "objects": 48,
+    "what": "the objects of the platform's file system (ports/host/slot.c shape_for): 18 for the eUICC's keys, the ISD-A's store and key records and the two OTA counters; 9 for the SEMS Application (its record, status, three certificates in two parts, the PERSO record); 21 for what SEMS scripts make (owner records, triple DES key sets of three objects); at most 64 (URDOS_OBJECT_SLOTS)",
+    "cost": "16 octets of flash each in the platform file system's object table, inside the platform's room: 768 octets for 48, 480 more than 18; no RAM",
+    "since": "row A577",
+    "ssd_max": 4,
+    "ssd_what": "the Supplementary Security Domains SEMS scripts make under the ISD-A (URDOS_SD_PLATFORM_SSD_MAX, register page UX-50): measured by tests/test_sems_k47.c test_k52_room, an SSD takes 4 objects (its record, its OTA counters, its install parameters, the script's owner record) and 404 octets of the platform's data, 5 objects and 589 octets with one AES-128 SCP03 key set; four keyed SSDs take 20 of the 21 objects kept for what scripts make, beside the 14 of the eUICC's keys, the CASD and the SEMS Application",
+    "ssd_since": ""
+  },
+  "comment": "The MCU builds against the boards; sizes in bytes. The Pico 2 is the reference; a board with report_only is measured and never fails the gate. The core has no ceiling of its own: each firmware build is held to the board (tools/size_report.py --firmware, --boot) and to its stack (tools/stack_depth.py).",
+  "boards": {
+    "sam3s4b": {
+      "what": "ATSAM3S4B of the SIMtrace2, Cortex-M3; reported only, UrdOS is not put on the SIMtrace2 for now",
+      "flash_partition": 245248,
+      "ram": 49152,
+      "report_only": "The SIMtrace2 route is dropped for now"
+    },
+    "pico2": {
+      "what": "RP2350A of the Raspberry Pi Pico 2, the board, Cortex-M33: the boot area of 64 KB, two firmware slots of 0x138000 from 0x010000, the store's area of 1.5 MB from 0x280000 (383 sectors of store and the life-cycle unit)",
+      "slot_payload": 1273856,
+      "boot_code": 49152,
+      "store": 1568768,
+      "ram": 532480,
+      "ram_spare_min": 65536,
+      "stack_factor": "1.5: the gate fails when the deepest chain is more than two thirds of the stack",
+      "since": ""
+    }
+  }
+}

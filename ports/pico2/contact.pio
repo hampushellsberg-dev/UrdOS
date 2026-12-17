@@ -1,0 +1,90 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * -----------------------------------------------------------------------------
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.
+ *
+ * Copyright (c) 2026 1oT OÜ. Authored by Hampus Hellsberg.
+ * -------------------------------------------------------------------------- */
+
+; UrdOS on the Pico 2: the character frame of T=0 on the I/O contact (ETSI TS 102 221 v18.4 clause 7.2.1.0 and 7.2.2.4),
+; 8 PIO cycles to an etu (the state machine's clock divider is set from the reader's CLK and F / D). I/O is open-drain:
+; its output value stays 0 and a bit is made by the pin's direction, out (L) or in (H, the reader's pull-up).
+; Direct convention (TS '3B'): H is 1, the least significant bit first.
+
+; Receive. The start bit is confirmed at 0.5 etu ("before 0,7 etu"), each of the 8 data bits and the parity bit sampled at
+; (n + 0.5) etu; the parity is counted here, so that a parity error is signalled by the card at 10.625 etu ((10,5 +/- 0,2) etu)
+; for 1.5 etu ("a maximum of 2 etu and a minimum of 1 etu") without waiting for the CPU. Pushed: the 9 bits sampled and an
+; error flag, in the top 10 bits of the word (bit 22 the first sampled).
+.program t0_rx
+.wrap_target
+idle:
+    wait 0 pin 0            ; c0: the leading edge of the start bit
+    set x, 8          [2]   ; c1-c3: 9 samples to take
+    jmp pin idle            ; c4 (0.5 etu): high again, no start bit
+    mov y, null       [6]   ; c5-c11: the count of ones, even so far
+bitloop:
+    in pins, 1              ; c12 + 8n: (n + 1.5) etu
+    jmp pin a_one           ; a one: the count changes
+    nop               [1]
+count:
+    jmp x-- bitloop   [3]   ; 8 cycles a bit either way
+    jmp !y good             ; (10.5 etu): an even count of ones is a good parity
+    set pindirs, 1    [7]   ; the error signal from 10.625 etu
+    nop               [3]   ; held 1.5 etu
+    set pindirs, 0
+good:
+    in y, 1                 ; the flag: y is 0 on a good parity, all ones on an error
+    push noblock
+.wrap
+a_one:
+    mov y, ~y
+    jmp count
+
+; Send. The CPU puts 10 bits, start, 8 data and parity, each inverted (1: pull the line low). After the parity bit the
+; line is let go, sampled at 11 etu for the receiver's error signal ("at (11 +/- 0,2) etu"), the sample pushed (0: an
+; error), and the next character not begun before the line is high and 2 etu more have passed (at least 12 etu between
+; leading edges, clause 7.2.2.1; "sent again after a minimum delay of 2 etu" after an error).
+.program t0_tx
+.wrap_target
+    pull block
+    set x, 9
+bit:
+    out pindirs, 1    [6]
+    jmp x-- bit
+    set pindirs, 0    [7]   ; 10 etu: let go; to 11 etu
+    in pins, 1              ; 11 etu
+    push block
+    wait 1 pin 0      [7]
+    nop               [7]
+.wrap
+
+; Receive for T = 1 (ETSI TS 102 221 v18.4 clause 7.2.3, after a PPS that selected it). The same sampling as
+; t0_rx: the start bit confirmed at 0.5 etu ("before 0,7 etu", clause 7.2.1.0), the 8 data bits and the parity bit
+; sampled at (n + 0.5) etu, but no error signal: in T = 1 a parity error makes the block invalid (clause 7.2.3.4.0) and the
+; card answers it with an R-block, the line is never held low. The parity is checked by the CPU (t1_port.c pico2_t1_word).
+; Pushed at 10.5 etu: the 9 bits sampled in the top 9 bits of the word (bit 23 the first sampled, bit 31 the parity);
+; listening again at 10.625 etu, before the next start bit of a terminal that spaces its characters 11 etu apart
+; (TS 102 230-1 v17.3 clause 7.3.1.4.2 b-1, "using CWT=11 etu"). Seven instructions: with t0_rx and t0_tx the 32 of
+; the PIO block.
+.program t1_rx
+.wrap_target
+t1_idle:
+    wait 0 pin 0            ; c0: the leading edge of the start bit
+    set x, 8          [2]   ; c1-c3: 9 samples to take
+    jmp pin t1_idle         ; c4 (0.5 etu): high again, no start bit
+    nop               [6]   ; c5-c11
+t1_bit:
+    in pins, 1        [6]   ; c12 + 8n: (n + 1.5) etu
+    jmp x-- t1_bit          ; 8 cycles a bit
+    push noblock            ; c84 (10.5 etu)
+.wrap

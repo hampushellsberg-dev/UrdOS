@@ -1,0 +1,7 @@
+# TS 102 223 v18.3 clause 8.59, read by tools/cat_tables.py: transport protocol type (all other values are reserved), its meaning.
+01	UDP, UICC in client mode, remote connection
+02	TCP, UICC in client mode, remote connection
+03	TCP, UICC in server mode
+04	UDP, UICC in client mode, local connection
+05	TCP, UICC in client mode, local connection
+06	direct communication channel

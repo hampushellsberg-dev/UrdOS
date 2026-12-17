@@ -1,0 +1,97 @@
+# TS 102 223 v18.3 and TS 31.111 v19.4 clause 6.8.0 with TS 101 220 v19 Table 7.23, read by tools/cat_tables.py: document, clause, data object a TERMINAL RESPONSE can carry, its tag ('-': no tag in the library).
+TS 102 223 v18.3	8.6	Command details	01
+TS 102 223 v18.3	8.7	Device identities	02
+TS 102 223 v18.3	8.12	Result	03
+TS 102 223 v18.3	8.8	Duration	04
+TS 102 223 v18.3	8.15	Text string	0D
+TS 102 223 v18.3	8.10	Item identifier	10
+TS 102 223 v18.3	8.19	Location information	13
+TS 102 223 v18.3	8.20	IMEI	14
+TS 102 223 v18.3	8.22	Network measurement results	16
+TS 102 223 v18.3	8.39	Date-time and time zone	26
+TS 102 223 v18.3	8.45	Language	2D
+TS 102 223 v18.3	8.61	Access technology	3F
+TS 102 223 v18.3	8.63	Service record	41
+TS 102 223 v18.3	8.69	ESN	-
+TS 102 223 v18.3	8.74	IMEISV	62
+TS 102 223 v18.3	8.75	Network search mode	65
+TS 102 223 v18.3	8.76	Battery State	63
+TS 102 223 v18.3	8.81	MEID	-
+TS 102 223 v18.3	8.90	Broadcast Network information	7A
+TS 102 223 v18.3	8.105	Supported radio access technologies	34
+TS 102 223 v18.3	8.30	Call control requested action	27
+TS 102 223 v18.3	8.33	Card reader status	20
+TS 102 223 v18.3	8.57	Card reader identifier	3A
+TS 102 223 v18.3	8.34	Card ATR	21
+TS 102 223 v18.3	8.36	R-APDU	23
+TS 102 223 v18.3	8.37	Timer identifier	24
+TS 102 223 v18.3	8.38	Timer value	25
+TS 102 223 v18.3	8.41	AT response	29
+TS 102 223 v18.3	8.53	Channel data	36
+TS 102 223 v18.3	8.56	Channel status	38
+TS 102 223 v18.3	8.54	Channel data length	37
+TS 102 223 v18.3	8.52	Bearer description	35
+TS 102 223 v18.3	8.55	Buffer size	39
+TS 102 223 v18.3	8.67	Service availability	45
+TS 102 223 v18.3	8.58	Other Address	3E
+TS 102 223 v18.3	8.79	Frames Information	67
+TS 102 223 v18.3	8.101	SA template	23
+TS 102 223 v18.3	8.104	DNS Server Address	40
+TS 102 223 v18.3	8.98	eCAT sequence number	21
+TS 102 223 v18.3	8.100	MAC	60
+TS 102 223 v18.3	8.99	Encrypted TLV list	22
+TS 31.111 v19.4	8.6	Command details	01
+TS 31.111 v19.4	8.7	Device identities	02
+TS 31.111 v19.4	8.12	Result	03
+TS 31.111 v19.4	8.8	Duration	04
+TS 31.111 v19.4	8.15	Text string	0D
+TS 31.111 v19.4	8.10	Item identifier	10
+TS 31.111 v19.4	8.19	Location Information	13
+TS 31.111 v19.4	8.20	IMEI	14
+TS 31.111 v19.4	8.29	BCCH channel list	1D
+TS 31.111 v19.4	8.39	Date-Time and Time zone	26
+TS 31.111 v19.4	8.45	Language	2D
+TS 31.111 v19.4	8.46	Timing Advance	2E
+TS 31.111 v19.4	8.62	Access Technology	3F
+TS 31.111 v19.4	8.83	I-WLAN Identifier	4A
+TS 31.111 v19.4	8.85	IMEISV	62
+TS 31.111 v19.4	8.86	Network search mode	65
+TS 31.111 v19.4	8.87	Battery State	63
+TS 31.111 v19.4	8.100	CSG ID list	7E
+TS 31.111 v19.4	8.129	SSID	4A
+TS 31.111 v19.4	8.130	BSSID	09
+TS 31.111 v19.4	8.131	HESSID	0A
+TS 31.111 v19.4	8.134	E-UTRAN/Satellite E-UTRAN Primary Timing Advance	09
+TS 31.111 v19.4	8.140	IP address list	69
+TS 31.111 v19.4	8.141	Surrounding macrocells	52
+TS 31.111 v19.4	8.144	NG-RAN/Satellite NG-RAN Primary Timing Advance	31
+TS 31.111 v19.4	8.147	CAG cell selection status	55
+TS 31.111 v19.4	8.148	CAG information list	56
+TS 31.111 v19.4	8.149	CAG Human-readable network name list	57
+TS 31.111 v19.4	8.22	Network Measurement Results	16
+TS 31.111 v19.4	8.119	E-UTRAN/ Satellite E-UTRAN Inter-frequency Network	79
+TS 31.111 v19.4	8.58	Other Address	3E
+TS 31.111 v19.4	8.30	Call control requested action	27
+TS 31.111 v19.4	8.33	Card reader status	20
+TS 31.111 v19.4	8.57	Card reader identifier	3A
+TS 31.111 v19.4	8.34	Card ATR	21
+TS 31.111 v19.4	8.36	R-APDU	23
+TS 31.111 v19.4	8.37	Timer identifier	24
+TS 31.111 v19.4	8.38	Timer value	25
+TS 31.111 v19.4	8.41	AT Response	29
+TS 31.111 v19.4	8.53	Channel data	36
+TS 31.111 v19.4	8.56	Channel status	38
+TS 31.111 v19.4	8.54	Channel data length	37
+TS 31.111 v19.4	8.52	Bearer description	35
+TS 31.111 v19.4	8.55	Buffer size	39
+TS 31.111 v19.4	8.68	Service Availability	45
+TS 31.111 v19.4	8.64	Service Record	41
+TS 31.111 v19.4	8.81	Frames Information	67
+TS 31.111 v19.4	8.145	Slices information (served)	56
+TS 31.111 v19.4	8.152	Allowed Slices Information with S-NSSAI mapping	77
+TS 31.111 v19.4	8.154	Partial NSSAI	79
+TS 31.111 v19.4	8.156	Allowed Slices Information	78
+TS 31.111 v19.4	8.159	DNN list	7C
+TS 31.111 v19.4	8.151	Rejected slices information with S-NSSAI mapping	57
+TS 31.111 v19.4	8.153	Rejected slices information	31
+TS 31.111 v19.4	8.158	More Data	4B

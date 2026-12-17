@@ -1,0 +1,101 @@
+# TS 103 481 v16.6 Table 4.2 a) with the card's answers to Table 4.1 and the option rows of design/coverage.tsv (derived by tests/test_ts103481_table.py; not edited by hand): clause, status in the table, applicability to the card, why, title. 100 test cases: 66 M, 13 open, 19 excluded, 2 FFS.
+6.2.2.1	M	M	M in the table	Test case 1: A command session with C-APDU TLV Structure with definite length coding
+6.2.2.2	M	M	M in the table	Test case 2: A command session containing multiple commands with C-APDU TLV Structure with definite length coding - Bad Format
+6.2.2.3	M	M	M in the table	Test case 3: A command session with C-APDU TLV Structure with indefinite length coding
+6.2.2.4	M	M	M in the table	Test case 4: A command session with C-APDU TLV Structure with indefinite length coding - Bad Format
+6.2.2.5	M	M	M in the table	Test case 5: A command session with Immediate Action TLV Structure with definite length coding - Normal Format
+6.2.2.6	M	M	M in the table	Test case 6: A command session with Immediate Action TLV Structure with definite length coding - Referenced Format
+6.2.2.7	C011	M	C011 gives M, as O_SMS (Y)	Test case 7: A command session with Immediate Action TLV Structure with definite length coding - Immediate Action Error
+6.2.2.8	M	M	M in the table	Test case 8: A command session with Immediate Action TLV Structure with indefinite length coding - Normal Format
+6.2.2.9	M	M	M in the table	Test case 9: A command session with Immediate Action TLV Structure with indefinite length coding - Referenced Format
+6.2.2.10	C011	M	C011 gives M, as O_SMS (Y)	Test case 10: A command session with Immediate Action TLV Structure with indefinite length coding - Immediate Action Error
+6.2.2.11	M	M	M in the table	Test case 11: A command session with Error Action TLV Structure with definite length coding - normal format
+6.2.2.12	M	M	M in the table	Test case 12: A command session with Error Action TLV Structure with definite length coding - Referenced format
+6.2.2.13	M	M	M in the table	Test case 13: A command session with Error Action TLV Structure with indefinite length coding - Normal format
+6.2.2.14	M	M	M in the table	Test case 14: A command session with Error Action TLV Structure with indefinite length coding - Referenced format
+6.2.2.15	C021	open: A62	C021 gives N/A, as O_SCRIPT_CHAINING (N); O_SCRIPT_CHAINING: A62	Test case 15: A command session with Script Chaining TLV Structure with definite length coding
+6.2.2.16	C021	open: A62	C021 gives N/A, as O_SCRIPT_CHAINING (N); O_SCRIPT_CHAINING: A62	Test case 16: A command session with Script Chaining TLV Structure with definite length coding (Script Chaining Error)
+6.2.2.17	C021	open: A62	C021 gives N/A, as O_SCRIPT_CHAINING (N); O_SCRIPT_CHAINING: A62	Test case 17: A command session with Script Chaining TLV Structure with indefinite length coding
+6.2.2.18	C021	open: A62	C021 gives N/A, as O_SCRIPT_CHAINING (N); O_SCRIPT_CHAINING: A62	Test case 18: A command session with Script Chaining TLV Structure with indefinite length coding (Script Chaining Error)
+6.4.1.1	C012	M	C012 gives M, as O_UICC_SHAR_RFM (Y)	Test case 1: A command session with a single SELECT command. Check access to the file tree
+6.4.1.2	C012	M	C012 gives M, as O_UICC_SHAR_RFM (Y)	Test case 2: A command session with multiple commands (SELECT, UPDATE BINARY, READ BINARY)
+6.4.1.3	C012	M	C012 gives M, as O_UICC_SHAR_RFM (Y)	Test case 3: A command session with multiple commands (SEARCH RECORD, UPDATE RECORD, INCREASE, READ RECORD)
+6.4.1.4	C023	M	C023 gives M, as O_SET_RETRIEVE_DATA (Y), O_UICC_SHAR_RFM (Y)	Test case 4: A command session with multiple commands (SET DATA, RETRIEVE DATA)
+6.4.1.5	C012	M	C012 gives M, as O_UICC_SHAR_RFM (Y)	Test case 5: A command session with multiple commands (ACTIVATE FILE, DEACTIVATE FILE)
+6.4.1.6	C012	M	C012 gives M, as O_UICC_SHAR_RFM (Y)	Test case 6: A command session with multiple commands (VERIFY PIN, CHANGE PIN)
+6.4.1.7	C012	M	C012 gives M, as O_UICC_SHAR_RFM (Y)	Test case 7: A command session with multiple commands (DISABLE PIN, ENABLE PIN)
+6.4.1.8	C012	M	C012 gives M, as O_UICC_SHAR_RFM (Y)	Test case 8: A command session with multiple commands (UNBLOCK PIN)
+6.4.1.9	C012	M	C012 gives M, as O_UICC_SHAR_RFM (Y)	Test case 5: A command session with multiple commands (CREATE FILE, RESIZE FILE, DELETE FILE)
+6.4.2.1	M	M	M in the table	Test case 1: A command session with a single SELECT command. Check access to the file tree
+6.4.2.2	M	M	M in the table	Test case 2: A command session with multiple commands (SELECT, UPDATE BINARY, READ BINARY)
+6.4.2.3	M	M	M in the table	Test case 3: A command session with multiple commands (SEARCH RECORD, UPDATE RECORD, INCREASE, READ RECORD)
+6.4.2.4	C022	M	C022 gives M, as O_SET_RETRIEVE_DATA (Y)	Test case 4: A command session with multiple commands (SET DATA, RETRIEVE DATA)
+6.4.2.5	M	M	M in the table	Test case 5: A command session with multiple commands (ACTIVATE FILE, DEACTIVATE FILE)
+6.4.2.6	M	M	M in the table	Test case 6: A command session with multiple commands (VERIFY PIN, CHANGE PIN)
+6.4.2.7	M	M	M in the table	Test case 7: A command session with multiple commands (DISABLE PIN, ENABLE PIN)
+6.4.2.8	M	M	M in the table	Test case 8: A command session with multiple commands (UNBLOCK PIN)
+6.4.2.9	M	M	M in the table	Test case 9: A command session with multiple commands (CREATE FILE, RESIZE FILE, DELETE FILE)
+6.5.1.1	M	M	M in the table	Test case 1: DELETE command
+6.5.2.1	M	M	M in the table	Test case 1: SET STATUS command within a command session
+6.5.3.1.1	M	M	M in the table	Test case 1: INSTALL [for load] as a single command in the session
+6.5.3.1.2	M	M	M in the table	Test case 2: INSTALL[for load] with memory management parameters
+6.5.3.2.1	C017	excluded: X12	C017 gives N/A, as O_SIM (N); O_SIM: A59 under X12	Test case 1: INSTALL[for install] with SIM File Access and Toolkit Application Specific Parameters
+6.5.3.2.2	C017	excluded: X12	C017 gives N/A, as O_SIM (N); O_SIM: A59 under X12	Test case 2: INSTALL[for install] with UICC System Specific Parameters and SIM File Access and Toolkit Application Specific Parameters
+6.5.3.2.3	M	M	M in the table	Test case 3: INSTALL[for install] with UICC System Specific Parameter "UICC Toolkit Application specific parameters field"
+6.5.3.2.4	M	M	M in the table	Test case 4: INSTALL[for install] with UICC System Specific Parameter "UICC Access Application specific parameters field"
+6.5.3.2.5	M	M	M in the table	Test case 5: INSTALL[for install] with UICC System Specific Parameter "UICC Administrative Access Application specific parameters field"
+6.5.3.2.6	M	M	M in the table	Test case 6: INSTALL[for install] with UICC System Specific Parameter "UICC Access Application specific parameters field" and "UICC Administrative Access Application specific parameters field" for the same ADF
+6.5.3.2.7	M	M	M in the table	Test case 7: INSTALL[for install] with UICC System Specific Parameter "UICC Access Application specific parameters field" and "UICC Administrative Access Application specific parameters field" for the same UICC file system
+6.5.3.2.8	C017	excluded: X12	C017 gives N/A, as O_SIM (N); O_SIM: A59 under X12	Test case 8: INSTALL[for install] with the maximum number of timers required for SIM Toolkit Application Specific Parameters set too high ('09')
+6.5.3.2.9	M	M	M in the table	Test case 9: INSTALL[for install] with the maximum number of timers required for UICC Toolkit Application Specific Parameters set too high ('09')
+6.5.3.2.10	C017	excluded: X12	C017 gives N/A, as O_SIM (N); O_SIM: A59 under X12	Test case 10: INSTALL[for install] with the maximum number of channels required for SIM Toolkit Application Specific Parameters set too high ('08')
+6.5.3.2.11	M	M	M in the table	Test case 11: INSTALL[for install] with the maximum number of channels required for UICC Toolkit Application Specific Parameters set too high ('08')
+6.5.3.2.12	M	M	M in the table	Test case 12: INSTALL[for install] with the maximum number of services required for UICC Toolkit Application Specific Parameters set too high ('09')
+6.5.3.2.13	C017	excluded: X12	C017 gives N/A, as O_SIM (N); O_SIM: A59 under X12	Test case 13: INSTALL[for install] with requested item identifier for SIM Toolkit Application Specific Parameters set to '128' (invalid value)
+6.5.3.2.14	M	M	M in the table	Test case 14: INSTALL[for install] with requested item identifier for UICC Toolkit Application Specific Parameters set to '128' (invalid value)
+6.5.3.2.15	C018	excluded: X12	C018 gives N/A, as O_CAT_TP (N), O_CREATE_APSD (N), O_SIM (N), O_SMS (Y); O_SIM: A59 under X12	Test case 15: INSTALL[for install] with Minimum Security Level field of SIM Toolkit Application different from zero
+6.5.3.2.16	C001	open: A61	C001 gives N/A, as O_CAT_TP (N), O_CREATE_APSD (N), O_SMS (Y); O_CREATE_APSD: A61	Test case 16: INSTALL[for install] with Minimum Security Level field of UICC Toolkit Application different from zero
+6.5.3.2.17	C018	excluded: X12	C018 gives N/A, as O_CAT_TP (N), O_CREATE_APSD (N), O_SIM (N), O_SMS (Y); O_SIM: A59 under X12	Test case 17: INSTALL[for install] with SPI1 insufficient for Minimum Security Level field of SIM Toolkit Application
+6.5.3.2.18	C001	open: A61	C001 gives N/A, as O_CAT_TP (N), O_CREATE_APSD (N), O_SMS (Y); O_CREATE_APSD: A61	Test case 18: INSTALL[for install] with SPI1 insufficient for Minimum Security Level field of UICC Toolkit Application
+6.5.3.2.19	C017	excluded: X12	C017 gives N/A, as O_SIM (N); O_SIM: A59 under X12	Test case 19: INSTALL[for install] SIM Toolkit Applications with Access Domain Parameter equal to '00' and 'FF'
+6.5.3.2.20	M	M	M in the table	Test case 20: INSTALL[for install] UICC Toolkit Applications with Access Domain Parameter equal to '00' and 'FF'
+6.5.3.2.21	C017	excluded: X12	C017 gives N/A, as O_SIM (N); O_SIM: A59 under X12	Test case 21: INSTALL[for install] SIM Toolkit Application with Access Domain Parameter equal to '00' and access condition set to 'NEVER'
+6.5.3.2.22	M	M	M in the table	Test case 22: INSTALL[for install] UICC Toolkit Application with Access Domain Parameter equal to '00' and access condition set to 'NEVER'
+6.5.3.2.23	C017	excluded: X12	C017 gives N/A, as O_SIM (N); O_SIM: A59 under X12	Test case 23: INSTALL[for install] SIM Toolkit Application with Access Domain Parameter not supported
+6.5.3.2.24	M	M	M in the table	Test case 24: INSTALL[for install] UICC Toolkit Application with Access Domain Parameter not supported
+6.5.3.2.25	M	M	M in the table	Test case 25: INSTALL[for install] UICC Toolkit Application with Access Domain Parameter equal to '02'
+6.5.3.2.26	C017	excluded: X12	C017 gives N/A, as O_SIM (N); O_SIM: A59 under X12	Test case 26: INSTALL[for install] SIM Toolkit Applications with Access Domain Parameter equal to '00' - independency from the CHV status at UICC-Terminal interface
+6.5.3.2.27	M	M	M in the table	Test case 27: INSTALL[for install] UICC Toolkit Applications with Access Domain Parameter equal to '00' - independency from the PIN status at UICC-Terminal interface
+6.5.3.2.28	C017	excluded: X12	C017 gives N/A, as O_SIM (N); O_SIM: A59 under X12	Test case 28: INSTALL[for install] of SIM Toolkit Applications with different Priority levels
+6.5.3.2.29	M	M	M in the table	Test case 29: INSTALL[for install] of UICC Toolkit Applications with different Priority levels
+6.5.3.2.30	C017	excluded: X12	C017 gives N/A, as O_SIM (N); O_SIM: A59 under X12	Test case 30: INSTALL[for install] SIM Toolkit Applets with same Priority levels
+6.5.3.2.31	M	M	M in the table	Test case 31: INSTALL[for install] UICC Toolkit Applets with same Priority levels
+6.5.3.2.32	C018	excluded: X12	C018 gives N/A, as O_CAT_TP (N), O_CREATE_APSD (N), O_SIM (N), O_SMS (Y); O_SIM: A59 under X12	Test case 32: INSTALL[for install] two SIM Toolkit Applications with identical TAR value
+6.5.3.2.33	C001	open: A61	C001 gives N/A, as O_CAT_TP (N), O_CREATE_APSD (N), O_SMS (Y); O_CREATE_APSD: A61	Test case 33: INSTALL[for install] two UICC Toolkit Applications with identical TAR value
+6.5.3.2.34	C018	excluded: X12	C018 gives N/A, as O_CAT_TP (N), O_CREATE_APSD (N), O_SIM (N), O_SMS (Y); O_SIM: A59 under X12	Test case 34: INSTALL[for install] SIM Toolkit Application with multiple TAR values
+6.5.3.2.35	C001	open: A61	C001 gives N/A, as O_CAT_TP (N), O_CREATE_APSD (N), O_SMS (Y); O_CREATE_APSD: A61	Test case 35: INSTALL[for install] UICC Toolkit Application with multiple TAR values
+6.5.3.2.36	C019	excluded: X12	C019 gives N/A, as O_CAT_TP (N), O_CREATE_APSD (N), O_Default_TAR (N), O_SIM (N), O_SMS (Y); O_SIM: A59 under X12	Test case 36: INSTALL[for install] SIM Toolkit Application without TAR value in the Install parameters, the AID contains TAR value
+6.5.3.2.37	C002	open: A50, A61	C002 gives N/A, as O_CAT_TP (N), O_CREATE_APSD (N), O_Default_TAR (N), O_SMS (Y); O_CREATE_APSD: A61; O_Default_TAR: A50	Test case 37: INSTALL[for install] UICC Toolkit Application without TAR value in the Install parameters, the AID contains TAR value
+6.5.3.2.38	C003	excluded: X1	C003 gives N/A, as O_RM_A (N); O_RM_A: A51 under X1	Test case 38: INSTALL[for install] for contactless application with Reader mode protocol data type A
+6.5.3.2.39	C004	excluded: X1	C004 gives N/A, as O_RM_B (N); O_RM_B: A52 under X1	Test case 39: INSTALL[for install] for contactless application with Reader mode protocol data type B
+6.5.3.2.40	C020	excluded: X1	C020 gives N/A, as O_CE (N); O_CE: A60 under X1	Test case 40: INSTALL[for install] for contactless application with Card Emulation mode
+6.5.3.2.41	C013	M	C013 gives M, as O_TK_DAP_DES (Y)	Test case 41: INSTALL[for install] with UICC System Specific Parameter "UICC Toolkit Application specific parameters field" and "UICC Toolkit parameters DAP" - DAP is calculated with DES
+6.5.3.2.42	C014	M	C014 gives M, as O_TK_DAP_AES (Y)	Test case 42: INSTALL[for install] with UICC System Specific Parameter "UICC Toolkit Application specific parameters field" and "UICC Toolkit parameters DAP" - DAP is calculated with AES
+6.5.3.2.43	C015	M	C015 gives M, as O_AD_DAP_DES (Y)	Test case 43: INSTALL[for install] UICC Toolkit Applications with Access Domain DAP using DES algorithm
+6.5.3.2.44	C016	M	C016 gives M, as O_AD_DAP_AES (Y)	Test case 44: INSTALL[for install] UICC Toolkit Applications with Access Domain DAP using AES algorithm
+6.5.4.1	C009	open: A54	C009 gives N/A, as O_ISD_DAP_DES (N); O_ISD_DAP_DES: A54	Test case 1: LOAD with DES for DAP verification
+6.5.5.1	M	M	M in the table	Test case 1: PUT KEY - create new 3DES 2 keys
+6.5.5.2	M	M	M in the table	Test case 2: PUT KEY - create new 3DES 3 keys
+6.5.5.4	M	M	M in the table	Test case 4: PUT KEY - create new 16 bytes AES keys
+6.5.5.5	M	M	M in the table	Test case 5: PUT KEY - create new 24 bytes AES keys
+6.5.5.6	M	M	M in the table	Test case 6: PUT KEY - create new 32 bytes AES keys
+6.5.6.1	M	M	M in the table	Test case 1: GET STATUS with different P1 values
+6.5.6.2	C008	M	C008 gives M, as O_P1_ADD_COM (Y)	Test case 2: GET STATUS with optional P1 values
+6.5.6.3	M	M	M in the table	Test case 3: GET STATUS returns Menu Entries in the LOCKED state
+6.5.7.1	M	M	M in the table	Test case 1: GET DATA for ISD
+6.5.7.2	M	M	M in the table	Test case 2: GET DATA for APSD
+6.5.8.1	FFS	FFS	FFS in the table: no requirement to test	Test case 1: STORE DATA
+6.5.8.2	FFS	FFS	FFS in the table: no requirement to test	Test case 2: STORE DATA with a Forbidden Load File List
+6.6.2.1	C005	open: A48	C005 gives N/A, as O_CAT_TP (N); O_CAT_TP: A48	Test case 1: Send Secured Data (READ BINARY) using Expanded and Compact format with the same TAR value
+6.6.2.2	C005	open: A48	C005 gives N/A, as O_CAT_TP (N); O_CAT_TP: A48	Test case 2: Send Secured Data (READ BINARY) using Expanded and Compact format with the same TAR value
+6.6.2.3	C005	open: A48	C005 gives N/A, as O_CAT_TP (N); O_CAT_TP: A48	Test case 3: PUSH Command, PoR required - No Error

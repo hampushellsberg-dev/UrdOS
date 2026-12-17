@@ -1,0 +1,70 @@
+# ETSI TS 102 384 V17.0.0 the conditions of the applicability table, read by tools/cat_conformance.py: condition, its text as printed
+C101 to C104	Void
+C105	IF A.1/3 AND A.1/41 THEN M ELSE N/A     -- O_Ucs2_Entry AND O_Ucs2_Entry_Cyrillic
+C106	Void
+C107	IF A.1/5 THEN M ELSE N/A                -- O_Help
+C108	IF A.1/6 THEN (O.1 OR O.2) ELSE N/A     -- O_Icons
+C109	IF A.1/7 THEN M ELSE N/A                -- O_Dual_Slot
+C110	IF (A.1/9 AND A.1/57) THEN M ELSE N/A   -- O_Run_At AND O_+CGMI
+C111	Void
+C112	IF A.1/11 THEN M ELSE N/A               -- O_Soft_key
+C113	Void
+C114	IF C110 AND C108 THEN M ELSE N/A        -- O_Run_At AND O_+CGMI AND O_Icons
+C115	Void
+C116	IF A1/07 AND A.1/8 THEN M ELSE N/A      -- O_Dual_Slot AND O_Detach_Rdr
+C117	Void
+C118	IF A.1/15 AND A.1/41 THEN M ELSE N/A    -- O_Ucs2_Disp AND O_Ucs2_Disp_Cyrillic
+C119	Void
+C120	IF A.1/20 THEN M ELSE N/A               -- O_D_NoResp
+C121 to C125	Void
+C126	IF A.1/24 THEN M ELSE N/A               -- O_Duration
+C127 to C131	Void
+C132	IF A.1/27 THEN M ELSE N/A               -- O_BIP_Local
+C133	IF A.1/37 THEN M ELSE N/A               -- O_Frames
+C134	Void
+C135	IF C110 ANC C133 THEN M ELSE N/A        -- O_Run-At AND O_+CGMI AND O_Frames
+C136 to C137	Void
+C138	IF A.1/39 THEN M ELSE N/A               -- O_Tones
+C139	IF A.1/35 THEN M ELSE N/A               -- O_Batt
+C140 to C141	Void
+C142	IF A.1/3 AND A.1/42 THEN M ELSE N/A     -- O_Ucs2_Entry AND O_UCS2_Chinese
+C143	IF A.1/15 AND A.1/42 THEN M ELSE N/A    -- O_Ucs2_Disp AND O_UCS2_Chinese
+C144	IF A.1/3 AND A.1/43 THEN M ELSE N/A     -- O_Ucs2_Entry AND O_UCS2_Katakana
+C145	IF A.1/15 AND A.1/43 THEN M ELSE N/A    -- O_Ucs2_Disp AND O_UCS2_Katakana
+C146	IF A.1/44 THEN M ELSE N/A               -- O_TAT_AL
+C147	IF A.1/45 THEN M ELSE N/A               -- O_TAT_AC
+C148	IF A.1/46 THEN M ELSE N/A               -- O_TAT_AR
+C149	IF A.1/47 THEN M ELSE N/A               -- O_TAT_FSN
+C150	IF A.1/48 THEN M ELSE N/A               -- O_TAT_FSL
+C151	IF A.1/49 THEN M ELSE N/A               -- O_TAT_FSS
+C152	IF A.1/50 THEN M ELSE N/A               -- O_TAT_SN
+C153	IF A.1/51 THEN M ELSE N/A                  -- O_TAT_SB
+C154	IF A.1/52 THEN M ELSE N/A                  -- O_TAT_SI
+C155	IF A.1/53 THEN M ELSE N/A                  -- O_TAT_SU
+C156	IF A.1/54 THEN M ELSE N/A                  -- O_TAT_SS
+C157	IF A.1/55 THEN M ELSE N/A                  -- O_TAT_STFC
+C158	IF A.1/56 THEN M ELSE N/A                  -- O_TAT_STBC
+C159	IF C110 AND C118 THEN M ELSE N/A           -- O_Run_At AND O_+CGMI AND O_Ucs2_Disp AND O_Ucs2_Disp_Cyrillic
+C160	IF C110 AND C143 THEN M ELSE N/A           -- O_Run_At AND O_+CGMI AND O_Ucs2_Disp AND O_Ucs2_Disp_Chinese
+C161	IF C110 AND C145 THEN M ELSE N/A           -- O_Run_At AND O_+CGMI AND O_Ucs2_Disp AND O_Ucs2_Disp_Katakana
+C162	IF A.1/58 THEN M ELSE N/A                  -- O_TCP_UICC_ServerMode
+C163	IF A.1/58 AND A.1/60 THEN M ELSE N/A       -- O_TCP_UICC_ServerMode AND O_BUFFER_SIZE
+C164	IF A.1/61 THEN M ELSE N/A                  -- O_TCP_Terminal_ServerMode
+C165	IF A.1/62 THEN M ELSE N/A                  -- O_UDP_Terminal_ServerMode
+C166	IF A.1/63 THEN M ELSE N/A                  -- O_Terminal_Applications
+C167	IF A.1/64 THEN M ELSE N/A                  -- O_Activate
+C168	IF A.1/65 THEN M ELSE N/A                  -- O_HCI_Connectivity_Event
+C169	IF A.1/66 THEN M ELSE N/A                  -- O_Broadcast_Network
+C170	IF A.1/67 THEN M ELSE N/A                  -- O_No_Type_ND
+C171	IF A.1/68 THEN M ELSE N/A                  -- O_No_Type_NK
+C172	IF A.1/69 THEN M ELSE N/A                  -- O_No_Type_NA
+C173	IF A.1/70 THEN M ELSE N/A                  -- O_No_Type_NS
+C174	IF A.1/71 THEN M ELSE N/A                  -- O_No_Type_NL
+C175	IF A.1/72 THEN M ELSE N/A                  -- O_CL_State_CR
+C176	IF A.1/73 THEN M ELSE N/A                  -- O_Terminal_ServerMode_Confirm_Param
+C177	IF A.1/74 THEN M ELSE N/A                  -- O_Direct_Com_Channel
+C178	IF NOT A.1/67 THEN M ELSE N/A              -- NOT O_No_Type_ND
+C179	IF A.1/76 THEN M ELSE N/A                  -- O_LSI_Platform_Reset
+O.1	IF (the Terminal supports icons as defined in record 1 of EF(IMG), tests x.1A M ELSE tests x.1B M (where x is the expected sequence number value).
+O.2	IF the Terminal supports icons as defined in record 2 of EF(IMG), tests x.2A M ELSE x.2B M (where x is the expected sequence number value).
+O.3	Void.

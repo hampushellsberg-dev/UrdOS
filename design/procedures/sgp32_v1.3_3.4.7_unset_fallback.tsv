@@ -1,0 +1,7 @@
+# GSMA SGP.32 v1.3 clause 3.4.7 Unsetting the Fallback Attribute for the target Profile (Figure 19): the
+# PSMO unsetFallbackAttribute. Pages 86 and 87. Start condition: the Fallback Mechanism is supported.
+step	actor	receives	checks	produces	results	page	verdict	code	test
+start	ISD-R	LoadEuiccPackage with unsetFallbackAttribute	the eIM signature and the replay counter (clause 3.3.1)	-	-	p087	card	core/src/eim_package.c:423 (checks)	tests/test_psmo.c:test_fallback_attribute
+1a	ISD-R	-	no Profile has the Fallback Attribute	PSMO result	unsetFallbackAttributeResult=noFallbackAttribute(2)	p087	card	core/src/psmo.c:850-852 (URDOS_EIM_UNSET_FALLBACK_NO_FALLBACK_ATTRIBUTE)	tests/test_psmo.c:test_fallback_attribute
+1b i	ISD-R	-	the Fallback Profile disabled	its attribute unset	unsetFallbackAttributeResult=ok(0); unsetFallbackAttributeResult=undefinedError(127) when it cannot be written	p087	card	core/src/psmo.c:856-861 (URDOS_EIM_UNSET_FALLBACK_OK)	tests/test_psmo.c:test_fallback_attribute
+1b ii	ISD-R	-	the Fallback Profile enabled	PSMO result	unsetFallbackAttributeResult=fallbackProfileEnabled(3)	p087	card	core/src/psmo.c:853-855 (URDOS_EIM_UNSET_FALLBACK_FALLBACK_PROFILE_ENABLED)	tests/test_psmo.c:test_fallback_attribute

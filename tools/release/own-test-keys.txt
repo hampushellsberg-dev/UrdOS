@@ -1,0 +1,27 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# -----------------------------------------------------------------------------
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program. If not, see <https://www.gnu.org/licenses/>.
+#
+# Copyright (c) 2026 1oT OÜ. Authored by Hampus Hellsberg.
+# -----------------------------------------------------------------------------
+#
+# UrdOS's own test keys: keys invented for UrdOS's conformance tests, published with the source on purpose. Each is
+# marked TEST KEY where it is defined and protects nothing outside a test. The check before a push allows a private
+# or secret key as data only where a line here names it (path, array name, what it is; separated by tabs). No SGP.26
+# (GSMA) test key or certificate, and nothing made from them, is ever named here: those stay untracked and are taken
+# at build time from the SGP.26 test certificates (tools/vectors/sgp26_vectors.py).
+tests/test_scp11.c	SK_SD	SK.SD.ECKA of the security domain the SCP11b tests open a session with, invented
+tests/test_terminate.c	SECRET	a marker pattern the termination tests look for in a wiped store, invented
+tools/test_identity.py	SK_EUICC_NIST	SK.EUICC.ECDSA of the test identity, NIST P-256, invented (its certificate is made at build time)
+tools/test_identity.py	SK_EUICC_BRP	SK.EUICC.ECDSA of the test identity, brainpoolP256r1, invented (its certificate is made at build time)

@@ -1,0 +1,316 @@
+# The file system templates of Annex A of the TCA eUICC Profile Package specification v2.3.1, pages 57 to 78.
+# Read from the PDF by tools/saip_annex_a.py; not edited by hand. A cell's lines are joined by ' / '; '-' is an empty cell.
+# file	Ass. Serv.	FID	EF Name	File Type	NB Rec.	File / Rec Size	Access Rules	SFI	Default Value	Content Required	Parameters	Version	page
+template	mf	1	1	created-by-default	9.2 Files at MF level	page 59
+file	-	3F00	MF	MF	-	-	14	-	-	-	pinStatusTemplateDO	-	page 59
+file	-	2F05	EF PL	TR	NA	2	1	05	FF...FF	N	-	-	page 59
+file	-	2FE2	EF ICCID	TR	NA	10	11	-	-	Y	-	-	page 59
+file	-	2F00	EF DIR	LF	X	X	10	1E	-	Y	Record size, File size	-	page 59
+file	-	2F06	EF ARR	LF	X	X	10	-	-	Y	Record size, File size	-	page 59
+file	-	2F08	EF UMPC	TR	NA	5	10	08	eUICC Platform dependant	N See / Note	-	-	page 59
+note	NOTE: Only the second byte of this file may be changed. Modification of any other bytes may be ignored by the eUICC.
+template	cd	2	1	not-created-by-default	9.3 DF CD	page 59
+file	-	7F11	DF CD	DF	-	-	14	-	-	-	pinStatusTemplateDO	-	page 59
+file	-	6F01	EF LAUNCHPAD	TR	NA	X	2	-	-	Y	File size	-	page 59
+file	-	6F40 to / 6F7F	EF ICON	TR	NA	X	2	-	-	Y	File size	-	page 59
+template	telecom	3	1	not-created-by-default	9.4 DF TELECOM	page 60
+file	-	7F10	DF TELECOM	DF	-	-	14	-	-	-	pinStatusTemplateDO	-	page 60
+file	-	6F06	EF ARR	LF	X	X	10	-	-	Y	Record size, File size	-	page 60
+file	-	6F53	EF RMA	LF	X	X	3	-	-	Y	Record size, File size	-	page 60
+file	-	6F54	EF SUME	TR	NA	22	3	-	-	Y	-	-	page 60
+file	-	6FE0	EF ICE DN	LF	50	24	9	-	FF…FF	N	-	-	page 60
+file	-	6FE1	EF ICE FF	LF	X	X	9	-	FF…FF	N	Record size, File size	-	page 60
+file	12 and 91	6FE5	EF PSISMSC	LF	X	X	5	-	-	Y	Record size, File size	-	page 60
+file	-	5F50	DF GRAPHICS	DF	-	-	14	-	-	-	pinStatusTemplateDO	-	page 60
+file	-	4F20	EF IMG	LF	X	X	2	-	00 FF...FF	N	Record size, File size	-	page 60
+file	-	4F40 to / 4F7F	EF IIDF	TR	NA	X	2	-	FF…FF	N	File size	-	page 60
+file	-	4F21	EF ICE / GRAPHICS	BER / -TLV	NA	X	9	-	FF…FF	N	File size	-	page 60
+file	-	4F01	EF LAUNCH / SCWS	TR	NA	X	10	-	-	Y	File size	-	page 60
+file	-	4F80 to / 4FBF	EF ICON	TR	NA	X	10	-	-	Y	File size	-	page 60
+file	-	5F3A	DF / PHONEBOOK	DF	-	-	14	-	-	-	pinStatusTemplateDO	-	page 60
+file	-	4F30	EF PBR	LF	X	X	2	-	-	Y	Record size, File size	-	page 60
+file	-	4F38 to / 4F3F	EF EXT1	LF	X	13	5	-	00 FF … FF	N	File size, SFI	-	page 60
+file	-	4F40 to / 4F47	EF AAS	LF	X	X	5	-	FF…FF	N	Record size, File size	-	page 60
+file	-	4F48 to / 4F4F	EF GAS	LF	X	X	5	-	FF…FF	N	Record size, File size	-	page 60
+file	-	4F22	EF PSC	TR	NA	4	5	-	00 00 00 00	N	SFI	-	page 60
+file	-	4F23	EF CC	TR	NA	2	5	-	00 00	N	SFI	-	page 60
+file	-	4F24	EF PUID	TR	NA	2	5	-	00 00	N	SFI	-	page 60
+file	-	4F50 to / 4F57	EF IAP	LF	X	X	5	-	FF…FF	N	Record size, File size, SFI	-	page 60
+file	-	4F58 to / 4F5F	EF ADN	LF	X	X	5	-	FF…FF	N	Record size, File size, SFI	-	page 60
+file	-	4F60 to / 4F67	EF PBC	LF	X	2	5	-	00…00	N	File size, SFI	-	page 61
+file	-	4F68 to / 4F6F	EF ANR	LF	X	X	5	-	FF…FF	N	Record size, File size, SFI	-	page 61
+file	-	4F70 to / 4F77	EF PURI	LF	X	X	5	-	-	Y	Record size, File size, SFI	-	page 61
+file	-	4F78 to / 4F7F	EF EMAIL	LF	X	X	5	-	FF…FF	N	Record size, File size, SFI	-	page 61
+file	-	4F80 to / 4F87	EF SNE	LF	X	X	5	-	FF…FF	N	Record size, File size, SFI	-	page 61
+file	-	4F88 to / 4F8F	EF UID	LF	X	2	5	-	00 00	N	File size, SFI	-	page 61
+file	-	4F90 to / 4F97	EF GRP	LF	X	X	5	-	00…00	N	Record size, File size, SFI	-	page 61
+file	-	4F98 to / 4F9F	EF CCP1	LF	X	X	5	-	FF…FF	N	Record size, File size, SFI	-	page 61
+file	67	5F3B	DF / MULTIMEDIA	DF	-	-	14	-	-	-	pinStatusTemplateDO	-	page 61
+file	67	4F47	EF MML	BER / -TLV	NA	X	5	-	FF…FF	N	File size	-	page 61
+file	67	4F48	EF MMDF	BER / -TLV	NA	X	5	-	FF…FF	N	File size	-	page 61
+file	-	5F3C	DF MMSS	DF	-	-	14	-	-	-	pinStatusTemplateDO	-	page 61
+file	-	4F20	EF MLPL	TR	NA	X	2	01	-	Y	File size	-	page 61
+file	-	4F21	EF MSPL	TR	NA	X	2	02	-	Y	File size	-	page 61
+file	-	4F22	EF / MMSSMODE	TR	NA	1	2	03	-	Y	-	-	page 61
+note	Files with high update activity in this template are: EF CC and EF PUID.
+template	usim	4	1	created-by-default	9.5.1 Mandatory USIM EFs	page 62
+file	-	XXXX	ADF USIM	ADF	-	-	14	-	-	-	AID, Temporary FID, / pinStatusTemplateDO	-	page 62
+file	-	6F07	EF IMSI	TR	NA	9	2	07	-	Y	-	-	page 62
+file	-	6F06	EF ARR	LF	X	X	10	17	-	Y	Record size, File size	-	page 62
+file	-	6F08	EF Keys	TR	NA	33	5	08	07FF…FF	N	-	-	page 62
+file	-	6F09	EF KeysPS	TR	NA	33	5	09	07FF…FF	N	-	-	page 62
+file	-	6F31	EF HPPLMN	TR	NA	1	2	12	0A	N	-	-	page 62
+file	-	6F38	EF UST	TR	NA	14	2	04	-	Y	-	-	page 62
+file	2 or 89	6F3B	EF FDN	LF	20	26	8	-	FF…FF	N	-	-	page 62
+file	10	6F3C	EF SMS	LF	10	176	5	-	00 FF…FF	N	-	-	page 62
+file	12	6F42	EF SMSP	LF	1	38	5	-	FF...FF	N	-	-	page 62
+file	10	6F43	EF SMSS	TR	NA	2	5	-	FF FF	N	-	-	page 62
+file	19	6F46	EF SPN	TR	NA	17	10	-	-	Y	-	-	page 62
+file	2,6,34 / or 35	6F56	EF EST	TR	NA	1	8	05	-	Y	-	-	page 62
+file	-	6F5B	EF START-HFN	TR	NA	6	5	0F	F00000 F00000	N	-	-	page 62
+file	-	6F5C	EF THRESHOLD	TR	NA	3	2	10	FF FF FF	N	-	-	page 62
+file	-	6F73	EF PSLOCI	TR	NA	14	5	0C	FF FF FF FF FF FF FF FF FF FF 00 / 00 FF 01	N	-	-	page 62
+file	-	6F78	EF ACC	TR	NA	2	2	06	-	Y	-	-	page 62
+file	-	6F7B	EF FPLMN	TR	NA	12	5	0D	FF…FF	N	-	-	page 62
+file	-	6F7E	EF LOCI	TR	NA	11	5	0B	FFFFFFFFFFFFFF0000 FF 01	N	-	-	page 62
+file	-	6FAD	EF AD	TR	NA	4	10	03	00 00 00 02	N	-	-	page 62
+file	-	6FB7	EF ECC	LF	1	4	10	01	-	Y	-	-	page 62
+file	-	6FC4	EF NETPAR	TR	NA	128	5	-	FF…FF	N	-	-	page 63
+file	85	6FE3	EF EPSLOCI	TR	NA	18	5	1E	FFFFFFFFFFFFFFFFFFFFFFFF / FFFFFF0000 01	N	-	-	page 63
+file	85	6FE4	EF EPSNSC	LF	1	80	5	18	FF…FF	N	-	-	page 63
+note	Files with high update activity in this template are: EF Keys, EF KeysPS, EF START-HFN, EF PSLOCI, EF LOCI, EF NETPAR, EF EPSLOCI and EF EPSNSC.
+template	opt-usim	5	1	not-created-by-default	9.5.2 Optional USIM EFs	page 63
+file	-	6F05	EF LI	TR	NA	6	1	02	FF...FF	N	-	-	page 63
+file	13	6F37	EF ACMmax	TR	NA	3	5	-	000000	N	-	-	page 63
+file	13	6F39	EF ACM	CY	1	3	7	-	000000	N	-	-	page 63
+file	17	6F3E	EF GID1	TR	NA	8	2	-	-	Y	-	-	page 63
+file	18	6F3F	EF GID2	TR	NA	8	2	-	-	Y	-	-	page 63
+file	21	6F40	EF MSISDN	LF	1	24	2	-	FF...FF	N	-	-	page 63
+file	13	6F41	EF PUCT	TR	NA	5	5	-	FFFFFF0000	N	-	-	page 63
+file	15	6F45	EF CBMI	TR	NA	10	5	-	FF...FF	N	-	-	page 63
+file	19	6F48	EF CBMID	TR	NA	10	2	0E	FF...FF	N	-	-	page 63
+file	4 or 89	6F49	EF SDN	LF	10	24	2	-	FF...FF	N	-	-	page 63
+file	3	6F4B	EF EXT2	LF	10	13	8	-	00 FF...FF	N	-	-	page 63
+file	5	6F4C	EF EXT3	LF	10	13	2	-	00 FF...FF	N	-	-	page 63
+file	16	6F50	EF CBMIR	TR	NA	20	5	-	FF...FF	N	-	-	page 63
+file	20	6F60	EF PLMNwAct	TR	NA	40	5	0A	Repeat FFFFFF0000	N	-	-	page 63
+file	42	6F61	EF OPLMNwAcT	TR	NA	40	2	11	Repeat FFFFFF0000	N	-	-	page 63
+file	43	6F62	EF HPLMNwAcT	TR	NA	5	2	13	Repeat FFFFFF0000	N	-	-	page 63
+file	36	6F2C	EF DCK	TR	NA	16	5	-	FF...FF	N	-	-	page 64
+file	37	6F32	EF CNL	TR	NA	30	2	-	FF...FF	N	-	-	page 64
+file	11	6F47	EF SMSR	LF	10	30	5	-	00 FF...FF	N	-	-	page 64
+file	6	6F4D	EF BDN	LF	10	25	8	-	FF...FF	N	-	-	page 64
+file	44	6F4E	EF EXT5	LF	10	13	5	-	00 FF...FF	N	-	-	page 64
+file	14	6F4F	EF CCP2	LF	5	15	5	16	FF...FF	N	-	-	page 64
+file	7	6F55	EF EXT4	LF	10	13	8	-	00 FF...FF	N	-	-	page 64
+file	35	6F57	EF ACL	TR	NA	101	8	-	00 FF…FF	N	-	-	page 64
+file	6	6F58	EF CMI	LF	10	11	2	-	FF...FF	N	-	-	page 64
+file	9	6F80	EF ICI	CY	20	38	5	14	FF…FF 000000 00 01FFFF	N	-	-	page 64
+file	8	6F81	EF OCI	CY	20	37	5	15	FF…FF 000000 01FFFF	N	-	-	page 64
+file	9	6F82	EF ICT	CY	1	3	7	-	000000	N	-	-	page 64
+file	8	6F83	EF OCT	CY	1	3	7	-	000000	N	-	-	page 64
+file	57	6FB1	EF VGCS	TR	NA	20	2	-	-	Y	-	-	page 64
+file	57	6FB2	EF VGCSS	TR	NA	7	5	-	-	Y	-	-	page 64
+file	58	6FB3	EF VBS	TR	NA	20	2	-	-	Y	-	-	page 64
+file	58	6FB4	EF VBSS	TR	NA	7	2	-	-	Y	-	-	page 64
+file	24	6FB5	EF eMLPP	TR	NA	2	2	-	-	Y	-	-	page 64
+file	25	6FB6	EF AaeM	TR	NA	1	5	-	00	N	-	-	page 64
+file	-	6FC3	EF HiddenKey	TR	NA	4	5	-	FF…FF	N	-	-	page 64
+file	45	6FC5	EF PNN	LF	10	16	10	19	-	Y	-	-	page 64
+file	46	6FC6	EF OPL	LF	5	18	10	1A	-	Y	-	-	page 64
+file	47	6FC7	EF MBDN	LF	3	24	5	-	-	Y	-	-	page 64
+file	47	6FC8	EF EXT6	LF	10	13	5	-	00 FF...FF	N	-	-	page 64
+file	47	6FC9	EF MBI	LF	10	5	5	-	-	Y	-	-	page 64
+file	48	6FCA	EF MWIS	LF	10	6	5	-	00 00 00 00 00	N	-	-	page 64
+file	49	6FCB	EF CFIS	LF	10	16	5	-	01 00 FF...FF	N	-	-	page 64
+file	49	6FCC	EF EXT7	LF	10	13	5	-	00 FF...FF	N	-	-	page 64
+file	51	6FCD	EF SPDI	TR	NA	17	2	1B	-	Y	-	-	page 64
+file	52	6FCE	EF MMSN	LF	10	6	5	-	00 00 00 FF…FF	N	-	-	page 64
+file	53	6FCF	EF EXT8	LF	10	13	5	-	00 FF...FF	N	-	-	page 64
+file	52	6FD0	EF MMSICP	TR	NA	100	2	-	FF…FF	N	-	-	page 65
+file	52	6FD1	EF MMSUP	LF	X	X	5	-	FF…FF	N	Record size, / File size	-	page 65
+file	52 or / 55	6FD2	EF MMSUCP	TR	NA	100	5	-	FF…FF	N	-	-	page 65
+file	56	6FD3	EF NIA	LF	5	11	2	-	FF...FF	N	-	-	page 65
+file	64	6FD4	EF VGCSCA	TR	NA	X	2	-	00…00	N	File size	-	page 65
+file	65	6FD5	EF VBSCA	TR	NA	X	2	-	00…00	N	File size	-	page 65
+file	68	6FD6	EF GBABP	TR	NA	X	5	-	FF…FF	N	File size	-	page 65
+file	69	6FD7	EF MSK	LF	X	X	2	-	FF...FF	N	Record size, / File size	-	page 65
+file	69	6FD8	EF MUK	LF	X	X	2	-	FF...FF	N	Record size, / File size	-	page 65
+file	71	6FD9	EF EHPLMN	TR	NA	15	2	1D	FF…FF	N	-	-	page 65
+file	68	6FDA	EF GBANL	LF	X	X	2	-	FF...FF	N	Record size, / File size	-	page 65
+file	71 or / 73	6FDB	EF EHPLMNPI	TR	NA	1	2	-	00	N	-	-	page 65
+file	74	6FDC	EF LRPLMNSI	TR	NA	1	2	-	00	N	-	-	page 65
+file	68 or / 76	6FDD	EF NAFKCA	LF	X	X	2	-	FF…FF	N	Record size, / File size	-	page 65
+file	78	6FDE	EF SPNI	TR	NA	X	10	-	00 FF…FF	N	File size	-	page 65
+file	79	6FDF	EF PNNI	LF	X	X	10	-	00 FF…FF	N	Record size, / File size	-	page 65
+file	80	6FE2	EF NCP-IP	LF	X	X	2	-	-	Y	Record size, / File size	-	page 65
+file	-	6FE6	EF UFC	TR	NA	30	10	-	80 1E 60 C0 1E 90 00 80 04 00 / 00 00 / 00 00 00 00 00 F0 00 00 00 00 / 40 00 / 00 00 00 00 00 80	N	-	-	page 65
+file	96	6FE8	EF NASCONFIG	TR	NA	18	2	-	-	Y	-	-	page 65
+file	95	6FE7	EF UICCIARI	LF	X	X	2	-	-	Y	Record size, / File size	-	page 65
+file	97	6FEC	EF PWS	TR	NA	X	10	-	-	Y	File size	-	page 65
+file	2 or 99	6FED	EF FDNURI	LF	X	X	8	-	FF…FF	N	Record size, / File size	-	page 65
+file	6 or 99	6FEE	EF BDNURI	LF	X	X	8	-	FF…FF	N	Record size, / File size	-	page 65
+file	4 or 99	6FEF	EF SDNURI	LF	X	X	2	-	FF…FF	N	Record size, / File size	-	page 65
+file	102	6FF0	EF IWL	LF	X	X	3	-	-	Y	Record size, / File size	-	page 65
+file	102	6FF1	EF IPS	CY	X	4	10	-	FF…FF	N	File size	-	page 65
+file	102	6FF2	EF IPD	LF	X	X	3	-	FF…FF	N	Record size, / File size	-	page 65
+note	Files with high update activity in this template are: EF ACM, EF ICI, EF OCI, EF ICT, EF OCT, EF MWIS, EF MSK, EF IPS and EF IPD.
+template	phonebook	6	1	not-created-by-default	9.5.3 DF Phonebook	page 66
+template	gsm-access	7	1	not-created-by-default	9.5.4 DF GSM-ACCESS	page 67
+file	27	5F3B	DF GSM- / ACCESS	DF	-	-	14	-	-	-	pinStatusTemplateDO	-	page 67
+file	27	4F20	EF Kc	TR	NA	9	5	01	FF FF FF FF FF FF FF FF 07	N	-	-	page 67
+file	27	4F52	EF KcGPRS	TR	NA	9	5	02	FF FF FF FF FF FF FF FF 07	N	-	-	page 67
+file	39	4F63	EF CPBCCH	TR	NA	10	5	-	FF..FF	N	-	-	page 67
+file	40	4F64	EF InvScan	TR	NA	1	2	-	00	N	-	-	page 67
+note	Files with high update activity in this template are: EF Kc, EF KcGPRS and EF CPBCCH.
+template	df-5gs	13	1	not-created-by-default	9.5.11 DF 5GS	page 68
+file	122 to / 127, / 129 / and / 130	5FC0	DF 5GS	DF	-	-	14	-	-	-	pinStatusTemplateDO	-	page 68
+file	122	4F01	EF / 5GS3GPPLOCI	TR	NA	20	5	01	FFFFFFFFFFFFFFFFFFFFFFF / FFFFFFFFF00000001	N	-	-	page 68
+file	122	4F02	EF / 5GSN3GPPLOCI	TR	NA	20	5	02	FFFFFFFFFFFFFFFFFFFFFFF / FFFFFFFFF00000001	N	-	-	page 68
+file	122	4F03	EF / 5GS3GPPNSC	LF	1	57	5	03	FF..FF	N	-	-	page 68
+file	122	4F04	EF / 5GSN3GPPNSC	LF	1	57	5	04	FF..FF	N	-	-	page 68
+file	123	4F05	EF / 5GAUTHKEYS	TR	NA	110	5	05	FF..FF	N	-	-	page 68
+file	126	4F06	EF UAC_AIC	TR	NA	4	2	06	-	Y	-	-	page 68
+file	124	4F07	EF / SUCI_Calc_Info	TR	NA	X	2	07	FF..FF	N	File size	-	page 68
+file	129	4F08	EF OPL5G	LF	X	10	10	08	FF..FF	N	File size	-	page 68
+file	130	4F09	EF NSI	TR	NA	X	2	09	-	Y	File size	-	page 68
+file	124	4F0A	EF / Routing_Indicator	TR	NA	4	2	0A	F0FFFFFF	N	-	-	page 68
+note	Files with high update activity in this template are: EF 5GS3GPPLOCI, EF 5GSN3GPPLOCI, EF 5GS3GPPNSC, EF 5GSN3GPPNSC and EF 5GAUTHKEYS.
+template	df-saip	14	1	not-created-by-default	9.5.12 DF SAIP	page 68
+file	124 / and / 125	5FD0	DF SAIP	DF	-	-	14	-	-	-	pinStatusTemplateDO	-	page 69
+file	125	4F01	EF / SUCI_Calc_Info_ / USIM	TR	NA	X	3	-	FF..FF	N	File size	-	page 69
+note	Files with high update activity in this template are: none.
+template	isim	8	1	created-by-default	9.6.1 Mandatory ISIM EFs	page 69
+file	-	XXXX	ADF ISIM	ADF	-	-	14	-	-	-	AID, Temporary FID, / pinStatusTemplateDO	-	page 69
+file	-	6F02	EF IMPI	TR	NA	X	2	02	-	Y	File size	-	page 69
+file	-	6F04	EF IMPU	LF	1	X	2	04	-	Y	Record size	-	page 69
+file	-	6F03	EF Domain	TR	NA	X	2	05	-	Y	File size	-	page 69
+file	-	6F07	EF IST	TR	NA	14	2	07	-	Y	-	-	page 69
+file	-	6FAD	EF AD	TR	NA	3	10	03	000000	N	-	-	page 69
+file	-	6F06	EF ARR	LF	X	X	10	06	-	Y	Record size, File size	-	page 69
+template	opt-isim	9	1	not-created-by-default	9.6.2 Optional ISIM EFs	page 70
+file	1 or 5	6F09	EF P-CSCF	LF	1	X	2	-	-	Y	Record size	-	page 70
+file	6 or 8	6F3C	EF SMS	LF	10	176	5	-	00 FF…FF	N	-	-	page 70
+file	8	6F42	EF SMSP	LF	1	38	5	-	FF...FF	N	-	-	page 70
+file	6 or 8	6F43	EF SMSS	TR	NA	2	5	-	FFFF	N	-	-	page 70
+file	7or 8	6F47	EF SMSR	LF	10	30	5	-	FF...FF	N	-	-	page 70
+file	2	6FD5	EF GBABP	TR	NA	X	5	-	FF…FF	N	File size	-	page 70
+file	2	6FD7	EF GBANL	LF	X	X	2	-	FF...FF	N	Record size, File size	-	page 70
+file	2 or 4	6FDD	EF NAFKCA	LF	X	X	2	-	FF…FF	N	Record size, File size	-	page 70
+file	10	6FE7	EF UICCIARI	LF	X	X	2	-	-	Y	Record size, File size	-	page 70
+template	csim	10	1	created-by-default	9.7.1 Mandatory CSIM EFs	page 71
+file	-	XXXX	ADF CSIM	ADF	-	-	14	-	-	-	AID, Temporary FID, / pinStatusTemplateDO	-	page 71
+file	-	6F06	EF ARR	LF	X	X	10	17	-	Y	Record size, File size	-	page 71
+file	-	6F21	EF CALL_COUNT	CY	10	2	7	-	00 00	N	-	-	page 71
+file	-	6F22	EF IMSI_M	TR	NA	10	6	04	00…00	N	-	-	page 71
+file	-	6F23	EF IMSI_T	TR	NA	10	6	05	00…00	N	-	-	page 71
+file	-	6F24	EF TMSI	TR	NA	16	13	06	00 00 00 00 00 00 00 00 00 / FF FF FF FF 00 00 00	N	-	-	page 71
+file	-	6F25	EF AH	TR	NA	2	5	-	00 00	N	-	-	page 71
+file	-	6F26	EF AOP	TR	NA	1	5	-	-	Y	-	-	page 71
+file	-	6F27	EF ALOC	TR	NA	7	5	-	-	Y	-	-	page 71
+file	-	6F28	EF CDMAHOME	LF	X	5	5	0C	00...00	N	File size	-	page 71
+file	-	6F29	EF ZNREGI	LF	X	8	5	-	00…00	N	File size	-	page 71
+file	-	6F2A	EF SNREGI	TR	NA	7	5	0D	-	Y	-	-	page 71
+file	-	6F2B	EF DISTREGI	TR	NA	8	5	-	00…00	N	-	-	page 71
+file	-	6F2C	EF ACCOLC	TR	NA	1	2	03	-	Y	-	-	page 71
+file	-	6F2D	EF TERM	TR	NA	1	5	-	-	Y	-	-	page 71
+file	-	6F2F	EF ACP	TR	NA	7	5	-	-	Y	-	-	page 71
+file	-	6F30	EF PRL	TR	NA	X	2	07	-	Y	File size	-	page 71
+file	-	6F31	EF RUIMID	TR	NA	5	4	-	-	Y	-	-	page 71
+file	-	6F32	EF CSIM_ST	TR	NA	6	2	02	-	Y	-	-	page 71
+file	-	6F33	EF SPC	TR	NA	3	3	-	00…00	N	-	-	page 71
+file	-	6F34	EF OTAPASPC	TR	NA	1	5	-	00	N	-	-	page 72
+file	-	6F35	EF NAMLOCK	TR	NA	1	5	-	-	Y	-	-	page 72
+file	-	6F36	EF OTA	TR	NA	17	2	-	-	Y	-	-	page 72
+file	-	6F37	EF SP	TR	NA	1	2	-	-	Y	-	-	page 72
+file	-	6F38	EF ESN_MEID_ME	TR	NA	8	10	-	00…00	N	-	-	page 72
+file	-	6F3A	EF LI	TR	NA	6	1	0A	FF…FF	N	-	-	page 72
+file	-	6F42	EF USGIND	TR	NA	1	2	-	-	Y	-	-	page 72
+file	-	6F43	EF AD	TR	NA	3	10	01	00…00	N	-	-	page 72
+file	-	6F45	EF MAX_PRL	TR	NA	4	2	-	-	Y	-	-	page 72
+file	-	6F46	EF SPCS	TR	NA	1	12	-	-	Y	-	-	page 72
+file	-	6F55	EF MECRP	TR	NA	3	5	-	00..00	N	-	-	page 72
+file	-	6F70	EF HOME_TAG	TR	NA	X	2	-	-	Y	File size	-	page 72
+file	-	6F71	EF GROUP_TAG	TR	NA	X	2	-	-	Y	File size	-	page 72
+file	-	6F72	EF SPECIFIC_TAG	TR	NA	X	2	-	-	Y	File size	-	page 72
+file	-	6F73	EF CALL_PROMPT	TR	NA	X	2	-	-	Y	File size	-	page 72
+note	Files with high update activity: EF CALL_COUNT, EF TMSI, EF ALOC, EF ZNREGI, EF SNREGI and EF DISTREGI.
+template	opt-csim	11	1	not-created-by-default	9.7.2 Optional CSIM EFs	page 73
+file	-	6F2E	EF SSCI	TR	NA	1	5	-	-	Y	-	-	page 73
+file	2	6F3B	EF FDN	LF	20	26	8	-	FF…FF	N	-	-	page 73
+file	6	6F3C	EF SMS	LF	X	X	5	-	00 FF…FF	N	Record size, File size	-	page 73
+file	7	6F3D	EF SMSP	LF	X	X	5	-	FF…FF	N	Record size, File size	-	page 73
+file	6	6F3E	EF SMSS	TR	NA	X	5	-	FF…FF	N	File size	-	page 73
+file	-	6F3F	EF SSFC	TR	NA	X	5	-	-	Y	File size	-	page 73
+file	10	6F41	EF SPN	TR	NA	35	10	08	-	Y	-	-	page 73
+file	-	6F44	EF MDN	LF	X	11	5	-	-	Y	File size	-	page 73
+file	-	6F47	EF ECC	TR	NA	X	10	09	FF…FF	N	File size	-	page 73
+file	14,15	6F48	EF ME3GPDOPC	TR	NA	1	5	-	00	N	-	-	page 73
+file	14,15	6F49	EF 3GPDOPM	TR	NA	1	5	-	-	Y	-	-	page 73
+file	14	6F4A	EF SIPCAP	TR	NA	4	2	-	-	Y	-	-	page 73
+file	15	6F4B	EF MIPCAP	TR	NA	5	2	-	-	Y	-	-	page 73
+file	14	6F4C	EF SIPUPP	TR	NA	X	2	-	-	Y	File size	-	page 73
+file	15	6F4D	EF MIPUPP	TR	NA	X	2	-	-	Y	File size	-	page 73
+file	14	6F4E	EF SIPSP	TR	NA	1	5	-	-	Y	-	-	page 73
+file	15	6F4F	EF MIPSP	TR	NA	1	5	-	-	Y	-	-	page 73
+file	14	6F50	EF SIPPAPSS	TR	NA	X	5	-	-	Y	File size	-	page 73
+file	-	6F53	EF PUZL	TR	NA	X	2	-	-	Y	File size	-	page 73
+file	-	6F54	EF MAXPUZL	TR	NA	5	5	-	-	Y	-	-	page 73
+file	8	6F56	EF HRPDCAP	TR	NA	3	2	-	-	Y	-	-	page 73
+file	8	6F57	EF HRPDUPP	TR	NA	X	2	-	-	Y	File size	-	page 73
+file	-	6F58	EF CSSPR	TR	NA	1	2	-	FF	N	-	-	page 74
+file	8	6F59	EF ATC	TR	NA	1	2	-	-	Y	-	-	page 74
+file	-	6F5A	EF EPRL	TR	NA	X	2	0E	-	Y	File size	-	page 74
+file	9	6F5B	EF BCSMScfg	TR	NA	1	2	-	-	Y	-	-	page 74
+file	9	6F5C	EF BCSMSpref	TR	NA	1	5	-	FF	N	-	-	page 74
+file	9	6F5D	EF BCSMStable	LF	X	X	2	-	00 FF…FF	N	Record size, File size	-	page 74
+file	9	6F5E	EF BCSMSp	LF	X	2	5	-	FF FF	N	File size	-	page 74
+file	18	6F63	EF BAKPARA	LF	X	X	2	-	-	Y	Record size, File size	-	page 74
+file	18	6F64	EF UpBAKPARA	CY	X	X	2	-	-	Y	Record size, File size	-	page 74
+file	19	6F65	EF MMSN	LF	X	X	5	-	00 00 00 FF…FF	N	Record size, File size	-	page 74
+file	20	6F66	EF EXT8	LF	X	X	5	-	FF…FF	N	Record size, File size	-	page 74
+file	19	6F67	EF MMSICP	TR	NA	X	2	-	FF…FF	N	File size	-	page 74
+file	19	6F68	EF MMSUP	LF	X	X	5	-	FF…FF	N	Record size, File size	-	page 74
+file	19,21	6F69	EF MMSUCP	TR	NA	X	5	-	FF…FF	N	File size	-	page 74
+file	22	6F6A	EF AUTH_CAPABILITY	LF	X	5	2	-	00…00	N	File size	-	page 74
+file	16	6F6B	EF 3GCIK	TR	NA	32	2	0B	-	Y	-	-	page 74
+file	25	6F6C	EF DCK	TR	NA	20	5	-	-	Y	-	-	page 74
+file	23	6F6D	EF GID1	TR	NA	X	2	-	-	Y	File size	-	page 74
+file	24	6F6E	EF GID2	TR	NA	X	2	-	-	Y	File size	-	page 74
+file	26	6F6F	EF CDMACNL	TR	NA	X	2	-	-	Y	File size	-	page 74
+file	34	6F74	EF SF_EUIMID	TR	NA	7	4	-	-	Y	-	-	page 74
+file	2	6F75	EF EST	TR	NA	X	8	0F	-	Y	File size	-	page 74
+file	-	6F76	EF HIDDEN_KEY	TR	NA	4	5	-	-	Y	-	-	page 74
+file	17	6F77	EF LCSVER	TR	NA	X	2	-	-	Y	File size	-	page 74
+file	17	6F78	EF LCSCP	TR	NA	X	2	-	-	Y	File size	-	page 75
+file	4	6F79	EF SDN	LF	X	X	2	-	-	Y	Record size, File size	-	page 75
+file	3	6F7A	EF EXT2	LF	X	13	8	-	-	Y	File size	-	page 75
+file	5	6F7B	EF EXT3	LF	X	13	2	-	-	Y	File size	-	page 75
+file	28	6F7C	EF ICI	CY	X	X	5	10	-	Y	Record size, File size	-	page 75
+file	27	6F7D	EF OCI	CY	X	X	5	11	-	Y	Record size, File size	-	page 75
+file	29	6F7E	EF EXT5	LF	X	13	5	-	-	Y	File size	-	page 75
+file	33	6F7F	EF CCP2	LF	X	X	5	12	-	Y	Record size, File size	-	page 75
+file	-	6F80	EF AppLabels	TR	NA	X	2	-	-	Y	File size	-	page 75
+file	-	6F81	EF MODEL	TR	NA	126	5	-	FF..FF	N	-	-	page 75
+file	36	6F82	EF RC	TR	NA	X	10	-	-	Y	File size	-	page 75
+file	6	6F83	EF SMSCAP	TR	NA	4	2	-	-	Y	-	-	page 75
+file	35	6F84	EF MIPFlags	TR	NA	1	2	-	-	Y	-	-	page 75
+file	14	6F85	EF 3GPDUPPExt	TR	NA	X	2	-	-	Y	File size	-	page 75
+file	35	6F87	EF IPV6CAP	TR	NA	21	2	-	-	Y	-	-	page 75
+file	14	6F88	EF TCPConfig	TR	NA	2	2	-	-	Y	-	-	page 75
+file	14	6F89	EF DGC	TR	NA	3	2	-	-	Y	-	-	page 75
+file	37	6F8A	EF WAPBrowserCP	TR	NA	X	2	-	-	Y	File size	-	page 75
+file	37	6F8B	EF WAPBrowserBM	TR	NA	X	5	-	-	Y	File size	-	page 75
+file	19	6F8C	EF MMSConfig	TR	NA	8	2	-	-	Y	-	-	page 75
+file	38	6F8D	EF JDL	TR	NA	X	2	-	-	Y	File size	-	page 75
+note	Files with high update activity: EF SMS, EF SMSP, EF BCSMSpref, EF BCSMStable, EF BCSMSp, EF BAKPARA, EF UpBAKPARA, EF ICI, EF OCI and EF WAPBrowserBM Security, Identity, Mobility
+template	eap	12	1	not-created-by-default	9.8 EAP	page 76
+file	-	-	DF EAP	DF	-	-	14	-	-	-	FID, / pinStatusTemplateDO	-	page 76
+file	-	4F01	EF EAPKEYS	TR	NA	X	2	-	-	Y	File size	-	page 76
+file	-	4F02	EF EAPSTATUS	TR	NA	1	2	-	00	N	-	-	page 76
+file	-	4F03	EF PUId	TR	NA	X	2	-	-	Y	File size	-	page 76
+file	-	4F04	EF Ps	TR	NA	X	5	-	FF…FF	N	File size	-	page 76
+file	-	4F20	EF CurID	TR	NA	X	5	-	FF…FF	N	File size	-	page 76
+file	-	4F21	EF ReID	TR	NA	X	5	-	-	Y	File size	-	page 76
+file	-	4F22	EF Realm	TR	NA	X	5	-	-	Y	File size	-	page 76
+note	The files EF EAPKEYS, EF EAPSTATUS, EF Ps and EF CurID are High update activity files.

@@ -1,0 +1,178 @@
+# TCA test specification v3.4 Table 2 (pages 27 to 40): test case, its title (its heading in clause 8.2), then the status in each column: 2.1, 2.2, 2.3.1, 3.1, 3.2, 3.x with O_PP_V2, 3.3.1, 3.4.1. VOID for a void row. Read by tools/tca_test_spec.py.
+8.2.1.1	VOID	VOID
+8.2.1.2	Installing profile with PE-USIM before PE-MF, eUICC reports error	C006	C006	C006	C006	C006	NA	C006	C006
+8.2.1.3	Installing profile with PE-Application before PE-SecurityDomain, eUICC reports error	C007	C007	C007	C007	C007	NA	C007	C007
+8.2.1.4	Installing profile with PE-RFM before PE-SecurityDomain, eUICC reports error	C008	C008	C008	C008	C008	NA	C008	C008
+8.2.2.1	Error when cat-tp in ServicesList and eUICC does not support CAT_TP	NA	C029	C029	C029	C029	NA	C029	C029
+8.2.2.2	Error when package in eUICC-Mandatory-AIDs is not known	NA	C044	C044	C044	C044	NA	C044	C044
+8.2.2.3	Error when version in eUICC-Mandatory-AIDs is not supported	NA	C044	C044	C044	C044	NA	C044	C044
+8.2.2.4	No error when package and version in eUICC-Mandatory-AIDs is known and supported	NA	C044	C044	C044	C044	NA	C044	C044
+8.2.2.5	No error when profileType is of maximum length (Latin symbols)	NA	NA	C009	C009	C009	NA	C009	C009
+8.2.3.1	Installing USIM files by generic file management	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.3.2	Installing USIM files by template	C009	C009	C009	C009	C009	C058	C009	C009
+8.2.3.3	Installing USIM files by template with OPT-USIM-2	C009	C009	C009	C009	C009	C058	C009	C009
+8.2.3.4	Installing USIM files by template with BER-TLV files in the ServicesList	C012	C012	C012	C012	C012	C059	C012	C012
+8.2.3.5	Error when installing PE-USIM when eUICC does not support USIM	C003	C003	C003	C003	C003	NA	C003	C003
+8.2.3.6	Warning when installing USIM files by template with BER-TLV files in a non mandatory PE when eUICC does not support BER-TLV	C013	C013	C013	C013	C013	NA	C013	C013
+8.2.3.7	Warning when creating a DF with dfLink in a non mandatory PE when eUICC does not support dfLink	C015	C015	C015	C015	C015	NA	C015	C015
+8.2.3.9	Creating a DF with dfLink when eUICC supports dfLink and dfLink is in ServicesList	C016	C016	C016	C016	C016	NA	C016	C016
+8.2.3.10	Installing CSIM files by template	C018	C018	C018	C018	C018	C060	C018	C018
+8.2.3.11	Installing ISIM files by template	C020	C020	C020	C020	C020	C061	C020	C020
+8.2.3.12	Installing USIM files by template without content	NA	C009	C009	C009	C009	C058	C009	C009
+8.2.3.13	Creating file instances with and without explicitly set file ID	NA	C009	C009	C009	C009	C058	C009	C009
+8.2.3.14	Error when installing PE-CSIM when eUICC does not support CSIM	C022	C022	C022	C022	C022	NA	C022	C022
+8.2.3.15	Installing GSM-ACCESS files by template	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.3.16	Installing USIM Phonebook files by template	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.3.17	Installing EAP files by template	NA	C036	C036	C036	C036	NA	C036	C036
+8.2.3.18	Error when installing USIM files by template with BER-TLV files in a mandatory PE when eUICC does not support BER-TLV	C013	C013	C013	C013	C013	NA	C013	C013
+8.2.3.19	Installing USIM files by template using proprietaryEFInfo	NA	NA	C009	C009	C009	C058	C009	C009
+8.2.3.20	Installing profile with multiple FileManagement elements	C009	C009	C009	C009	C009	C058	C009	C009
+8.2.3.21	Installing multiple USIM by template	C051	C051	C051	C051	C051	C062	C051	C051
+8.2.3.22	Installing ISIM files by version2 template	NA	NA	NA	C064	C064	NA	C064	C064
+8.2.3.23	Installing TELECOM files by version2 template	NA	NA	NA	C012	C012	NA	C012	C012
+8.2.3.24	Creating a DF with linked EF	NA	NA	NA	C009	C009	NA	C009	C009
+8.2.3.25	Creating a EF using filePath	NA	NA	C009	C009	C009	NA	C009	C009
+8.2.3.26	Creating a EF using filePath of zero length	NA	NA	C009	C009	C009	NA	C009	C009
+8.2.3.27	Installing 5G files by template	NA	NA	C048	NA	NA	C063	NA	NA
+8.2.3.28	Installing 5G files by version2 template	NA	NA	NA	C056	C056	NA	C056	C056
+8.2.3.29	Installing OPT USIM files by version2 template	NA	NA	NA	C012	C012	NA	C012	C012
+8.2.3.30	Installing 5G files by version3 template with service 136 available	NA	NA	NA	C056	C056	NA	C056	C056
+8.2.3.31	Installing LTE Files within USIM and ISIM by template	C068	C068	C068	C069	C069	C083	C069	C069
+8.2.3.32	Installing 5G files by version4 template, SNPN and 5G PROSE files by template	NA	NA	NA	NA	NA	NA	C056	C056
+8.2.3.33	Installing OPT USIM files by version3 template	NA	NA	NA	NA	NA	NA	C012	C012
+8.2.3.34	Check EF UMPC file content (second byte) of profile package	NA	NA	NA	NA	M	NA	M	M
+8.2.3.35	Installing 5G PROSE files by template with Usage Information Reporting	NA	NA	NA	NA	NA	NA	NA	C091
+8.2.3.36	Installing TELECOM files by version3 template	NA	NA	NA	NA	NA	NA	NA	C012
+8.2.3.37	Installing SNPN and 5G PROSE files by version2 template	NA	NA	NA	NA	NA	NA	NA	C056
+8.2.3.38	Installing OPT USIM files by version4 template	NA	NA	NA	NA	NA	NA	NA	C012
+8.2.3.39	Creating an EF using linkPath with different fileDescriptor	NA	NA	NA	NA	NA	NA	NA	C009
+8.2.3.40	Creating a DF using dfLink with different fileDescriptor	NA	NA	NA	NA	NA	NA	NA	C016
+8.2.3.41	Installing USIM files by version4 template with GBAU_API	NA	NA	NA	NA	NA	NA	NA	C092
+8.2.3.42	Installing ISIM files by version3 template with GBAU_API	NA	NA	NA	NA	NA	NA	NA	C093
+8.2.3.43	Installing USIM files by template with USAT Application Pairing service	NA	NA	NA	NA	NA	NA	NA	C097
+8.2.4.1	Installing PE-AKAParameters with MILENAGE and sending AUTHENTICATE	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.4.2	Installing PE-AKAParameters with TUAK and sending AUTHENTICATE	C021	C021	C021	C021	C021	NA	C021	C021
+8.2.4.3	Installing PE-AKAParameters with usim-test-algorithm and sending AUTHENTICATE	C025	C025	C025	C025	C025	NA	C025	C025
+8.2.4.4	Installing PE-AKAParameters with TUAK with 256 bit key and restricted length and sending AUTHENTICATE	C026	C026	C026	C026	C026	NA	C026	C026
+8.2.4.5	Installing PE-AKAParameters with TUAK with 256 bit key and sending AUTHENTICATE	C028	C028	C028	C028	C028	NA	C028	C028
+8.2.4.6	Installing PE-AKAParameters with TUAK with numberOfKeccak and restricted length sending AUTHENTICATE	C026	C026	C026	C026	C026	NA	C026	C026
+8.2.4.7	Installing PE-AKAParameters with TUAK with numberOfKeccak and sending AUTHENTICATE	C028	C028	C028	C028	C028	NA	C028	C028
+8.2.4.8	Error when authCounterMax exceeded	C037	C037	C037	C037	C037	NA	C037	C037
+8.2.4.9	Test Milenage PIN verification and defined constants	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.4.10	Blocked SQN with wrap around deactivated	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.4.11	Testing SQN delta and age limit	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.4.12	Test usim-test-algorithm with 32 bit RES length	NA	C025	C025	C025	C025	NA	C025	C025
+8.2.4.13	Installing PE-CDMAParameters and send COMPUTE IP AUTHENTICATE in Simple IP CHAP Mode	C033	C033	C033	C033	C033	NA	C033	C033
+8.2.4.14	Installing PE-CDMAParameters and send COMPUTE IP AUTHENTICATE in HRPD Access Mode	C033	C033	C033	C033	C033	NA	C033	C033
+8.2.4.15	Installing PE-CDMAParameters and send COMPUTE IP AUTHENTICATE in Mobile IP Mode	C033	C033	C033	C033	C033	NA	C033	C033
+8.2.4.16	Installing USIM and ISIM with sharing NAA parameters	C020	C020	C020	C020	C020	NA	C020	C020
+8.2.4.17	Installing PE-AKAParameters with MILENAGE and sending AUTHENTICATE in 2G mode	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.4.18	Installing USIM and ISIM with shared SQN array	C020	C020	C020	C020	C020	NA	C020	C020
+8.2.4.19	Installing multiple PE-AKAParameters with MILENAGE and TUAK and sending AUTHENTICATE	C051	C051	C051	C051	C051	NA	C051	C051
+8.2.4.20	Installing PE-CDMAParameters with shortest Mobile IP authentication parameters	NA	NA	C033	C033	C033	NA	C033	C033
+8.2.4.21	Installing PE-AKAParameters with MILENAGE with ssimParameters and sending AUTHENTICATE	NA	NA	NA	NA	NA	NA	NA	C095
+8.2.4.22	Installing PE-AKAParameters with TUAK with ssimParameters and sending AUTHENTICATE	NA	NA	NA	NA	NA	NA	NA	C096
+8.2.5.1	Installing PINs in enabled state	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.5.2	Installing PINs in disabled state	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.5.3	Installing different PINs with different PUKs	NA	C009	C009	C009	C009	NA	C009	C009
+8.2.5.4	Checking the access domain validity of an RFM instance in case of a blocked PIN	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.5.5	Checking the PIN context of a Global PIN	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.5.6	Checking the PIN context of a Local PIN	NA	C009	C009	C009	C009	NA	C009	C009
+8.2.5.7	Checking the "PIN state change allowed" and "PIN state change not allowed" status	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.5.8	Checking the "PIN can be changed" and "PIN cannot be changed" status	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.5.9	Error when no consistency between pinStatusTemplateDO and PE PINCodes Local	NA	C031	C031	C031	C031	NA	C031	C031
+8.2.5.10	Checking Local PIN handling	NA	C009	C009	C009	C009	NA	C009	C009
+8.2.5.11	Checking the PIN context of a Local PIN	NA	C009	C009	C009	C009	NA	C009	C009
+8.2.5.12	Checking the update of Global PIN and ADM for IoT Minimal Profile	NA	NA	NA	NA	NA	NA	C074	C074
+8.2.5.13	Checking the update of Local PIN for IoT Minimal Profile	NA	NA	NA	NA	NA	NA	C074	C074
+8.2.5.14	Checking the default Global PIN1 for IoT Minimal Profile	NA	NA	NA	NA	NA	NA	C074	C074
+8.2.5.15	Checking the default Local PIN for IoT Minimal Profile	NA	NA	NA	NA	NA	NA	C074	C074
+8.2.6.1	Check mandatory elements in PE Security Domain	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.6.2	Check key list in PE Security Domain	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.6.3	Check number of keyComponent objects	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.6.4	Check sdPersoData	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.6.5	Check OTA HTTPs Personalisation	C082	C082	C082	C082	C082	NA	C082	C082
+8.2.6.8	Check installing an SSD under a self extradited SSD	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.6.9	Check initial counter is default when keyCounterValue absent	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.6.10	Error when installing KeyObject parameter not supported	C039	C039	C039	C039	C039	NA	C039	C039
+8.2.6.11	Check SCP parameters when both SCP80 and SCP02 is supported in SSD	C057	C057	C057	C057	C057	NA	C057	C057
+8.2.6.12	Check SCP parameters when SCP80 is supported in SSD	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.6.13	Check LCS when no value is provided in lifeCycleState parameter	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.6.14	Check OTA DNS Personalisation	NA	NA	NA	NA	C066	NA	C066	C066
+8.2.6.15	Check SSD-1 INSTALL [for install] command when MNO-SD is personalized with ETSI DAP Key	C067	C067	C067	C067	C009	NA	C009	C009
+8.2.6.16	Check failure of SSD-1 INSTALL [for install] command when MNO-SD is personalized with ETSI DAP Key	C067	C067	C067	C067	C009	NA	C009	C009
+8.2.6.17	Check installing PE Security Domain with specific load package and class AID-s	NA	NA	NA	NA	C009	NA	C009	C009
+8.2.6.18	Check processData for Security Domain	C070	C070	C070	C070	C009	NA	C009	C009
+8.2.6.19	Check Get Data returns correct SCP11-related parameters when SCP11 is supported in SSD	NA	NA	NA	NA	C071	NA	C071	C071
+8.2.6.20	Check SCP11 parameters when SCP11c authorization mechanism is supported in SSD	NA	NA	NA	NA	C072	NA	C072	C072
+8.2.6.21	Check SCP11 parameters when S16 mode is supported in SSD	NA	NA	NA	NA	C073	NA	C073	C073
+8.2.6.22	Check PE-SD Installation when CumulativeGrantedMemory is supported	NA	C077	C077	C077	C077	NA	C077	C077
+8.2.6.23	Check SCP03 parameters when S16 mode is supported in SSD	NA	NA	NA	NA	C090	NA	C090	C090
+8.2.6.24	Check OTA CoAP Personalisation	NA	NA	NA	NA	NA	NA	NA	C094
+8.2.7.1	Check Application PE and mandatory elements in ApplicationInstance	C044	C044	C044	C044	C044	NA	C044	C044
+8.2.7.2	Check all elements in ApplicationLoadPackage - taking size into account - PE application is mandatory	C004	C004	C004	C004	C004	NA	C004	C004
+8.2.7.3	Check all elements in ApplicationInstance	C044	C044	C044	C044	C044	NA	C044	C044
+8.2.7.4	Error when loading an Application PE and bad library is provided	C044	C044	C044	C044	C044	NA	C044	C044
+8.2.7.5	Check multiple ApplicationInstance	C044	C044	C044	C044	C044	NA	C044	C044
+8.2.7.6	Check processData	C044	C044	C044	C044	C044	NA	C044	C044
+8.2.7.7	Error when loading Application PE and the lifecycle of SD is not PERSONALISED	C044	C044	C044	C044	C044	NA	C044	C044
+8.2.7.8	Check all elements in ApplicationLoadPackage - taking size into account - PE application is not mandatory	C004	C004	C004	C004	C004	NA	C004	C004
+8.2.7.9	Check all elements in ApplicationInstance when eUICC supports tag list '5C' with tag 'CF'	C014	C014	C014	C014	C014	NA	C014	C014
+8.2.7.10	Check loaded libraries within a PE-Application	C044	C044	C044	C044	C044	NA	C044	C044
+8.2.7.11	Check PE-Application installation when Memory Management is supported	C023	C023	C023	C023	C023	NA	C023	C023
+8.2.7.12	Installing profile with contactless eUICC Mandatory service selected and userInteractionContactlessParameters, eUICC reports error	C027	C027	C027	C027	C027	NA	C027	C027
+8.2.7.13	Check the contactlessProtocolParameters (Type A Protocol) set inside the ApplicationInstance with contactless eUICC Mandatory service selected	C065	C065	C065	C065	C065	NA	C065	C065
+8.2.7.14	Check Application PE loaded using the SHA-1 algorithm for the "hashValue" related to the loadBlockObject	C005	C005	C005	C005	C005	NA	C005	C005
+8.2.7.15	Check Application PE installed setting the Additional Contactless Parameters (reader mode protocol data Type A) according to the ETSI TS 102.226	C080	C080	C080	C080	C080	NA	C080	C080
+8.2.7.16	Check Application PE installed setting the SIM File Access and Toolkit Parameters according to ETSI TS 102.226	C044	C044	C044	C044	C044	NA	C044	C044
+8.2.7.17	Check Application PE installed setting UICC System Specific Parameters according to ETSI TS 102.226	C044	C044	C044	C044	C044	NA	C044	C044
+8.2.7.18	Check the contactlessProtocolParameters (Type B Protocol) set inside the ApplicationInstance with contactless eUICC Mandatory service selected	C078	C078	C078	C078	C078	NA	C078	C078
+8.2.7.19	Check the contactlessProtocolParameters (Type F Protocol) set inside the ApplicationInstance with contactless eUICC Mandatory service selected	C079	C079	C079	C079	C079	NA	C079	C079
+8.2.7.20	Check Application PE installed setting the Additional Contactless Parameters (reader mode protocol data Type B) according to the ETSI TS 102.226	C081	C081	C081	C081	C081	NA	C081	C081
+8.2.7.21	Check Application PE installed with lifecycle parameter indicates SELECTABLE and LOCKED	NA	NA	NA	NA	NA	NA	NA	C044
+8.2.8.1	Installing PE-RFM with adfRFMAccess	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.8.2	Installing PE-RFM without adfRFMAccess	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.8.3	Installing profile with two difference PE-RFMs	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.8.4	Installing PE-RFM associated to SSD1	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.9.1	No error when installing non mandatory PE-NonStandard	C009	C009	C009	NA	NA	NA	NA	NA
+8.2.9.2	Error when installing mandatory PE-NonStandard	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.9.3	Warning when installing non mandatory PE-NonStandard	NA	NA	NA	C009	C009	NA	C009	C009
+8.2.11.1	Check unsupported major version	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.11.2	Check unsupported template in Profile Header	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.11.3	Check offset in eUICC Response with error	NA	C030	C030	C030	C009	NA	C009	C009
+8.2.11.4	Check unknown tag in Profile Package	NA	C009	C009	C009	C009	NA	C009	C009
+8.2.11.5	Warning if GBA not supported	NA	C052	C052	C052	C052	NA	C052	C052
+8.2.11.6	Warning if MBMS not supported	NA	C053	C053	C053	C053	NA	C053	C053
+8.2.11.7	Warning if GBA and MBMS not supported	NA	C054	C054	C054	C054	NA	C054	C054
+8.2.11.8	Error if GBA not supported	C052	C052	C052	C052	C052	NA	C052	C052
+8.2.11.9	Error if MBMS not supported	C053	C053	C053	C053	C053	NA	C053	C053
+8.2.11.10	Error if GBA and MBMS not supported	C054	C054	C054	C054	C054	NA	C054	C054
+8.2.11.11	No error if GBA and MBMS supported	C055	C055	C055	C055	C055	NA	C055	C055
+8.2.11.12	Error when template version is not supported in a mandatory PE MF	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.11.13	Error when template version is not supported in a non-mandatory PE MF	NA	NA	NA	NA	NA	NA	C009	C009
+8.2.11.14	Error when template version is not supported in a mandatory PE USIM	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.11.15	Warning when template version is not supported in a non-mandatory PE GSM ACCESS	C009	C009	C009	C009	C009	NA	C009	C009
+8.2.12.1	SUCI Calculation by default system application - IMSI-based SUPI, Profile A	NA	NA	C046	C046	C046	NA	C046	C046
+8.2.12.2	SUCI Calculation by default system application - IMSI-based SUPI, Profile B	NA	NA	C047	C047	C047	NA	C047	C047
+8.2.12.3	SUCI Calculation by default system application - IMSI-based SUPI, Null Scheme	NA	NA	C048	C048	C048	NA	C048	C048
+8.2.12.4	SUCI Calculation by default system application - NAI-based SUPI, Profile A	NA	NA	NA	C046	C046	NA	C046	C046
+8.2.12.5	SUCI Calculation by default system application - NAI-based SUPI, Profile B	NA	NA	NA	C047	C047	NA	C047	C047
+8.2.12.6	SUCI Calculation by default system application - NAI-based SUPI, Null Scheme	NA	NA	NA	C048	C048	NA	C048	C048
+8.2.12.7	SUCI Calculation by default system application - IMSI-based SUPI, Profile A, wrong Key Index	NA	NA	C046	C046	C046	NA	C046	C046
+8.2.12.8	SUCI Calculation by default system application - IMSI-based SUPI, Profile B, wrong Key Index	NA	NA	C047	C047	C047	NA	C047	C047
+8.2.12.9	SUCI Calculation by default system application - Error is returned when protection scheme is not supported	NA	NA	C048	C048	C048	NA	C048	C048
+8.2.12.10	SUCI Calculation by default system application with NSWO context - IMSI-based SUPI, Profile A	NA	NA	NA	NA	NA	NA	NA	C084
+8.2.12.11	SUCI Calculation by default system application with NSWO context - IMSI-based SUPI, Profile B	NA	NA	NA	NA	NA	NA	NA	C085
+8.2.12.12	SUCI Calculation by system application with NSWO context - IMSI-based SUPI, Null Scheme	NA	NA	NA	NA	NA	NA	NA	C086
+8.2.12.13	SUCI Calculation by default system application - SUCI NSWO context using Network Identifier for SNPN, IMSI-based SUPI, Profile A	NA	NA	NA	NA	NA	NA	NA	C087
+8.2.12.14	SUCI Calculation by default system application - SUCI NSWO context using Network Identifier for SNPN, IMSI-based SUPI, Profile B	NA	NA	NA	NA	NA	NA	NA	C088
+8.2.12.15	SUCI Calculation by default system application - SUCI NSWO context using Network Identifier for SNPN, IMSI-based SUPI, Null Scheme	NA	NA	NA	NA	NA	NA	NA	C089
+8.2.13.1	Installing IoT Minimal Profile by template	NA	NA	NA	NA	NA	NA	C074	C074
+8.2.13.2	Installing 5G files in IoT Minimal Profile by template	NA	NA	NA	NA	NA	NA	C075	C075
+8.2.13.3	Error when the installation of IoT Minimal Profile is not supported	NA	NA	NA	NA	NA	NA	C076	C076
+8.2.13.4	Installing USIM files by template with OPT-USIM in IoT Minimal Profile	NA	NA	NA	NA	NA	NA	C074	C074
+8.2.13.5	Installing IoT Minimal Profile containing Generic File Management	NA	NA	NA	NA	NA	NA	C074	C074
+8.2.13.6	Altering default access rule in IoT Minimal Profile	NA	NA	NA	NA	NA	NA	C074	C074
+8.2.13.7	Adding additional access rule in IoT Minimal Profile	NA	NA	NA	NA	NA	NA	C074	C074
+8.2.13.8	Removing default access rule in IoT Minimal Profile	NA	NA	NA	NA	NA	NA	C074	C074
+8.2.13.9	Changing USIM ef-arr from linked to independent file	NA	NA	NA	NA	NA	NA	C074	C074

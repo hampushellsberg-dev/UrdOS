@@ -1,0 +1,9 @@
+# GSMA SGP.32 v1.3 clause 3.4.5 Configure by IPA of Immediate Profile Enabling
+# (Figure 17), with ES10b.ConfigureImmediateProfileEnabling (clause 5.9.17).
+# Pages 82 and 83. Start condition: the eUICC holds no eIM Configuration Data.
+step	actor	receives	checks	produces	results	page	verdict	code	test
+1	IPA (IPAd)	-	-	ES10b.ConfigureImmediateProfileEnabling with immediateEnableFlag, defaultSmdpOid, defaultSmdpAddress (the IPAe's way is implementation specific: the card's own configuration)	-	p083	others	-	-
+1 card	ISD-R	ConfigureImmediateProfileEnablingRequest 'BF59'	the request reads, else '6A 80'	-	-	p083	card	core/src/psmo.c:1247-1249 (URDOS_SW_INCORRECT_DATA)	tests/test_psmo.c:test_requests_cut
+2	ISD-R	-	"If any eIM Configuration Data is already present in the eUICC, the eUICC SHALL return an error"	-	configImmediateEnableResult=associatedEimAlreadyExists(2)	p083	card	core/src/psmo.c:1250-1253 (URDOS_EIM_IMMEDIATE_ENABLING_ASSOCIATED_EIM_ALREADY_EXISTS)	sgp33 4.2.29.2.2 #01; tests/test_psmo.c:test_configure
+3, 4	ISD-R	immediateEnableFlag, defaultSmdpOid, defaultSmdpAddress	as clause 3.4.4 steps 1 and 2	stored; the address also GetEuiccConfiguredAddresses' default	configImmediateEnableResult=insufficientMemory(1); configImmediateEnableResult=undefinedError(127)	p083	card	core/src/psmo.c:1254-1260 (configure)	sgp33 4.2.29.2.1 #01,#02,#03
+5	ISD-R	-	-	"The eUICC returns ok to the IPA"	configImmediateEnableResult=ok(0)	p083	card	core/src/psmo.c:1260 (URDOS_SW_OK)	sgp33 4.2.29.2.1 #01

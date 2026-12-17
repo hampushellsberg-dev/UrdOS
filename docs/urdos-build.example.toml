@@ -1,0 +1,120 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# -----------------------------------------------------------------------------
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program. If not, see <https://www.gnu.org/licenses/>.
+#
+# Copyright (c) 2026 1oT OÜ. Authored by Hampus Hellsberg.
+# -----------------------------------------------------------------------------
+
+# urdos-build: an example configuration of test values only (site-docs/configuration/urdos-build.md). Every path
+# below is a placeholder for a file the user supplies: the tool carries no EUM, CI or OS key of any kind. Relative
+# paths are taken from this file's folder. Test identifiers only (SGP.26 EIDs, names under example.test).
+
+format = 1
+
+[board]
+target = "pico2"                       # "pico2" (a board file) or "workstation" (urdos-host --flash / --firmware)
+
+[os]
+version = "1.0.0"                      # euiccFirmwareVer (SGP.22 v2.7 clause 5.7.8)
+sgp22 = "2.7.0"                        # INFOOS3
+rollback = 1                           # the floor every image carries
+impact = "temporary"                   # INFOOS4: none, temporary or permanent
+reboots = 1                            # INFOOS5
+payload = "PLACEHOLDER/firmware.payload"   # the firmware as it lies in a slot, from the user's build
+boot_elf = "PLACEHOLDER/osboot.elf"        # the boot code's ELF, built with the boot-keys.h this tool writes
+
+[os.keys]
+operational = "PLACEHOLDER/os-operational.pem"  # signs images and orders
+operational_index = 0
+root = "PLACEHOLDER/os-root.pem"                # kept offline: rotations and recovery
+root_index = 1
+# A hybrid boot code (URDOS_OSBOOT_HYBRID) takes images and orders of format 2, signed with ECDSA and ML-DSA both.
+# Then every tier names its ML-DSA key file too (both or neither; test keys: os_image.py ml-keygen --test), and
+# the boot code is built with the boot-keys-pq.h of `urdos_build.py boot-keys --operational-ml ... --root-ml ...`:
+# operational_ml = "PLACEHOLDER/os-operational-ml.pem"
+# root_ml = "PLACEHOLDER/os-root-ml.pem"
+make = false                           # true: make the keys that are not there yet (mode 0600; never written over);
+                                       # on the Pico 2 refused: keygen and boot-keys first, the boot code holds them
+
+[identity]
+form = "make"                          # "make": the tool signs CERT.EUICC with the EUM key given; "import": your own
+number = 1                             # the individual identification number, EID digits 19 to 30
+ci = ["PLACEHOLDER/CERT_CI_SIG_NIST.der"]       # the CI certificates the card trusts, one to four
+
+[identity.nist]
+eum_cert = "PLACEHOLDER/CERT_EUM_SIG_NIST.der"
+eum_key = "PLACEHOLDER/SK_EUM_SIG_NIST.pem"
+
+[isd_r]
+default_smdp_address = "smdp.example.test"
+root_smds_address = "smds.example.test"
+sas_accreditation_number = "TEST-SAS-0001"
+lower_time_reference = "20261201000000"
+fault_limit = 10
+eim_inject_port = 0
+key_dek_policy = "enforced"
+
+[[isd_r.rat]]                          # SGP.22 v2.7 clause 2.9.2.2: all PPRs, all owners, consent required
+pprs = ["ppr1", "ppr2"]
+consent_required = true
+operators = [{ mcc_mnc = "EEEEEE", gid1 = "", gid2 = "" }]
+
+[ipae]                                 # The IPAe's settings; a key left out is the default
+poll_seconds = 3600
+lost_poll_seconds = 60
+loss_attempts = 5
+mcc_poll = true
+
+[isd_a]
+aid = "F05572644F5349534441"
+privileges = "80C000"
+life_cycle = "personalized"
+
+[[isd_a.keys]]                         # SCP03, key version '30': ENC, MAC, DEK (test values)
+key_version = "30"
+key_identifier = "01"
+key_access = "01"
+components = [{ type = "88", data = "404142434445464748494A4B4C4D4E4F" }]
+
+[[isd_a.keys]]
+key_version = "30"
+key_identifier = "02"
+key_access = "01"
+components = [{ type = "88", data = "505152535455565758595A5B5C5D5E5F" }]
+
+[[isd_a.keys]]
+key_version = "30"
+key_identifier = "03"
+key_access = "01"
+components = [{ type = "88", data = "606162636465666768696A6B6C6D6E6F" }]
+
+[[isd_a.keys]]                         # SCP80, key version '01': KIc and KID (test values)
+key_version = "01"
+key_identifier = "01"
+components = [{ type = "88", data = "707172737475767778797A7B7C7D7E7F" }]
+
+[[isd_a.keys]]
+key_version = "01"
+key_identifier = "02"
+counter = "0000000000"
+components = [{ type = "88", data = "808182838485868788898A8B8C8D8E8F", mac_length = 8 }]
+
+[profile]
+script = "PLACEHOLDER/profile.prov"    # or: package = "PLACEHOLDER/profile.der" (through tools/upp2prov.py)
+
+[store]
+# seed_file = "PLACEHOLDER/seed.bin"   # 32 octets for a reproducible store image; else drawn at random
+
+# [hpsim]
+# poll_interval = 86400                # TS 31.104 v19 clause 8.5: seconds between the HPSIM's polls; absent: one registration, no repeat

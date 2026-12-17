@@ -1,0 +1,1333 @@
+# case	step	direction	description (TCA eUICC Profile Package Interoperability Test Specification v3.4, clause 8.2.x.y.3; written by tools/tca_procedures.py)
+8.2.1.2	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.1.2	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |   -   status |         o invalid-request-format (5), OR |         o different from (0) |   -   identification of USIM-by-Generic-File-Management- |     1 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |   -   status |         o invalid-request-format (5), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -   identification of USIM-by-Generic-File-Management- |     1 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status |         o invalid-request-format (5), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -   identification of USIM-by-Generic-File-Management- |     1 |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.1.2	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.1.3	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.1.3	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |   -   status |         o invalid-request-format (5), OR |         o different from (0) |   -   identification of PE-Application-1USIM-by-Generic- |     File-Management-1 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |   -   status |         o invalid-request-format (5), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -   identification of PE-Application-1 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status |         o invalid-request-format (5), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -   identification of PE-Application-1 |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.1.3	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.1.4	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.1.4	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |   -   status |         o invalid-request-format (5), OR |         o different from (0) |   -   identification of PE-RFM-1 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |   -     status |         o invalid-request-format (5), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] | identification of PE-RFM-1 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status |         o invalid-request-format (5), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -   identification of PE-RFM-1 |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.1.4	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.2.1	1	T -> eUICC	Load Profile Package according to 6.10.
+8.2.2.1	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |   -   status |         o feature-not-supported (10), OR |         o different from (0) | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1 : | eUICC responds with peStatus containing: |   -   status |         o feature-not-supported (10), OR |         o in the range of [1...11] or [31] or |         [24576...28671] or [36864...40959] | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status |         o feature-not-supported (10), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.2.1	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.2.2	1	T -> eUICC	Load Profile Package according to 6.10.
+8.2.2.2	2	eUICC -> T	If TCA_VERSION is 3.1, OR BELOW: | eUICC responds with peStatus containing: |   -   status |         o lib-not-supported (8) | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status |         o lib-not-supported (8) |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.2.2	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.2.3	1	T -> eUICC	Load Profile Package according to 6.10.
+8.2.2.3	2	eUICC -> T	If TCA_VERSION is 3.1, OR BELOW: | eUICC responds with peStatus containing: |   -   status |       o lib-not-supported (8) | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status |       o lib-not-supported (8) |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.2.3	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.2.4	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.2.4	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted object. | eUICC response contains no PE Identification.
+8.2.2.4	3	T <-> eUICC	Enable Profile Package (see description in 6.11).
+8.2.2.4	4	T -> eUICC	Send GET STATUS command to MNO-SD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID'.
+8.2.2.4	5	eUICC -> T	GET STATUS command responds with | - AID of application (#instanceAID) | - Life cycle state ('07'H) See Note | - Privileges (#applicationPrivileges) | - SCP Registry Data is present | SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless | Activation State shall not be verified.
+8.2.2.5	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.2.5	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted object. | eUICC response contains no PE Identification.
+8.2.2.5	3	T <-> eUICC	Enable Profile Package (see description in 6.11). | Futher requirements related to Profile Header are tested in 8.2.3 and 8.2.11.
+8.2.3.1	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.1	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification object.
+8.2.3.1	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.1	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.3.1	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content
+8.2.3.1	6	T <-> eUICC	Select all files in DF CD and verify their FCPs.
+8.2.3.1	7	T <-> eUICC	Read all files in DF CD and verify their content
+8.2.3.1	8	T <-> eUICC	Select all files in DF CUSTOM and verify their FCPs.
+8.2.3.1	9	T <-> eUICC	Read all files in DF CUSTOM and verify their content
+8.2.3.1	10	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.3.1	11	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content
+8.2.3.1	12	T <-> eUICC	Select all files in OPT USIM and verify their FCPs.
+8.2.3.1	13	T <-> eUICC	Read all files in OPT USIM and verify their content
+8.2.3.2	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.2	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | objecteUICC response contains no PE Identification object.
+8.2.3.2	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.2	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.3.2	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content
+8.2.3.2	6	T <-> eUICC	Select all files in DF CD and verify their FCPs.
+8.2.3.2	7	T <-> eUICC	Read all files in DF CD and verify their content
+8.2.3.2	8	T <-> eUICC	Select all files in DF TELECOM and verify their FCPs.
+8.2.3.2	9	T <-> eUICC	Read all files in DF TELECOM and verify their content
+8.2.3.2	10	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.3.2	11	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content. | EF EPSLOCI and EF EPSNSC shall not be present.
+8.2.3.2	12	T <-> eUICC	Select all files in OPT USIM and verify their FCPs | When Profile Package v2 is installed only those files shall | be present which are explicitly included in PE-OPT-USIM- | by-Template-1. | When Profile Package v3 is installed only those files shall | be present which are explicitly included in PE-OPT-USIM- | by-Template-1-v2.
+8.2.3.2	13	T <-> eUICC	Read all files in OPT USIM and verify their content
+8.2.3.3	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.3	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | objecteUICC response contains no PE Identification object.
+8.2.3.3	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.3	4	T <-> eUICC	Select all files in and verify their FCPs.
+8.2.3.3	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.3.3	6	T <-> eUICC	Select all files in DF CD and verify their FCPs.
+8.2.3.3	7	T <-> eUICC	Read all files in DF CD and verify their content.
+8.2.3.3	8	T <-> eUICC	Select all files in DF TELECOM and verify their FCPs.
+8.2.3.3	9	T <-> eUICC	Read all files in DF TELECOM and verify their content.
+8.2.3.3	10	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.3.3	11	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content. | EF EPSLOCI and EF EPSNSC shall not be present.
+8.2.3.3	12	T <-> eUICC	Select all files in OPT USIM and verify their FCPs | When Profile Package v2 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-2 | When Profile Package v3 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-2-v2
+8.2.3.3	13	T <-> eUICC	Read all files in OPT USIM and verify their content.
+8.2.3.4	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.4	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object eUICC response contains no PE Identification object.
+8.2.3.4	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.4	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.3.4	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.3.4	6	T <-> eUICC	Select all files in DF CD and verify their FCPs.
+8.2.3.4	7	T <-> eUICC	Read all files in DF CD and verify their content.
+8.2.3.4	8	T <-> eUICC	Select all files in DF TELECOM and verify their FCPs.
+8.2.3.4	9	T <-> eUICC	Read all files in DF TELECOM and verify their content.
+8.2.3.4	10	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.3.4	11	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content. | EF EPSLOCI and EF EPSNSC shall not be present.
+8.2.3.4	12	T <-> eUICC	Select all files in OPT USIM and verify their FCPs | When Profile Package v2 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-1. | When Profile Package v3 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-1-v2.
+8.2.3.4	13	T <-> eUICC	Read all files in OPT USIM and verify their content.
+8.2.3.5	1	T -> eUICC	Load Profile Package according to 6.10.
+8.2.3.5	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |   -   status |         o feature-not-supported (10), OR |         o different from (0) | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |   -   status |         o feature-not-supported (10), OR |         o in the range of [1...11] or [31] or |         [24576...28671] or [36864...40959] | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status |         o feature-not-supported (10), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.3.5	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.3.6	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.6	2	eUICC -> T	eUICC response contains a PEStatus (10) feature-not- | supported and identification of PE-TELECOM-by-Template- | 3 and no additional-information object. | eUICC response contains no profileInstallationAborted | object.
+8.2.3.6	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.6	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.3.6	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.3.6	6	T <-> eUICC	Select all files in DF CD and verify their FCPs.
+8.2.3.6	7	T <-> eUICC	Read all files in DF CD and verify their content.
+8.2.3.6	8	T <-> eUICC	Select all files in DF TELECOM and verify their FCPs. | ef-ice-graphics, ef-mml and ef-mmdf shall not be present.
+8.2.3.6	9	T <-> eUICC	Read all files in DF TELECOM and verify their content | except ef-ice-graphics, ef-mml and ef-mmdf which files shall | not be present
+8.2.3.6	10	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.3.6	11	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content. EF EPSLOCI and EF EPSNSC shall not be | present.
+8.2.3.6	12	T <-> eUICC	Select all files in OPT USIM and verify their FCPs | When Profile Package v2 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-1. | When Profile Package v3 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-1-v2.
+8.2.3.6	13	T <-> eUICC	Read all files in OPT USIM and verify their content.
+8.2.3.7	1	T -> eUICC	Load Profile Package according to 6.10 .
+8.2.3.7	2	eUICC -> T	eUICC response with PEStatus containing status (10) | feature-not-supported and identification of DF-CUSTOM-by- | Generic-File-Management-2 and no additional-information | object. | eUICC response contains no profileInstallationAborted | object
+8.2.3.7	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.7	4	T <-> eUICC	Select all files in DF TELECOM and verify their FCPs.
+8.2.3.7	5	T <-> eUICC	Read all files in DF TELECOM and verify their content.
+8.2.3.7	6	T <-> eUICC	Select DF LINK (fileID '7FA1'), as defined in DF-CUSTOM- | by-Generic-File-Management-2 and verify that it does not | exist e.g. SW '6A82'.
+8.2.3.7	7	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.3.7	8	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content. EF EPSLOCI and EF EPSNSC shall not be | present.
+8.2.3.9	1	T -> eUICC	Load Profile Package according to 6.10 .
+8.2.3.9	2	eUICC -> T	eUICC response with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.9	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.9	4	T <-> eUICC	Select all files in DF CD and verify their FCPs.
+8.2.3.9	5	T <-> eUICC	Read all files in DF CD and verify their content.
+8.2.3.9	6	T <-> eUICC	Select DF LINK (fileID '7FA1') and verify its FCP, as defined | in DF-CUSTOM-by-Generic-File-Management-3.
+8.2.3.9	7	T <-> eUICC	Select all files in DF LINK (fileID '7FA1') as defined in the | DF-CD-by-Generic-File-Management-1 and verify their | FCP.
+8.2.3.9	8	T <-> eUICC	Read all files in DF LINK (fileID '7FA1') and verify their | content
+8.2.3.10	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.10	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.10	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.10	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.3.10	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.3.10	6	T <-> eUICC	Select all files in ADF CSIM and verify their FCPs.
+8.2.3.10	7	T <-> eUICC	Read all files in ADF CSIM except the EF CST and verify | their.
+8.2.3.10	8	T <-> eUICC	Select all files in OPT CSIM and verify their FCPs | When Profile Package v2 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-CSIM-by-Template-1 | When Profile Package v3 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-CSIM-by-Template-1-v2
+8.2.3.10	9	T <-> eUICC	Read all files in OPT CSIM except the EF EST and verify | their content.
+8.2.3.11	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.11	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.11	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.11	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.3.11	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.3.11	6	T <-> eUICC	Select all files in DF CD and verify their FCPs.
+8.2.3.11	7	T <-> eUICC	Read all files in DF CD and verify their content.
+8.2.3.11	8	T <-> eUICC	Select all files in DF TELECOM and verify their FCPs.
+8.2.3.11	9	T <-> eUICC	Read all files in DF TELECOM and verify their content.
+8.2.3.11	10	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.3.11	11	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content. | EF EPSLOCI and EF EPSNSC shall not be present.
+8.2.3.11	12	T <-> eUICC	Select all files in OPT USIM and verify their FCPs | When Profile Package v2 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-2 | When Profile Package v3 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-2-v2
+8.2.3.11	13	T <-> eUICC	Read all files in OPT USIM and verify their content.
+8.2.3.11	14	T <-> eUICC	Select all files in ADF ISIM and verify their FCPs.
+8.2.3.11	15	T <-> eUICC	Read all files in ADF ISIM except the EF IST and verify their | content.
+8.2.3.11	16	T <-> eUICC	Select all files in OPT ISIM and verify their FCPs | When Profile Package v2 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-ISIM-by-Template-1 | When Profile Package v3 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-ISIM-by-Template-1-v2
+8.2.3.11	17	T <-> eUICC	Read all files in OPT ISIM and verify their content.
+8.2.3.12	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.12	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.12	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.12	4	T <-> eUICC	Select EF GID1 and EF GID2 from OPT USIM and verify | their FCPs.
+8.2.3.12	5	T <-> eUICC	Read EF GID1 and EF GID2 in OPT USIM and verify that | EF GID1 and EF GID2 are created with content | "FFFFFFFFFFFFFFFF"
+8.2.3.13	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.13	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.13	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.13	4	T <-> eUICC	Select the three instances of EF ICON in DF CD and verify | their FCPs. | The file ID of the 2nd instance of EF ICON shall be set to | "6F41" | The file ID of the 3rd instance of EF ICON shall be set to | "6F80"
+8.2.3.13	5	T <-> eUICC	Read the three instances of EF ICON in DF CD and verify | their content.
+8.2.3.14	1	T -> eUICC	Load Profile Package according to 6.10.
+8.2.3.14	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |   -   status |         o feature-not-supported (10), OR |         o different from (0) | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |   -   status |         o feature-not-supported (10), OR |         o in the range of [1...11] or [31] or |         [24576...28671] or [36864...40959] | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status |         o feature-not-supported (10), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.3.14	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.3.15	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.15	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.15	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.15	4	T -> eUICC	Select the USIM application
+8.2.3.15	5	T <-> eUICC	Select all files in DF GSM ACCESS and verify their FCPs.
+8.2.3.15	6	T <-> eUICC	Read all files in DF GSM ACCESS and verify their content.
+8.2.3.16	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.16	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.16	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.16	4	T -> eUICC	Select the USIM application
+8.2.3.16	5	T <-> eUICC	Select all files in DF Phonebook and verify their FCPs.
+8.2.3.16	6	T <-> eUICC	Read all files in DF Phonebook and verify their content.
+8.2.3.17	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.17	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.17	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.17	4	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.3.17	5	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content. | EF EPSLOCI and EF EPSNSC shall not be present.
+8.2.3.17	6	T <-> eUICC	Select all files in DF EAP and verify their FCPs.
+8.2.3.17	7	T <-> eUICC	Read all files in DF EAP and verify their content.
+8.2.3.18	1	T -> eUICC	Load Test Profile according to 6.10.
+8.2.3.18	2	eUICC -> T	If TCA_VERSION is 3.1, OR BELOW: | eUICC responds with peStatus containing: |   -   status feature-not-supported (10) |   -   identification of PE-TELECOM-by-Template-2 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status feature-not-supported (10) |   -   identification of PE-TELECOM-by-Template-2 |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.3.18	3	T <-> eUICC	Enabling Test Profile according to 6.11 fail.
+8.2.3.19	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.19	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | objecteUICC response contains no PE Identification object.
+8.2.3.19	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.19	4	T <-> eUICC	Select and read ef-epsloci in ADF USIM and verify that the | content is the same as the default value defined in Section | 9.5.1 of [SA PP TS] v2.3
+8.2.3.20	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.20	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification object.
+8.2.3.20	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.20	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.3.20	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.3.21	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.21	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.21	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.21	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.3.21	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.3.21	6	T <-> eUICC	Select all files in DF CD and verify their FCPs.
+8.2.3.21	7	T <-> eUICC	Read all files in DF CD and verify their content.
+8.2.3.21	8	T <-> eUICC	Select all files in DF TELECOM and verify their FCPs.
+8.2.3.21	9	T <-> eUICC	Read all files in DF TELECOM and verify their content.
+8.2.3.21	10	T <-> eUICC	Select all files in ADF USIM (AID: A0 00 00 00 87 10 02 FF | 33 FF 01 89 00 00 01 00) and verify their FCPs..
+8.2.3.21	11	T <-> eUICC	Read all files in ADF USIM (AID: A0 00 00 00 87 10 02 FF | 33 FF 01 89 00 00 01 00) except the EF UST and verify | their content. | EF EPSLOCI and EF EPSNSC shall not be present.
+8.2.3.21	12	T <-> eUICC	Select all files in OPT USIM belonging to ADF USIM (AID: | A0 00 00 00 87 10 02 FF 33 FF 01 89 00 00 01 00) and | verify their FCPs. | When Profile Package v2 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-1. | When Profile Package v3 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-1-v2.
+8.2.3.21	13	T <-> eUICC	Read all files in OPT USIM belonging to ADF USIM (AID: | A0 00 00 00 87 10 02 FF 33 FF 01 89 00 00 01 00) and | verify their content.
+8.2.3.21	14	T <-> eUICC	Select all files in ADF USIM (AID: A0 00 00 00 87 10 02 00 | 00 00 00 00 00 00 02 00) and verify their FCPs. | .
+8.2.3.21	15	T <-> eUICC	Read all files in ADF USIM (AID: A0 00 00 00 87 10 02 00 | 00 00 00 00 00 00 02 00) except the EF UST and verify | their content. | EF EPSLOCI and EF EPSNSC shall not be present.
+8.2.3.21	16	T <-> eUICC	Select all files in OPT USIM belonging to ADF USIM (AID: | A0 00 00 00 87 10 02 00 00 00 00 00 00 00 02 00) and | verify their FCPs. | When Profile Package v2 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-4. | When Profile Package v3 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-4-v2.
+8.2.3.21	17	T <-> eUICC	Read all files in OPT USIM belonging to ADF USIM (AID: | A0 00 00 00 87 10 02 00 00 00 00 00 00 00 02 00) and | verify their content.
+8.2.3.22	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.22	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.22	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.22	4	T <-> eUICC	Select all files in ADF ISIM and verify their FCPs.
+8.2.3.22	5	T <-> eUICC	Read all files in ADF ISIM except the EF IST and verify the | content.
+8.2.3.22	6	T <-> eUICC	Select all files in OPT ISIM and verify their FCPs.
+8.2.3.22	7	T <-> eUICC	Read all files in OPT ISIM and verify their content.
+8.2.3.23	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.23	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object eUICC response contains no PE Identification object.
+8.2.3.23	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.23	4	T <-> eUICC	Select all files in DF TELECOM and verify their FCPs.
+8.2.3.23	5	T <-> eUICC	Read all files in DF TELECOM and verify their content.
+8.2.3.24	1	T -> eUICC	Load Profile Package according to 6.10 .
+8.2.3.24	2	eUICC -> T	eUICC response with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.24	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.24	4	T <-> eUICC	Select and read the file 7FA0/5FA0/3FA0/2FA1 and verify | that its content is the same as defined in DF-CUSTOM-by- | Generic-File-Management-5
+8.2.3.24	5	T <-> eUICC	Select and read the file 7FA1/6FA1 and verify that its | content is the same as the file 7FA0/5FA0/3FA0/2FA1 has
+8.2.3.25	1	T -> eUICC	Load Profile Package according to 6.10 .
+8.2.3.25	2	eUICC -> T	eUICC response with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.25	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.25	4	T <-> eUICC	Select the file 7FA0/5FA0/3FA0/1FA0/0FA1 and verify that | its FCP is the same as defined in EF-CUSTOM-by-Generic- | File-Management-1
+8.2.3.25	5	T <-> eUICC	Read the file 7FA0/5FA0/3FA0/1FA0/0FA1 and verify that | its content is the same as defined in EF-CUSTOM-by- | Generic-File-Management-1
+8.2.3.26	1	T -> eUICC	Load Profile Package according to 6.10 .
+8.2.3.26	2	eUICC -> T	eUICC response with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.26	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.26	4	T <-> eUICC	Select the file 7FA0/5FA0/3FA0/1FA0/0FA1 and verify that | its FCP is the same as defined in EF-CUSTOM-by-Generic- | File-Management-2
+8.2.3.26	5	T <-> eUICC	Read the file 7FA0/5FA0/3FA0/1FA0/0FA1 and verify that | its content is the same as defined in EF-CUSTOM-by- | Generic-File-Management-2
+8.2.3.26	6	T <-> eUICC	Select the file 6FA2 and verify that its FCP is the same as | defined in EF-CUSTOM-by-Generic-File-Management-2
+8.2.3.26	7	T <-> eUICC	Read the file 6FA2 and verify that its content is the same as | defined in EF-CUSTOM-by-Generic-File-Management-2
+8.2.3.27	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.27	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.27	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.27	4	T <-> eUICC	Select all files in DF 5GS and verify their FCPs.
+8.2.3.27	5	T <-> eUICC	Read all files in DF 5GS and verify their content.
+8.2.3.28	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.28	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.28	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.28	4	T <-> eUICC	Select all files in DF 5GS and verify their FCPs.
+8.2.3.28	5	T <-> eUICC	Read all files in DF 5GS and verify their content.
+8.2.3.29	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.29	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.29	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.29	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.3.29	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.3.29	6	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.3.29	7	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content. | EF EPSLOCI and EF EPSNSC shall not be present.
+8.2.3.29	8	T <-> eUICC	Select all files in OPT USIM and verify their FCPs | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-7-v2
+8.2.3.29	9	T <-> eUICC	Read all files in OPT USIM and verify their content.
+8.2.3.30	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.30	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.30	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.30	4	T <-> eUICC	Select all files in DF 5GS and verify their FCPs.
+8.2.3.30	5	T <-> eUICC	Read all files in DF 5GS and verify their content.
+8.2.3.31	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.31	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.31	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.31	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.3.31	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.3.31	6	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.3.31	7	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content.
+8.2.3.31	8	T <-> eUICC	Select all files in OPT USIM and verify their FCPs | When Profile Package v2 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-2 | When Profile Package v3 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-2-v2
+8.2.3.31	9	T <-> eUICC	Read all files in OPT USIM and verify their content.
+8.2.3.31	10	T <-> eUICC	Select all files in DF GSM ACCESS and verify their FCPs.
+8.2.3.31	11	T <-> eUICC	Read all files in DF GSM ACCESS and verify their content.
+8.2.3.31	12	T <-> eUICC	Select all files in ADF ISIM and verify their FCPs.
+8.2.3.31	13	T <-> eUICC	Read all files in ADF ISIM except the EF IST and verify their | content.
+8.2.3.31	14	T <-> eUICC	Select all files in OPT ISIM and verify their FCPs | When Profile Package v2 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-ISIM-by-Template-3 | When Profile Package v3 is installed: | Only those files shall be present which are explicitly | included in PE-OPT-ISIM-by-Template-3-v2
+8.2.3.31	15	T <-> eUICC	Read all files in OPT ISIM and verify their content.
+8.2.3.32	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.32	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.32	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.32	4	T <-> eUICC	Select all files in DF 5GS and verify their FCPs.
+8.2.3.32	5	T <-> eUICC	Read all files in DF 5GS and verify their content.
+8.2.3.32	6	T <-> eUICC	Select all files in DF SNPN and verify their FCPs.
+8.2.3.32	7	T <-> eUICC	Read all files in DF SNPN and verify their content.
+8.2.3.32	8	T <-> eUICC	Select all files in DF 5G PROSE and verify their FCPs.
+8.2.3.32	9	T <-> eUICC	Read all files in DF 5G PROSE and verify their content.
+8.2.3.33	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.33	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.33	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.33	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.3.33	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.3.33	6	T <-> eUICC	Select all files in ADF USIM and verify their FCPs. | EF EPSLOCI and EF EPSNSC shall not be present.
+8.2.3.33	7	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content.
+8.2.3.33	8	T <-> eUICC	Select all files in OPT USIM and verify their FCPs | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-8-v3
+8.2.3.33	9	T <-> eUICC	Read all files in OPT USIM and verify their content.
+8.2.3.34	1	T -> eUICC	Load Profile Package according to 6.10 .
+8.2.3.34	2	eUICC -> T	eUICC response with PEStatus containing status ok (0) |   eUICC response contains no profileInstallationAborted |   object |   eUICC response contains no PE Identification object.
+8.2.3.34	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.34	4	T <-> eUICC	Select EF UMPC from MF.
+8.2.3.34	5	T <-> eUICC	Read EF UMPC in MF and verify the second byte of content |   as 'FF"
+8.2.3.35	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.35	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.35	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.35	4	T <-> eUICC	Select all files in DF 5G PROSE and verify their FCPs.
+8.2.3.35	5	T <-> eUICC	Read all files in DF 5G PROSE and verify their content. | Read EF 5G_PROSE_ST and ensure that service no 5 and | 8 is available
+8.2.3.36	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.36	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) |   eUICC response contains no profileInstallationAborted |   object eUICC response contains no PE Identification object.
+8.2.3.36	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.36	4	T <-> eUICC	Select all files in DF TELECOM and verify their FCPs.
+8.2.3.36	5	T <-> eUICC	Read all files in DF TELECOM and verify their content.
+8.2.3.37	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.37	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.37	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.37	4	T <-> eUICC	Select all files in DF SNPN and verify their FCPs.
+8.2.3.37	5	T <-> eUICC	Read all files in DF SNPN and verify their content.
+8.2.3.37	6	T <-> eUICC	Select all files in DF 5G PROSE and verify their FCPs.
+8.2.3.37	7	T <-> eUICC	Read all files in DF 5G PROSE and verify their content.
+8.2.3.38	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.38	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.38	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.38	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.3.38	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.3.38	6	T <-> eUICC	Select all files in ADF USIM and verify their FCPs. | EF EPSLOCI and EF EPSNSC shall not be present.
+8.2.3.38	7	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content.
+8.2.3.38	8	T <-> eUICC	Select all files in OPT USIM and verify their FCPs | Only those files shall be present which are explicitly | included in PE-OPT-USIM-by-Template-8-v34
+8.2.3.38	9	T <-> eUICC	Read all files in OPT USIM and verify their content.
+8.2.3.39	1	T -> eUICC	Load Profile Package according to 6.10 .
+8.2.3.39	2	eUICC -> T	eUICC response with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.39	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.39	4	T <-> eUICC	Select the file 7FA0/2FA1 and verify that its FCP is the | same as defined in DF-CUSTOM-by-Generic-File- | Management-8
+8.2.3.39	5	T <-> eUICC	Read the file 7FA0/2FA1 and verify that its content is the | same as defined in DF-CUSTOM-by-Generic-File- | Management-8
+8.2.3.39	6	T <-> eUICC	Select the file 7FA1/6FA1 and verify that its fileDescriptor, | and efFileSize is the same as the file 7FA0/2FA1 has
+8.2.3.39	7	T <-> eUICC	Read the file 7FA1/6FA1 and verify that its content is the | same as the file 7FA0/2FA1 has
+8.2.3.40	1	T -> eUICC	Load Profile Package according to 6.10 .
+8.2.3.40	2	eUICC -> T	eUICC response with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.40	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.40	4	T <-> eUICC	Select DF LINK (fileID '7FA1') and verify that its | fileDescriptor is the same as defined for DF '7F11'.
+8.2.3.41	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.41	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.41	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.41	4	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.3.41	5	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify their | content.
+8.2.3.41	6	T <-> eUICC	Select EF UST from the ADF USIM and ensure that service | no 68 is still available.
+8.2.3.41	7	T <-> eUICC	Select all files in OPT USIM and verify their FCPs | Only those files shall be present which are explicitly included | in PE-OPT-USIM-by-Template-8-v3
+8.2.3.41	8	T <-> eUICC	Read all files in OPT USIM and verify their content.
+8.2.3.42	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.42	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.3.42	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.42	4	T <-> eUICC	Select all files in ADF ISIM and verify their FCPs.
+8.2.3.42	5	T <-> eUICC	Read all files in ADF ISIM except the EF IST and verify the | content.
+8.2.3.42	6	T <-> eUICC	Select EF IST from the ADF ISIM and ensure that service no | 2 is available
+8.2.3.42	7	T <-> eUICC	Select all files in OPT ISIM and verify their FCPs. Only those | files shall be present which are explicitly included in PE-OPT- | ISIM-by-Template-4-v3.
+8.2.3.42	8	T <-> eUICC	Read all files in OPT ISIM and verify their content.
+8.2.3.43	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.3.43	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | objecteUICC response contains no PE Identification object.
+8.2.3.43	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.3.43	4	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.3.43	5	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content.
+8.2.3.43	6	T <-> eUICC	Select EF UST from the ADF USIM and ensure that service | no 102 is still available.
+8.2.3.43	7	T <-> eUICC	Select all files in OPT USIM and verify their FCPs.
+8.2.3.43	8	T <-> eUICC	Read all files in OPT USIM and verify their content
+8.2.4.1	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.1	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.1	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.1	4	T -> eUICC	Select the USIM application
+8.2.4.1	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.1	6	T -> eUICC	Send AUTHENTICATE command with: | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | 55F328B43577 B9B9 4A9FFAC354DFAFB3'. | See Note1
+8.2.4.1	7	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 A54211D5E3BA50BF 10 | B40BA9A3C58B2A05BBF0D987B21BF8CB 10 | F769BCD751044604127672711C6D3441' | SW = '9000'. | See Note1 | Note1: the input and output of AUTHENTICATE command is derived from [MILENAGE TEST]
+8.2.4.2	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.2	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.2	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.2	4	T -> eUICC	Select the USIM application
+8.2.4.2	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.2	6	T -> eUICC	Send AUTHENTICATE command with: | P1 = '00' | P2 = '81' | Data = '10 42424242424242424242424242424242 10 | 608E0F8A8145 FFFF F9A54E6AEAA8618D'. | See Note1
+8.2.4.2	7	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 04 657ACD64 10 | D71A1E5C6CAFFE986A26F783E5C78BE1 10 | BE849FA2564F869AECEE6F62D4337E72'. | SW = '9000'. | See Note1 | Note1: the input and output of AUTHENTICATE command is derived from [TUAK TEST]
+8.2.4.3	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.3	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.3	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.3	4	T -> eUICC	Select the USIM application
+8.2.4.3	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.3	6	T -> eUICC	Send AUTHENTICATE command with: | P1 = '00' | P2 = '81' | Data = '10 C905EA893B1D3D7D626EB1E1EE37EC33 10 | 87D536D9BFC5DF1EC4EEC668FAB7E464'.
+8.2.4.3	7	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 10 C904E88A3F183B7A6A67BBEAE23AE23C | 10 04E88A3F183B7A6A67BBEAE23AE23CC9 10 | E88A3F183B7A6A67BBEAE23AE23CC904'. | SW = '9000'.
+8.2.4.4	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.4	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.4	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.4	4	T -> eUICC	Select the USIM application
+8.2.4.4	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.4	6	T -> eUICC	Send AUTHENTICATE command with: | P1 = '00' | P2 = '81' | Data = '10 0123456789ABCDEF0123456789ABCDEF | 10 4929D62245B5 ABCD D94900B0EE2B4C90'.
+8.2.4.4	7	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 E9D749DC4EEA0035 10 | A4CB6F6529AB17F8337F27BAA8234D47 10 | 2274155CCF4199D5E2ABCBF621907F90'. | SW = '9000'.
+8.2.4.5	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.5	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.5	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.5	4	T -> eUICC	Select the USIM application
+8.2.4.5	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.5	6	T -> eUICC	Send AUTHENTICATE command with: | P1 = '00' | P2 = '81' | Data = '10 0123456789ABCDEF0123456789ABCDEF 18 | 4929D62245B5 ABCD | C0B8C2D4148EC7AA5F1D78A97E4D1D58'. | See Note1
+8.2.4.5	7	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 E9D749DC4EEA0035 10 | A4CB6F6529AB17F8337F27BAA8234D47 10 | 2274155CCF4199D5E2ABCBF621907F90'. | SW = '9000'. | See Note1 | Note1: the input and output of AUTHENTICATE command is derived from [TUAK TEST]
+8.2.4.6	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.6	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.6	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.6	4	T -> eUICC	Select the USIM application
+8.2.4.6	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.6	6	T -> eUICC	Send AUTHENTICATE command with: | P1 = '00' | P2 = '81' | Data = '10 C570AAC68CDE651FB1E3088322498BEF 10 | 3DAFA03D2D0E 297D 0599A0B5F389484B'.
+8.2.4.6	7	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 10 AB548F680361E48D1239C74C51C20902 | 10 6708A1DD5FE63EAAC2884EF9F6E4B005 10 | 249EB1636FCBA040C4B5076F7645AACA'. | SW = '9000'.
+8.2.4.7	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.7	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.7	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.7	4	T -> eUICC	Select the USIM application
+8.2.4.7	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.7	6	T -> eUICC	Send AUTHENTICATE command with: | P1 = '00' | P2 = '81' | Data = '10 C570AAC68CDE651FB1E3088322498BEF 28 | A2353A07FE09 297D | 90D2289ED1CA1C3DBC2247BB480D431AC71D2E4A767 | 7F6E997CFDDB0CBAD88B7'. | See Note1
+8.2.4.7	7	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 20 | D67E6E64590D22EECBA7324AFA4AF4460C93F01B2450 | 6D6E12047D789A94C867 20 | EDE57EDFC57CDFFE1AAE75066A1B7479BBC3837438E | 88D37A801CCCC9F972B89 20 | 48ED9299126E5057402FE01F9201CF25249F9C5C0ED2A | FCF084755DAFF1D3999'. | SW = '9000'. | See Note1 | Note1: the input and output of AUTHENTICATE command is derived from [TUAK TEST]
+8.2.4.8	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.8	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.8	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.8	4	T -> eUICC	Select the USIM application
+8.2.4.8	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.8	6	T -> eUICC	Send 1st AUTHENTICATE command with SQN | '000000001007': | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C649377 B9B9 022FE3275BF01411'.
+8.2.4.8	7	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 A54211D5E3BA50BF 10 | B40BA9A3C58B2A05BBF0D987B21BF8CB 10 | F769BCD751044604127672711C6D3441' | SW = '9000'.
+8.2.4.8	8	T <-> eUICC	Initialise eUICC according to 6.9
+8.2.4.8	9	-	Repeat steps 4-5 above
+8.2.4.8	10	T -> eUICC	Send 2nd AUTHENTICATE command with SQN | '000000002007': | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C64A377 B9B9 0BBE6206A4126634'.
+8.2.4.8	11	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 A54211D5E3BA50BF 10 | B40BA9A3C58B2A05BBF0D987B21BF8CB 10 | F769BCD751044604127672711C6D3441' | SW = '9000'.
+8.2.4.8	12	T -> eUICC	Send 3rd AUTHENTICATE command with: | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | 000102030405060708090A0B0C0D0E0F'.
+8.2.4.8	13	eUICC -> T	AUTHENTICATE command fails with error SW '9862' - | Authentication error, incorrect MAC.
+8.2.4.8	14	T <-> eUICC	Disable Profile Package according to 6.12.
+8.2.4.8	15	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.8	16	-	Repeat steps 4-5 above
+8.2.4.8	17	T -> eUICC	Send 4th AUTHENTICATE command with SQN | '000000004007': | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C64C377 B9B9 E74ECB3901D13CA9'.
+8.2.4.8	18	eUICC -> T	AUTHENTICATE command returns with: | Data    =    'DB  08    A54211D5E3BA50BF                  10 | B40BA9A3C58B2A05BBF0D987B21BF8CB                          10 | F769BCD751044604127672711C6D3441' | SW = '9000'.
+8.2.4.8	19	T -> eUICC	Send 5th AUTHENTICATE command with SQN | '000000005007: | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C64D377 B9B9 CA7271D09B9912BC'.
+8.2.4.8	20	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 A54211D5E3BA50BF 10 | B40BA9A3C58B2A05BBF0D987B21BF8CB 10 | F769BCD751044604127672711C6D3441' | SW = '9000'. | OR | AUTHENTICATE command fails with error SW '6F00' - | authCounterMax exceeded. In this case, skip to step 25. | See Note1
+8.2.4.8	21	T -> eUICC	Send 6th AUTHENTICATE command with SQN | '000000006007': | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C64E377 B9B9 44157554E493F761'.
+8.2.4.8	22	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 A54211D5E3BA50BF 10 | B40BA9A3C58B2A05BBF0D987B21BF8CB 10 | F769BCD751044604127672711C6D3441' | SW = '9000'. | OR | AUTHENTICATE command fails with error SW '6F00' - | authCounterMax exceeded. In this case, skip to step 25. | See Note1
+8.2.4.8	23	T -> eUICC	Send 7th AUTHENTICATE command with SQN | '000000007007': | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C64F377 B9B9 BF5507EC0E9454C6'.
+8.2.4.8	24	eUICC -> T	AUTHENTICATE command fails with error SW '6F00' - | authCounterMax exceeded. | See Note1
+8.2.4.8	25	T -> eUICC	Send final AUTHENTICATE command with SQN | '000000008007': | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C640377 B9B9 30625750E8725846'.
+8.2.4.8	26	eUICC -> T	AUTHENTICATE command fails with error SW '6F00' - | authCounterMax exceeded. | Note1: it is expected that the AUTHENTICATE error '6F00'h will first be returned on the 6th AUTHENTICATE, | but first returning it on the 5th or 7th AUTHENTICATE commands is also accepted.
+8.2.4.9	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.9	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.9	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.9	4	T -> eUICC	Select the USIM application
+8.2.4.9	5	T -> eUICC	Send AUTHENTICATE command with: | P1 = '00' | P2 = '81' | Data = '10 9F7C8D021ACCF4DB213CCFF0C7F71A6A 10 | 5666690B8413 725C A9083CDB9EEA8D0D'.
+8.2.4.9	6	eUICC -> T	AUTHENTICATE command fails with error SW '6982' - | security status not satisfied
+8.2.4.9	7	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.9	8	T -> eUICC	Send AUTHENTICATE command with: | P1 = '00' | P2 = '81' | Data = ' 10 9F7C8D021ACCF4DB213CCFF0C7F71A6A 10 | 5666690B8413 725C A9083CDB9EEA8D0D.
+8.2.4.9	9	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 DAA6DE20020E36BC 10 | 2D6B88BF7EFB89CC30B67B90C22AB1DF 10 | 7C74227B13E7E48AE472E14D974FD030' | SW = '9000'.
+8.2.4.10	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.10	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.10	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.10	4	T -> eUICC	Select the USIM application
+8.2.4.10	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.10	6	T -> eUICC	Send AUTHENTICATE command with SQN | 'FFFFFFFFFFE7': | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | 5597639B7C97 B9B9 E22D5F131BB290A1'.
+8.2.4.10	7	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 A54211D5E3BA50BF 10 | B40BA9A3C58B2A05BBF0D987B21BF8CB 10 | F769BCD751044604127672711C6D3441' | SW = '9000'.
+8.2.4.10	8	T -> eUICC	Send AUTHENTICATE command with SQN | '000000000027': | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C648357 B9B9 618CEB2930A55745'.
+8.2.4.10	9	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DC 0E BAE174135BDC3D84FBD1F13F528B' | SW = '9000' | OR | AUTHENTICATE command fails with error SW '6Fxx'
+8.2.4.11	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.11	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.11	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.11	4	T -> eUICC	Select the USIM application
+8.2.4.11	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.11	6	T -> eUICC	Send AUTHENTICATE command with SQN '0000000010 | 07': | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C649377 B9B9 022FE3275BF01411'.
+8.2.4.11	7	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 A54211D5E3BA50BF 10 | B40BA9A3C58B2A05BBF0D987B21BF8CB 10 | F769BCD751044604127672711C6D3441' | SW = '9000'.
+8.2.4.11	8	T -> eUICC	Send AUTHENTICATE command with SQN '0000000210 | 27' (exceeds delta): | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C669357 B9B9 94F171D3D1F4D089'.
+8.2.4.11	9	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DC 0E 451E8BECB43C 2C80AE0582AE3FC7' | SW = '9000'.
+8.2.4.11	10	T -> eUICC	Send AUTHENTICATE command with SQN '0000000210 | 07' (within delta): | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C669377 B9B9 137626880CBAA079'.
+8.2.4.11	11	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 A54211D5E3BA50BF 10 | B40BA9A3C58B2A05BBF0D987B21BF8CB 10 | F769BCD751044604127672711C6D3441' | SW = '9000'.
+8.2.4.11	12	T -> eUICC	Send AUTHENTICATE command with SQN '0000000110 | 06' (exceeds age limit): | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C659376 B9B9 B7B092F5DDBF4EE3'.
+8.2.4.11	13	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DC 0E 451E8BEEB43C E685022180D8A2AB' | SW = '9000'.
+8.2.4.11	14	T -> eUICC	Send AUTHENTICATE command with SQN '0000000110 | 25' (within age limit): | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C659355 B9B9 1B6EFE265B816C4A'.
+8.2.4.11	15	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 A54211D5E3BA50BF 10 | B40BA9A3C58B2A05BBF0D987B21BF8CB 10 | F769BCD751044604127672711C6D3441' | SW = '9000'.
+8.2.4.12	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.12	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.12	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.12	4	T -> eUICC	Select the USIM application
+8.2.4.12	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.12	6	T -> eUICC	Send AUTHENTICATE command with: | P1 = '00' | P2 = '81' | Data = ' 10 E8F9461ADE8CEFDB318B6756F6C62E66 10 | 1430A70B1996 DF1E E5126AFB1F2636C2'.
+8.2.4.12	7	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 04 E8F84419 10 | F84419DA89E9DC39826D5DFACB2069E8 10 4419DA89 | E9DC39826D5DFACB2069E8F8'. | SW = '9000'.
+8.2.4.13	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.13	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification object.
+8.2.4.13	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.13	4	T -> eUICC	Select the CSIM application
+8.2.4.13	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.13	6	T -> eUICC	Send COMPUTE IP AUTHENTICATION command with: | P1 = '00' (CHAP Mode) | P2 = '00' | Data = '01 00 1122334455667788' | (Data = #CHAP_ID # NAI-Entry-Index #CHAP-Challenge)
+8.2.4.13	7	eUICC -> T	COMPUTE IP AUTHENTICATION command returns | CHAP-Response with: | Data = '984A6C6E7B8896628750C4930134F298'. | SW = '9000'.
+8.2.4.14	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.14	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification object.
+8.2.4.14	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.14	4	T -> eUICC	Select the CSIM application
+8.2.4.14	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.14	6	T -> eUICC	Send COMPUTE IP AUTHENTICATION command with: | P1 = '04' (HRPD Access) | P2 = '00' | Data = '01 1122334455667788' | (Data = #CHAP_ID #CHAP-Challenge)
+8.2.4.14	7	eUICC -> T	COMPUTE IP AUTHENTICATION command returns | CHAP-Response with: | Data = '984A6C6E7B8896628750C4930134F298'. | SW = '9000'.
+8.2.4.15	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.15	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification object.
+8.2.4.15	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.15	4	T -> eUICC	Select the CSIM application
+8.2.4.15	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.15	6	T -> eUICC	Send COMPUTE IP AUTHENTICATION command with: | P1 = '01 (MN-HA Authenticator) | P2 = '02' | Data = '00 0102030405060708090A0B0C' | (Data #NAI-Entry-Index #Registration-Data)
+8.2.4.15	7	eUICC -> T	COMPUTE IP AUTHENTICATION command returns MN- | HA Authenticator with: | Data = 8E13D5D91948D237EE4AB1DF26605C47'. | SW = '9000'.
+8.2.4.15	8	T -> eUICC	Send COMPUTE IP AUTHENTICATION command with: | P1 = '02' (MIP-RRQ Hash) | P2 = '02' | Data = '0102030405060708090A0B0C 1122334455667788' | (Data = #Preceding MIP-RRQ Data #MN-AAA Extension | Header)
+8.2.4.15	9	eUICC -> T	COMPUTE IP AUTHENTICATION command returns : | SW = '9000'.
+8.2.4.15	10	T -> eUICC	Send COMPUTE IP AUTHENTICATION command with: | P1 = '03' (MN-AAA Authenticator) | P2 = '00' | Data = '00 11223344 55667788 99102030 40506070' | (Data = #NAI-Entry-Index #Challenge)
+8.2.4.15	11	eUICC -> T	COMPUTE IP AUTHENTICATION command returns MN- | AAA Authenticator Response with: | Data = '5BD292B2EDAC3974E3B2F3CA539EA261' | SW = '9000'.
+8.2.4.16	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.16	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.16	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.16	4	T -> eUICC	Select the ISIM application
+8.2.4.16	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.16	6	T -> eUICC	Send AUTHENTICATE command with SQN '0000000010 | 07': | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C649377 B9B9 022FE3275BF01411'.
+8.2.4.16	7	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 A54211D5E3BA50BF 10 | B40BA9A3C58B2A05BBF0D987B21BF8CB 10 | F769BCD751044604127672711C6D3441' | SW = '9000'.
+8.2.4.16	8	T -> eUICC	Send AUTHENTICATE command with SQN '0000000210 | 27' (exceeds delta): | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C669357 B9B9 94F171D3D1F4D089'.
+8.2.4.16	9	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DC 0E 451E8BECB43C 2C80AE0582AE3FC7' | SW = '9000'.
+8.2.4.16	10	T -> eUICC	Send AUTHENTICATE command with SQN '0000000210 | 07' (within delta): | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C669377 B9B9 137626880CBAA079'.
+8.2.4.16	11	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 A54211D5E3BA50BF 10 | B40BA9A3C58B2A05BBF0D987B21BF8CB 10 | F769BCD751044604127672711C6D3441' | SW = '9000'.
+8.2.4.16	12	T -> eUICC	Send AUTHENTICATE command with SQN '0000000110 | 06' (exceeds age limit): | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C659376 B9B9 B7B092F5DDBF4EE3'.
+8.2.4.16	13	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DC 0E 451E8BEEB43C E685022180D8A2AB' | SW = '9000'.
+8.2.4.16	14	T -> eUICC	Send AUTHENTICATE command with SQN '0000000110 | 25' (within age limit): | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C659355 B9B9 1B6EFE265B816C4A'.
+8.2.4.16	15	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 A54211D5E3BA50BF 10 | B40BA9A3C58B2A05BBF0D987B21BF8CB 10 | F769BCD751044604127672711C6D3441' | SW = '9000'.
+8.2.4.17	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.17	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.17	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.17	4	T -> eUICC	Select the USIM application.
+8.2.4.17	5	T -> eUICC	Send VERIFY PIN pinAppl1.
+8.2.4.17	6	T -> eUICC	Send AUTHENTICATE command in 2G mode with: | P1 = '00' | P2 = '80' | Data = '10 23553CBE9637A89D218AE64DAE47BF35'.
+8.2.4.17	7	eUICC -> T	AUTHENTICATE command fails with error SW '9864' - | Authentication error, GSM security context not supported.
+8.2.4.17	8	T <-> eUICC	Select ef-ust (File ID '6F38').
+8.2.4.17	9	T -> eUICC	Send VERIFY PIN adm1.
+8.2.4.17	10	T -> eUICC	Send UPDATE BINARY with Data '220A0408 22 | 000000000010000000' to enable service 38.
+8.2.4.17	11	T -> eUICC	Send AUTHENTICATE command in 2G mode with: | P1 = '00' | P2 = '80' | Data = '10 23553CBE9637A89D218AE64DAE47BF35'.
+8.2.4.17	12	eUICC -> T	AUTHENTICATE command returns with: | Data = '04 46F8416A 08 EAE4BE823AF9A08B' | SW = '9000'.
+8.2.4.18	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.18	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification.
+8.2.4.18	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.18	4	T -> eUICC	Select the ISIM application
+8.2.4.18	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.18	6	T -> eUICC	Send AUTHENTICATE command with SQN '0000000010 | 07': | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C649377 B9B9 022FE3275BF01411'.
+8.2.4.18	7	eUICC -> T	AUTHENTICATE command returns with: | Data    =    'DB  08    A54211D5E3BA50BF                 10 | B40BA9A3C58B2A05BBF0D987B21BF8CB                         10 | F769BCD751044604127672711C6D3441' | SW = '9000'.
+8.2.4.18	8	T -> eUICC	Send AUTHENTICATE command with SQN '0000000210 | 27' (exceeds delta): | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C669357 B9B9 94F171D3D1F4D089'.
+8.2.4.18	9	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DC 0E 451E8BECB43C 2C80AE0582AE3FC7' | SW = '9000'.
+8.2.4.18	10	T -> eUICC	Send AUTHENTICATE command with SQN '0000000210 | 07' (within delta): | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C669377 B9B9 137626880CBAA079'.
+8.2.4.18	11	eUICC -> T	AUTHENTICATE command returns with: | Data    =    'DB  08    A54211D5E3BA50BF       10 | B40BA9A3C58B2A05BBF0D987B21BF8CB               10 | F769BCD751044604127672711C6D3441' | SW = '9000'.
+8.2.4.18	12	T -> eUICC	Send AUTHENTICATE command with SQN '0000000110 | 06' (exceeds age limit): | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C659376 B9B9 B7B092F5DDBF4EE3'.
+8.2.4.18	13	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DC 0E 451E8BEEB43C E685022180D8A2AB' | SW = '9000'.
+8.2.4.18	14	T -> eUICC	Send AUTHENTICATE command with SQN '0000000110 | 25' (within age limit): | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C659355 B9B9 1B6EFE265B816C4A'.
+8.2.4.18	15	eUICC -> T	AUTHENTICATE command returns with: | Data    =    'DB  08    A54211D5E3BA50BF       10 | B40BA9A3C58B2A05BBF0D987B21BF8CB               10 | F769BCD751044604127672711C6D3441' | SW = '9000'.
+8.2.4.18	16	T -> eUICC	Select the USIM application
+8.2.4.18	17	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.18	18	T -> eUICC	Send AUTHENTICATE command with SQN '0000000010 | 07' (SQN is too old): | P1 = '00' | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 10 | AA689C649377 B9B9 022FE3275BF01411'.
+8.2.4.18	19	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DC 0E 451E8BEEB43C E685022180D8A2AB' | SW = '9000'.
+8.2.4.19	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.19	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.4.19	3	T -> eUICC	Enable Profile Package according to 6.11.
+8.2.4.19	4	T -> eUICC	Select the USIM application (AID: A0 00 00 00 87 10 02 FF | 33 FF 01 89 00 00 01 00).
+8.2.4.19	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.19	6	T -> eUICC	Send AUTHENTICATE command with: | P1 = '00'. | P2 = '81' | Data = '10 42424242424242424242424242424242 10 | 608E0F8A8145 FFFF F9A54E6AEAA8618D'. | See Note1
+8.2.4.19	7	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 04 657ACD64 10 | D71A1E5C6CAFFE986A26F783E5C78BE1 10 | BE849FA2564F869AECEE6F62D4337E72'. | SW = '9000' | See Note1
+8.2.4.19	8	T -> eUICC	Select the USIM application (AID: A0 00 00 00 87 10 02 00 | 00 02 00 00 00 00 02 00).
+8.2.4.19	9	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.19	10	T -> eUICC	Send AUTHENTICATE command with: | P1 = '00'. | P2 = '81' | Data = '10 23553CBE9637A89D218AE64DAE47BF35 | 10 55F328B43577 B9B9 4A9FFAC354DFAFB3'. | See Note2
+8.2.4.19	11	eUICC -> T	AUTHENTICATE command returns with: | Data = 'DB 08 A54211D5E3BA50BF 10 | B40BA9A3C58B2A05BBF0D987B21BF8CB 10 | F769BCD751044604127672711C6D3441'. | SW = '9000' | See Note2 | Note1: the input and output of AUTHENTICATE command is derived from [TUAK TEST] | Note2: the input and output of AUTHENTICATE command is derived from [MILENAGE TEST]
+8.2.4.20	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.20	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification object.
+8.2.4.20	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.20	4	T -> eUICC	Select the CSIM application
+8.2.4.20	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.20	6	T -> eUICC	Send COMPUTE IP AUTHENTICATION command with: | P1 = '01 (MN-HA Authenticator) | P2 = '02' | Data = '00 0102030405060708090A0B0C' | (Data #NAI-Entry-Index #Registration-Data)
+8.2.4.20	7	eUICC -> T	COMPUTE IP AUTHENTICATION command returns MN- | HA Authenticator with: | Data = '9838E6186508A3B5BD7B45E8B7CD947D'. | SW = '9000'.
+8.2.4.20	8	T -> eUICC	Send COMPUTE IP AUTHENTICATION command with: | P1 = '02' (MIP-RRQ Hash) | P2 = '02' | Data = '0102030405060708090A0B0C 1122334455667788' | (Data = #Preceding MIP-RRQ Data #MN-AAA Extension | Header)
+8.2.4.20	9	eUICC -> T	COMPUTE IP AUTHENTICATION command returns : | SW = '9000'.
+8.2.4.20	10	T -> eUICC	Send COMPUTE IP AUTHENTICATION command with: | P1 = '03' (MN-AAA Authenticator) | P2 = '00' | Data = '00 11223344 55667788 99102030 40506070' | (Data = #NAI-Entry-Index #Challenge)
+8.2.4.20	11	eUICC -> T	COMPUTE IP AUTHENTICATION command returns MN- | AAA Authenticator Response with: | Data = '797F39F48AC1D0ADE5327FCB63CFF5CD' | SW = '9000'.
+8.2.4.21	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.21	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.21	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.21	4	T -> eUICC	Select the SSIM application.
+8.2.4.21	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.21	6	T -> eUICC	Send AUTHENTICATE command with: | INS = '89' | P1 = '80' | P2 = '00' | Data = '5310AAAAAAAA0101000C320500000A010000'.
+8.2.4.21	7	eUICC -> T	SW = '62F3'.
+8.2.4.21	8	T -> eUICC	Send AUTHENTICATE command with: | INS = '89' | P1 = 'A0' | P2 = '00'.
+8.2.4.21	9	eUICC -> T	AUTHENTICATE command returns with: | Data                                                   = | '5320AAAAAAAA0201001C320500000E050010303535353 | 43434333333323232313131' | SW = '9000'.
+8.2.4.21	10	T -> eUICC	Send AUTHENTICATE command with: | P1 = '80 | P2 = '00' | Data                                                   = | '5354AAAAAAAA01020050320100000105000081e92b6c0e | e0e12ebceba8d92a99dfa502050000BB52E91C747Ac3ab2 | A5C23D15EE351D51801000117020004574C414E0B0500 | 00E9C8CDAA72E7E2E6F42BD12D4E5D349D'.
+8.2.4.21	11	eUICC -> T	SW = '62F3'.
+8.2.4.21	12	T -> eUICC	Send AUTHENTICATE command with: | INS = '89' | P1 = 'A0' | P2 = '00'.
+8.2.4.21	13	eUICC -> T	AUTHENTICATE command returns with: | Data                                          = | '532CAAAAAAAA02020028320100000303004028D7B0F2 | A2EC3DE50B050000EFFC740F48B6A33510949F8A9F7D | 5375' | SW = '9000'.
+8.2.4.21	14	T -> eUICC	Send AUTHENTICATE command with: | P1 = '80' | P2 = '00' | Data = '5308AAAAAAAA03030004'.
+8.2.4.21	15	eUICC -> T	SW = '62F3'.
+8.2.4.21	16	T -> eUICC	Send AUTHENTICATE command with: | INS = '89' | P1 = 'A0' | P2 = '00'.
+8.2.4.21	17	eUICC -> T	AUTHENTICATE command returns with: | Data = '5300' | SW = '9000'.
+8.2.4.22	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.4.22	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.4.22	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.4.22	4	T -> eUICC	Select the SSIM application
+8.2.4.22	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.4.22	6	T -> eUICC	Send AUTHENTICATE command with: | P1 = '80' | P2 = '00' | Data = '5310AAAAAAAA0101000C320500000A010000'.
+8.2.4.22	7	eUICC -> T	SW = '62F3'.
+8.2.4.22	8	T -> eUICC	Send AUTHENTICATE command with: | INS = '89' | P1 = 'A0' | P2 = '00'.
+8.2.4.22	9	eUICC -> T	AUTHENTICATE command returns with: | Data                                           = | '5320AAAAAAAA0201001C320500000E050010303535353 | 43434333333323232313131' | SW = '9000'.
+8.2.4.22	10	T -> eUICC	Send AUTHENTICATE command with: | P1 = '80' | P2 = '00' | Data                                           = | '5354AAAAAAAA01020050320100000105000081e92b6c0e | e0e12ebceba8d92a99dfa5020500009F6E7BB30293c3abD | 7D80B00BDB3F0BE1801000117020004574C414E0B0500 | 00EB7FFCCF6B5981739FA316F6ECA577C9'.
+8.2.4.22	11	eUICC -> T	SW = '62F3'.
+8.2.4.22	12	T -> eUICC	Send AUTHENTICATE command with: | INS = '89' | P1 = 'A0' | P2 = '00'.
+8.2.4.22	13	eUICC -> T	AUTHENTICATE command returns with: | Data                                           = | '532CAAAAAAAA020200283201000003030040526B7BB2 | D3A8DB9B0B050000311AF2BB6352415BEE68E2F2BADF | EA03' | SW = '9000'.
+8.2.4.22	14	T -> eUICC	Send AUTHENTICATE command with: | P1 = '80' | P2 = '00' | Data = '5308AAAAAAAA03030004'.
+8.2.4.22	15	eUICC -> T	SW = '62F3'.
+8.2.4.22	16	T -> eUICC	Send AUTHENTICATE command with: | INS = '89' | P1 = 'A0' | P2 = '00'.
+8.2.4.22	17	eUICC -> T	AUTHENTICATE command returns with: | Data = '5300' | SW = '9000'.
+8.2.5.1	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.1	2	eUICC -> T	eUICC responds with PEStatus containing status ok |   (0). |   eUICC response contains no profileInstallationAborted |   object. |   eUICC response contains no PE Identification.
+8.2.5.1	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.5.1	4	T -> eUICC	Send the following commands to RFM USIM using |   SCP80: |   SELECT FILE with Data = '3F00' |   and |   SELECT FILE with Data = '7FFF'.
+8.2.5.1	5	eUICC -> T	The second SELECT FILE command response contains | an FCP with the PS_DO. | The value of the PS_DO (tag '90') shall indicate that | adm1, PINAppl1 and secondPINAppl1 are enabled. | There shall be three key references: | '830101' and | '830181' and | '83010A'.
+8.2.5.2	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.2	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.5.2	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.5.2	4	T -> eUICC	Send the following commands to RFM USIM using | SCP80: | SELECT FILE with Data = '3F00' | and | SELECT FILE with Data = '7FFF'.
+8.2.5.2	5	eUICC -> T	The second SELECT FILE command response contains | an FCP with the PS_DO. | The value of the PS_DO (tag '90') shall indicate that | adm1 is enabled, PINAppl1 is disabled and | secondPINAppl1 is disabled. | There shall be three key references: | '830101' and | '830181' and | '83010A'
+8.2.5.3	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.3	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.5.3	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.5.3	4	T -> eUICC	Send VERIFY PIN command for pinAppl1 with Data = | '3131313131313131'
+8.2.5.3	5	eUICC -> T	VERIFY PIN command returns SW '63 C2'
+8.2.5.3	6	T -> eUICC	Send VERIFY PIN command for pinAppl1 with Data = | '3131313131313131'
+8.2.5.3	7	eUICC -> T	VERIFY PIN command returns SW '63 C1'
+8.2.5.3	8	T -> eUICC	Send VERIFY PIN command for pinAppl1 with Data = | '3131313131313131'
+8.2.5.3	9	eUICC -> T	VERIFY PIN command returns SW '63 C0'
+8.2.5.3	10	T -> eUICC	Send VERIFY PIN command for pinAppl1 with Data = | '3131313131313131'
+8.2.5.3	11	eUICC -> T	VERIFY PIN command returns SW '69 83'
+8.2.5.3	12	T -> eUICC	Send UNBLOCK PIN command for pinAppl1 with Data | = '31323334353637383131313131313131'
+8.2.5.3	13	eUICC -> T	UNBLOCK PIN command returns SW '90 00'
+8.2.5.3	14	T -> eUICC	Send VERIFY PIN command for pinAppl1 with Data = | '3131313131313131'
+8.2.5.3	15	eUICC -> T	VERIFY PIN command returns SW '90 00'
+8.2.5.3	16	T -> eUICC	Select the USIM application
+8.2.5.3	17	T -> eUICC	Send VERIFY PIN command for secondPINAppl1 with | Data = '3131313131313131'
+8.2.5.3	18	eUICC -> T	VERIFY PIN command returns SW '63 C1'
+8.2.5.3	19	T -> eUICC	Send VERIFY PIN command for secondPINAppl1 with | Data = '3131313131313131'
+8.2.5.3	20	eUICC -> T	VERIFY PIN command returns SW '63 C0'
+8.2.5.3	21	T -> eUICC	Send VERIFY PIN command for secondPINAppl1 with | Data = '3131313131313131'
+8.2.5.3	22	eUICC -> T	VERIFY PIN command returns SW '69 83'
+8.2.5.3	23	T -> eUICC	Send UNBLOCK PIN command for secondPINAppl1 | with Data = '31323334353637383131313131313131'
+8.2.5.3	24	eUICC -> T	UNBLOCK PIN command returns SW '90 00'
+8.2.5.3	25	T -> eUICC	Send VERIFY PIN command for secondPINAppl1 with | Data = '3131313131313131'
+8.2.5.3	26	eUICC -> T	VERIFY PIN command returns SW '90 00'
+8.2.5.4	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.4	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.5.4	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.5.4	4	T -> eUICC	Send VERIFY PIN command for pinAppl1 with Data = | '3131313131313131'
+8.2.5.4	5	eUICC -> T	VERIFY PIN command returns SW '63 C2'
+8.2.5.4	6	T -> eUICC	Send VERIFY PIN command for pinAppl1 with Data = | '3131313131313131'
+8.2.5.4	7	eUICC -> T	VERIFY PIN command returns SW '63 C1'
+8.2.5.4	8	T -> eUICC	Send VERIFY PIN command for pinAppl1 with Data = | '3131313131313131'
+8.2.5.4	9	eUICC -> T	VERIFY PIN command returns SW '63 C0'
+8.2.5.4	10	T -> eUICC	Send VERIFY PIN command for pinAppl1 with Data = | '3131313131313131'
+8.2.5.4	11	eUICC -> T	VERIFY PIN command returns SW '69 83'
+8.2.5.4	12	T -> eUICC	Send SELECT by FILE ID command with Data = '7FA0' | (Custom DF); SELECT by FILE ID command with Data | = '6F01' (EF1) and UPDATE BINARY with Data | '998877665544' to the RFM instance using SCP80
+8.2.5.4	13	eUICC -> T	The two SELECT by FILE ID and UPDATE BINARY | commands succeed (SW '90 00')
+8.2.5.4	14	T -> eUICC	Send SELECT by FILE ID command with Data = '7FA0' | (Custom DF); SELECT by FILE ID command with Data | = '6F01' (EF1) and READ BINARY with Length = 06 to | the RFM instance using SCP80
+8.2.5.4	15	eUICC -> T	The two SELECT by FILE ID and READ BINARY | commands succeed (SW '90 00') with response data | containing the content of EF1 '998877665544'
+8.2.5.5	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.5	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.5.5	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.5.5	4	T <-> eUICC	Select ef launchpad from the df cd
+8.2.5.5	5	T -> eUICC	Send READ BINARY with Length = '05'
+8.2.5.5	6	eUICC -> T	READ BINARY returns SW '69 82'
+8.2.5.5	7	T -> eUICC	Send VERIFY PIN          for   PINAppl1    with   Data | '3132333435363738'
+8.2.5.5	8	eUICC -> T	VERIFY PIN returns SW '90 00'
+8.2.5.5	9	T -> eUICC	Send READ BINARY with Length = '05'
+8.2.5.5	10	eUICC -> T	READ BINARY succeeds (SW '90 00') with response | data containing the content of ef launchpad | '1122334455'
+8.2.5.5	11	T <-> eUICC	Select ef mlpl from the df mmss in df telecom
+8.2.5.5	12	T -> eUICC	Send READ BINARY with Length = '18'
+8.2.5.5	13	eUICC -> T	READ BINARY succeeds (SW '90 00') with response | data    containing     the    content of ef mlpl | '000102030405060708090A0B0C0D0E0F1011121314 | 151617'
+8.2.5.5	14	T <-> eUICC	Select ef imsi from the adf usim
+8.2.5.5	15	T -> eUICC	Send READ BINARY with Length = '09'
+8.2.5.5	16	eUICC -> T	READ BINARY succeeds (SW '90 00') with response | data   containing the   content     of ef   imsi | '082943019134876765'
+8.2.5.6	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.6	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.5.6	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.5.6	4	T <-> eUICC	Select ef1 (File ID '6F01') from the Custom ADF (File | ID '7FA1')
+8.2.5.6	5	T -> eUICC	Send        UPDATE          BINARY        with    Data | '99887766554433221100'
+8.2.5.6	6	eUICC -> T	UPDATE BINARY returns SW '69 82'
+8.2.5.6	7	T -> eUICC	Send VERIFY PIN for secondPINAppl1 with Data | '31323334FFFFFFFF'
+8.2.5.6	8	eUICC -> T	VERIFY PIN returns SW '90 00'
+8.2.5.6	9	T -> eUICC	Send      UPDATE        BINARY         with      Data | '99887766554433221100'
+8.2.5.6	10	eUICC -> T	UPDATE BINARY returns SW '90 00'
+8.2.5.6	11	T -> eUICC	Send READ BINARY with Length = 0A
+8.2.5.6	12	eUICC -> T	READ BINARY succeeds (SW '90 00') with response | data    containing  the    content   of     EF1 | '99887766554433221100'
+8.2.5.7	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.7	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.5.7	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.5.7	4	T -> eUICC	Send the following commands to RFM instance using | SCP80: | SELECT FILE with Data = '3F00' | and | SELECT FILE with Data = '7FFF'.
+8.2.5.7	5	eUICC -> T	The second SELECT FILE command response contains | an FCP with the PS_DO. | The value of the PS_DO (tag '90') shall indicate that | adm1 is enabled, PINAppl1 is enabled and | secondPINAppl1 is enabled. | There shall be three key references: | '830101' and | '830181' and | '83010A'
+8.2.5.7	6	T -> eUICC	Send DISABLE PIN command for pinAppl1 with Data = | '3132333435363738'
+8.2.5.7	7	eUICC -> T	DISABLE PIN command returns SW '90 00'
+8.2.5.7	8	T -> eUICC	Send the following commands to RFM instance using | SCP80: | SELECT FILE with Data = '3F00' | and | SELECT FILE with Data = '7FFF'.
+8.2.5.7	9	eUICC -> T	The second SELECT FILE command response contains | an FCP with the PS_DO. | The value of the PS_DO (tag '90') shall indicate that | adm1 is enabled, PINAppl1 is disabled and | secondPINAppl1 is enabled. | There shall be three key references: | '830101' and | '830181' and | '83010A'
+8.2.5.7	10	T -> eUICC	Send DISABLE PIN command for secondPINAppl1 with | Data = '3131313131313131'
+8.2.5.7	11	eUICC -> T	DISABLE PIN command fails with SW error
+8.2.5.7	12	T -> eUICC	Send the following commands to RFM instance using | SCP80: | SELECT FILE with Data = '3F00' | and | SELECT FILE with Data = '7FFF'.
+8.2.5.7	13	eUICC -> T	The second SELECT FILE command response contains | an FCP with the PS_DO. | The value of the PS_DO (tag '90') shall indicate that | adm1 is enabled, PINAppl1 is disabled and | secondPINAppl1 is enabled. | There shall be three key references: | '830101' and | '830181' and | '83010A'
+8.2.5.8	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.8	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.5.8	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.5.8	4	T -> eUICC	Select the USIM application
+8.2.5.8	5	T -> eUICC	Send CHANGE PIN command for pinAppl1 with Data = | '31323334353637383131313131313131'
+8.2.5.8	6	eUICC -> T	CHANGE PIN command returns SW '90 00'
+8.2.5.8	7	T -> eUICC	Send VERIFY PIN command for pinAppl1 with Data = | '3131313131313131'
+8.2.5.8	8	eUICC -> T	VERIFY PIN command returns SW '90 00'
+8.2.5.8	9	T -> eUICC	Send CHANGE PIN command for secondPINAppl1 with | Data = '31313131313131313132333435363738'
+8.2.5.8	10	eUICC -> T	CHANGE PIN command fails with SW error
+8.2.5.8	11	T -> eUICC	Send VERIFY PIN command for secondPINAppl1 with | Data = '3132333435363738'
+8.2.5.8	12	eUICC -> T	VERIFY PIN command returns SW '63 C1'
+8.2.5.9	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.9	2	eUICC -> T	If TCA_VERSION IS 2.2: | eUICC responds with peStatus containing: |   -    status |         o pin-code-missing (11), OR |         o different from (0) |   -    identification |         o USIM-by-Generic-File-Management- |           1, OR |         o PE-PINCodes-Local-PIN-2 | The last eUICC response contains | profileInstallationAborted object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |   -    status |         o pin-code-missing (11), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -    identification |         o USIM-by-Generic-File-Management- |           1 |         o PE-PINCodes-Local-PIN-2 | The last eUICC response contains | profileInstallationAborted object. | If TCA_VERSION IS 3.2 OR ABOVE: | eUICC responds with peStatus containing: |   -    status |         o pin-code-missing (11), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -    identification |         o USIM-by-Generic-File-Management- |           1 , OR |         o PE-PINCodes-Local-PIN-2 |   -    offset value | The last eUICC response contains | profileInstallationAborted object.
+8.2.5.9	3	T <-> eUICC	Enable Profile Package according to 6.11.fail
+8.2.5.10	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.10	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.5.10	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.5.10	4	T <-> eUICC	Select ef1 (File ID '6F01') from the Custom ADF (File ID | '7FA1')
+8.2.5.10	5	T -> eUICC	Send VERIFY PIN for secondPINAppl1 with Data | '31323334FFFFFFFF'
+8.2.5.10	6	eUICC -> T	VERIFY PIN returns SW '90 00'
+8.2.5.10	7	T <-> eUICC	Select ef est (File ID '6F56') from ADF USIM
+8.2.5.10	8	T -> eUICC	Send UPDATE BINARY with Data '01'
+8.2.5.10	9	eUICC -> T	UPDATE BINARY returns SW '69 82'
+8.2.5.10	10	T -> eUICC	Send VERIFY PIN for secondPINAppl1 with Data | '1111111111111111 '
+8.2.5.10	11	eUICC -> T	VERIFY PIN returns SW '63 C1'
+8.2.5.10	12	T -> eUICC	Send VERIFY PIN for secondPINAppl1 with Data | '1111111111111111 '
+8.2.5.10	13	eUICC -> T	VERIFY PIN returns SW '63 C0'
+8.2.5.10	14	T -> eUICC	Send VERIFY PIN for secondPINAppl1 with Data | '1111111111111111 '
+8.2.5.10	15	eUICC -> T	VERIFY PIN returns SW '69 83'
+8.2.5.10	16	T <-> eUICC	Select ef1 (File ID '6F01') from the Custom ADF (File ID | '7FA1')
+8.2.5.10	17	T -> eUICC	Send VERIFY PIN for secondPINAppl1 with Data | '31323334FFFFFFFF'
+8.2.5.10	18	eUICC -> T	VERIFY PIN returns SW '90 00'
+8.2.5.10	19	T -> eUICC	Send      UPDATE        BINARY           with       Data | '99887766554433221100'
+8.2.5.10	20	eUICC -> T	UPDATE BINARY returns SW '90 00'
+8.2.5.11	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.11	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no PE Identification.
+8.2.5.11	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.5.11	4	T <-> eUICC	Select ef-sume (File ID '6F54') from the DF TELECOM
+8.2.5.11	5	T -> eUICC	Send     UPDATE     BINARY    with                 Data | '8500FFFFFFFFFFFFFFFFFFFFFFFFFFFF'
+8.2.5.11	6	eUICC -> T	UPDATE BINARY returns SW '69 82'
+8.2.5.11	7	T -> eUICC	Send VERIFY PIN for secondPINAppl1 with Data | '31323334FFFFFFFF'
+8.2.5.11	8	eUICC -> T	VERIFY PIN returns SW '90 00'
+8.2.5.11	9	T -> eUICC	Send     UPDATE       BINARY     with              Data | '8500FFFFFFFFFFFFFFFFFFFFFFFFFFFF'
+8.2.5.11	10	eUICC -> T	UPDATE BINARY returns SW '90 00'
+8.2.5.11	11	T <-> eUICC	Select ef-icon (File ID '4F80') from the DF GRAPHICS | in DF TELECOM
+8.2.5.11	12	T -> eUICC	Send      UPDATE      BINARY     with    Data | '001122334455667788991011121314151617181920'
+8.2.5.11	13	eUICC -> T	UPDATE BINARY returns SW '90 00'
+8.2.5.11	14	T <-> eUICC	Select ef-puid (File ID '4F24') from         the    DF | PHONEBOOK in DF TELECOM
+8.2.5.11	15	T -> eUICC	Send UPDATE BINARY with Data '0002'
+8.2.5.11	16	eUICC -> T	UPDATE BINARY returns SW '90 00'
+8.2.5.11	17	T <-> eUICC	Select ef-mspl (File ID '4F21') from the DF MMSS in DF | TELECOM
+8.2.5.11	18	T -> eUICC	Send       UPDATE          BINARY         with    Data | '0011223344556677889910111213141516171819202 | 1222324'
+8.2.5.11	19	eUICC -> T	UPDATE BINARY returns SW '90 00'
+8.2.5.12	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.12	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.5.12	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.5.12	4	T <-> eUICC	Select ef imsi from the adf usim
+8.2.5.12	5	T -> eUICC	Send READ BINARY with Length = '09'
+8.2.5.12	6	eUICC -> T	READ BINARY returns SW '69 82'
+8.2.5.12	7	T -> eUICC	Send VERIFY PIN for PINAppl1 with Data | '31313131FFFFFFFF '
+8.2.5.12	8	eUICC -> T	VERIFY PIN returns SW '63 C2'
+8.2.5.12	9	T -> eUICC	Send VERIFY PIN for PINAppl1 with Data | '3132333435363738'
+8.2.5.12	10	eUICC -> T	VERIFY PIN returns SW '90 00'
+8.2.5.12	11	T -> eUICC	Send READ BINARY with Length = '09'
+8.2.5.12	12	eUICC -> T	READ BINARY succeeds (SW '90 00') with response | data    containing     the    content  of    ef  imsi | '082943019134876765'
+8.2.5.12	13	T -> eUICC	Send        UPDATE         BINARY      with     Data | '080910101032540636'
+8.2.5.12	14	eUICC -> T	UPDATE BINARY returns SW '69 82'
+8.2.5.12	15	T -> eUICC	Send     VERIFY      PIN for      ADM1    with Data | '3132333435363738'
+8.2.5.12	16	eUICC -> T	VERIFY PIN returns SW '90 00'
+8.2.5.12	17	T -> eUICC	Send      UPDATE      BINARY      with           Data | '080910101032540636'
+8.2.5.12	18	eUICC -> T	UPDATE BINARY returns SW '90 00'
+8.2.5.12	19	T -> eUICC	Send READ BINARY with Length = 09
+8.2.5.12	20	eUICC -> T	READ BINARY succeeds (SW '90 00') with response | data   containing the  content   of    ef   imsi | '080910101032540636'
+8.2.5.13	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.13	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.5.13	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.5.13	4	T <-> eUICC	Select ef est from the adf usim
+8.2.5.13	5	T -> eUICC	Send READ BINARY with Length = '01'
+8.2.5.13	6	eUICC -> T	READ BINARY returns SW '69 82'
+8.2.5.13	7	T -> eUICC	Send VERIFY PIN for PINAppl1 with Data | '3132333435363738'
+8.2.5.13	8	eUICC -> T	VERIFY PIN returns SW '90 00'
+8.2.5.13	9	T -> eUICC	Send READ BINARY with Length = '01'
+8.2.5.13	10	eUICC -> T	READ BINARY succeeds (SW '90 00') with response | data containing the content of ef est '00'
+8.2.5.13	11	T -> eUICC	Send UPDATE BINARY with Data '01'
+8.2.5.13	12	eUICC -> T	UPDATE BINARY returns SW '69 82'
+8.2.5.13	13	T -> eUICC	Send VERIFY PIN for secondPINAppl1 with Data | '31313131FFFFFFFF '
+8.2.5.13	14	eUICC -> T	VERIFY PIN returns SW '63 C1'
+8.2.5.13	15	T -> eUICC	Send VERIFY PIN for secondPINAppl1 with Data | '3132333435363738'
+8.2.5.13	16	eUICC -> T	VERIFY PIN returns SW '90 00'
+8.2.5.13	17	T -> eUICC	Send UPDATE BINARY with Data '01'
+8.2.5.13	18	eUICC -> T	UPDATE BINARY returns SW '90 00'
+8.2.5.13	19	T -> eUICC	Send READ BINARY with Length = 01
+8.2.5.13	20	eUICC -> T	READ BINARY succeeds (SW '90 00') with response | data containing the content of ef est '01'
+8.2.5.14	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.14	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.5.14	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.5.14	4	T <-> eUICC	Select ef imsi from the adf usim
+8.2.5.14	5	T -> eUICC	Send READ BINARY with Length = '09'
+8.2.5.14	6	eUICC -> T	READ BINARY succeeds (SW '90 00') with response | data      containing   the    content  of    ef  imsi | '082943019134876765'
+8.2.5.14	7	T -> eUICC	Send ENABLE PIN for PINAppl1 with Data | '31313131FFFFFFFF'
+8.2.5.14	8	eUICC -> T	ENABLE PIN returns SW '90 00'
+8.2.5.14	9	T <-> eUICC	Initialise eUICC according to 6.9
+8.2.5.14	10	T <-> eUICC	Select ef imsi from the adf usim
+8.2.5.14	11	T -> eUICC	Send READ BINARY with Length = '09'
+8.2.5.14	12	eUICC -> T	READ BINARY returns SW '69 82'
+8.2.5.14	13	T -> eUICC	Send VERIFY PIN for PINAppl1 with Data | '3132333435363738'
+8.2.5.14	14	eUICC -> T	VERIFY PIN returns SW '63 C2'
+8.2.5.14	15	T -> eUICC	Send VERIFY PIN for PINAppl1 with Data | '31313131FFFFFFFF'
+8.2.5.14	16	eUICC -> T	VERIFY PIN returns SW '90 00'
+8.2.5.14	17	T -> eUICC	Send READ BINARY with Length = '09'
+8.2.5.14	18	eUICC -> T	READ BINARY succeeds (SW '90 00') with response | data   containing   the   content   of ef   imsi | '082943019134876765'
+8.2.5.15	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.5.15	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.5.15	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.5.15	4	T <-> eUICC	Select ef est from the adf usim
+8.2.5.15	5	T -> eUICC	Send UPDATE BINARY with Data '01'
+8.2.5.15	6	eUICC -> T	UPDATE BINARY returns SW '69 82'
+8.2.5.15	7	T -> eUICC	Send VERIFY PIN for secondPINAppl1 with Data | '3132333435363738'
+8.2.5.15	8	eUICC -> T	VERIFY PIN returns SW '63 C2'
+8.2.5.15	9	T -> eUICC	Send VERIFY PIN for secondPINAppl1 with Data | '31313131FFFFFFFF
+8.2.5.15	10	eUICC -> T	VERIFY PIN returns SW '90 00'
+8.2.5.15	11	T -> eUICC	Send UPDATE BINARY with Data '01'
+8.2.5.15	12	eUICC -> T	UPDATE BINARY returns SW '90 00'
+8.2.5.15	13	T -> eUICC	Send READ BINARY with Length = 01
+8.2.5.15	14	eUICC -> T	READ BINARY succeeds (SW '90 00') with response | data containing the content of ef est '01'
+8.2.6.1	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.1	2	eUICC -> T	eUICC responds with PEStatus containing status ok |   (0). |   eUICC response contains no profileInstallationAborted |   object. |   eUICC response contains no PE Identification.
+8.2.6.1	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.1	4	T -> eUICC	Send GET STATUS command to MNO-SD using |   SCP80 with |   P1 = '80' |   P2 = '02' |   Data = '4F 00'.
+8.2.6.1	5	eUICC -> T	GET STATUS command responds with |   - AID of MNO-SD (#instanceAID) |   - Life cycle state (#lifeCyleState) See Note |   - Privileges (#applicationPrivileges) |   - SCP Registry Data is present |   - SW='9000'. | nd | Note: a 2 byte may be returned containing the Contactless Activation State. The value of the Contactless Activation State | shall not be verified.
+8.2.6.2	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.2	2	eUICC -> T	eUICC responds with PEStatus containing status ok |   (0). |   eUICC response contains no profileInstallationAborted |   object. |   eUICC response contains no PE Identification.
+8.2.6.2	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.2	4	T -> eUICC	Send GET DATA command to MNO-SD using SCP80 |   with |   P1 = '00' |   P2 = 'E0'.
+8.2.6.2	5	eUICC -> T	GET DATA command responds with |   - key information data containing |     #keyIdentifier, #keyVersionNumber and |     #keyType. |   - SW='9000'.
+8.2.6.2	6	T -> eUICC	Send GET_STATUS command using SCP80 to MNO- |   SD with |   P1 = '80' |   P2= '02' |   Data = '4F 00'.
+8.2.6.2	7	eUICC -> T	GET STATUS command responds with |     - AID of MNO-SD (#instanceAID) |     - Life cycle state (#lifeCyleState) See Note |     - Privileges (#applicationPrivileges) |     - SCP Registry Data is present |     - SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless Activation State | shall not be verified.
+8.2.6.3	1	T -> eUICC	Load Profile Package to the eUICC according. To | 6.10.
+8.2.6.3	2	eUICC -> T	If TCA_VERSION is 2.2 or BELOW: | eUICC responds with peStatus containing: |   -    status different from (0) |   -    identification of PE-SecurityDomain-MNO-SD- |       3 | The last eUICC response contains | profileInstallationAborted object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |     -    status in the range of [1...11] or [31] or |       [24576...28671] or [36864...40959] |     -    identification of PE-SecurityDomain-MNO-SD- |       3 | The last eUICC response contains | profileInstallationAborted object. | If TCA_VERSION IS 3.2 OR ABOVE: | eUICC responds with peStatus containing: |     -    status in the range of [1...11] or [31] or |       [24576...28671] or [36864...40959] |     -    identification of PE-SecurityDomain-MNO-SD- |       3 |     -    offset value | The last eUICC response contains | profileInstallationAborted object.
+8.2.6.3	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.6.4	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.4	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.4	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.4	4	T -> eUICC	Send GET DATA command to MNO-SD using SCP80 | with | P1 = '00' | P2 = '42' (Issuer Identification Number).
+8.2.6.4	5	eUICC -> T	GET DATA command responds with |   - IIN out of #sdPersoData. |   - SW='9000'.
+8.2.6.4	6	T -> eUICC	Send GET DATA command to MNO-SD using SCP80 | with | P1 = '00' | P2 = '45' (Card Image Number).
+8.2.6.4	7	eUICC -> T	GET DATA command responds with |   - CIN out of #sdPersoData. |   - SW='9000'.
+8.2.6.5	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.5	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.5	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.5	4	T -> eUICC	Send GET DATA command to MNO-SD using SCP80 | with | P1 = '00' | P2 = '85'.
+8.2.6.5	5	eUICC -> T	GET DATA command responds with | - Security Domain Administration Session |   Parameters contained in #sdPersoData. | - SW='9000'.
+8.2.6.8	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.8	2	eUICC -> T	eUICC responds with PEStatus containing status ok |   (0). |   eUICC response contains no profileInstallationAborted |   object. |   eUICC response contains no PE Identification.
+8.2.6.8	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.8	4	T -> eUICC	Send GET STATUS command to SSD-3 using SCP80 |   with |   P1 = '40' |   P2 = '02' |   Data = '4F 10 |   A00000055910100102736456616C7566'.
+8.2.6.8	5	eUICC -> T	GET STATUS command responds with |   - AID of SSD-4 (#instanceAID) |   - Life cycle state (#lifeCyleState) See Note |   - Privileges (#applicationPrivileges) |   - SCP Registry Data is present |   - SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless Activation State | shall not be verified.
+8.2.6.9	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.9	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.9	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.9	4	T -> eUICC	Send GET DATA command to MNO-SD using SCP80 | with | P1 = 00 | P2 = 66 | SPI = 1A 21 | KIC = 00 | KID = 12 | Counter = 00 00 00 00 02.
+8.2.6.9	5	eUICC -> T	Status Code of SCP80 protocol = 03 (CNTR high) | , OR | No Response Packet
+8.2.6.9	6	T -> eUICC	Send GET DATA command to MNO-SD using SCP80 | with | P1 = 00 | P2 = 66 | SPI = 1A 21 | KIC = 00 | KID = 12 | Counter = 00 00 00 00 01.
+8.2.6.9	7	eUICC -> T	Status Code of SCP80 protocol = 00 (PoR OK)
+8.2.6.10	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.10	2	eUICC -> T	If TCA_VERSION is 3.1, OR BELOW: | eUICC responds with peStatus containing: |   -    status feature-not-supported (10) |   -    identification of PE-SecurityDomain-MNO-SD- |       7 | The last eUICC response contains | profileInstallationAborted object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -    status feature-not-supported (10) |   -    identification of PE-SecurityDomain-MNO-SD- |       7 |   -    offset value | The last eUICC response contains | profileInstallationAborted object.
+8.2.6.10	3	T <-> eUICC	Enable Profile Package according to 6.11 shall fail
+8.2.6.11	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.11	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.11	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.11	4	T -> eUICC	Send GET DATA command to MNO-SD with | P1 = '00' | P2 = '66'
+8.2.6.11	5	eUICC -> T	GET  DATA command responds with Card | Recognition Data containing: |   - Secure Channel Protocol & Options |     supported by the ISD indicating support |     of |       o SCP80 with the protocol options |         '00' |     See Note1
+8.2.6.11	6	T -> eUICC	Send GET DATA command to SSD with | P1 = '00' | P2 = '66'
+8.2.6.11	7	eUICC -> T	GET DATA command responds with Security Domain | Recognition Data containing |   - Secure Channel Protocol & Options |     supported by the ISD indicating support |     of |       o SCP80 with the protocol options |         '00' |       o SCP02 with the protocol options |         '55' |     See Note1 and Note2 | Note1: The order of the supported SCPs, or the presence of additional supported SCPs shall not be checked. | Note2: according to GlobalPlatform Card Specification there are two encoding options exist for tag '64'. The | implementation may use one, or the other one of these formats.
+8.2.6.12	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.12	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.12	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.12	4	T -> eUICC	Send GET DATA command to MNO-SD with | P1 = '00' | P2 = '66'
+8.2.6.12	5	eUICC -> T	GET   DATA command responds with Card | Recognition Data containing: |   - Secure Channel Protocol & Options |     supported by the ISD indicating support |     of |       o SCP80 with the protocol options |         '00' | See Note
+8.2.6.12	6	T -> eUICC	Send GET DATA command to SSD with | P1 = '00' | P2 = '66'
+8.2.6.12	7	eUICC -> T	GET DATA command responds with Security Domain | Recognition Data containing: |   - Secure Channel Protocol & Options |     supported by the ISD indicating support |     of |       o SCP80 with the protocol options |         '00' |     (See Note) | Note: The order of the supported SCPs or the presence of additional supported SCPs shall not be checked.
+8.2.6.13	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.13	2	eUICC -> T	eUICC responds with PEStatus containing status ok |   (0). |   eUICC response contains no profileInstallationAborted |   object. |   eUICC response contains no PE Identification.
+8.2.6.13	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.13	4	T -> eUICC	Send GET STATUS command to MNO-SD using |   SCP80 with |   P1 = '40' |   P2 = '02' |   Data = '4F 10 #instanceAID of SSD'.
+8.2.6.13	5	eUICC -> T	GET STATUS command responds with |   - AID of SSD (#instanceAID) |   - Life cycle state ('07'H) See Note |   - Privileges (#applicationPrivileges) |   - SCP Registry Data is present |   SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless Activation State | shall not be verified.
+8.2.6.14	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.14	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.14	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.14	4	T -> eUICC	Send GET DATA command to MNO-SD using SCP80 | with | P1 = '00' | P2 = '85'.
+8.2.6.14	5	eUICC -> T	GET DATA command responds with | - Security Domain Administration Session |   Parameters contained in #sdPersoData. | SW='9000'.
+8.2.6.14	6	T -> eUICC	Send GET DATA command to MNO-SD using SCP80 | with | P1 = '00' | P2 = 'F4' (DNS Parameters).
+8.2.6.14	7	eUICC -> T	GET DATA command responds with | - DNS Parameters contained in |   #sdPersoData. | - SW='9000'.
+8.2.6.15	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.15	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.15	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.15	4	T -> eUICC	Send SSD-1 INSTALL [for install and make selectable] |   command to MNO-SD using SCP80 with |   P1 = '0C' |   P2 = '00' |   Data = |   '07A000000151535008A00000015153504110A00000 |   055910100102736456616C75650380800034C907810 |   280008201F0EA29800F01000101000002020112036C |   756500C308ED2C7AABF9991364810C00010008A69 |   DB5FD76B2A0AA00' |   Le = '00'
+8.2.6.15	5	eUICC -> T	INSTALL [for install and make selectable] command |   responds with |   - Length of Install Confirmation = '00'. |   SW='9000'.
+8.2.6.15	6	T -> eUICC	Send GET STATUS command to SSD-1 using SCP80 |   with |   P1 = '40' |   P2 = '02' |   Data = '4F 10 |   A00000055910100102736456616C7565'
+8.2.6.15	7	eUICC -> T	GET STATUS command responds with |   - AID of SSD-1 |     ('A00000055910100102736456616C7565'H) |     - Life cycle state ('07'H)See Note |     - Privileges ('808000'H) |     - SCP Registry Data is present |   SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless Activation State | shall not be verified.
+8.2.6.16	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.16	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.16	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.16	4	T -> eUICC	Send SSD-1 INSTALL [for install and make selectable] | command to MNO-SD using SCP80 with | P1 = '0C' | P2 = '00' | Data = | '07A000000151535008A00000015153504110A00000 | 055910100102736456616C75650380800034C907810 | 280008201F0EA29800F01000101000002020112036C | 756500C308ED2C7AABF9991364810C00010008B69 | DB5FD76B2A0AA00' | Le = '00'
+8.2.6.16	5	eUICC -> T	INSTALL [for install and make selectable] command | responds with an error SW='6XXX'
+8.2.6.16	6	T -> eUICC	Send GET STATUS command to MNO-SD using | SCP80 with | P1 = '40' | P2 = '02' | Data = '4F 10 | A00000055910100102736456616C7565'
+8.2.6.16	7	eUICC -> T	GET STATUS command responds with | SW='6A88'
+8.2.6.16	8	T -> eUICC	Send SSD-1 INSTALL [for install and make selectable] 4 | command to MNO-SD using SCP80 with | P1 = '0C' | P2 = '00' | Data = | '07A000000151535008A00000015153504110A00000 | 055910100102736456616C75650380800034C907810 | 280008201F0EA29800F01000101000002020112036C | 756500C308FD2C7AABF9991364810C000100 | 08A69DB5FD76B2A0AA00' | Le = '00'
+8.2.6.16	9	eUICC -> T	INSTALL [for install and make selectable] command | responds with an error SW='6XXX'
+8.2.6.16	10	T -> eUICC	Send GET STATUS command to MNO-SD using | SCP80 with | P1 = '40' | P2 = '02' | Data = '4F 10 | A00000055910100102736456616C7565'
+8.2.6.16	11	eUICC -> T	GET STATUS command responds with | SW='6A88'.
+8.2.6.17	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.17	2	eUICC -> T	eUICC responds with PEStatus containing status ok |   (0). |   eUICC response contains no profileInstallationAborted |   object. |   eUICC response contains no PE Identification.
+8.2.6.17	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.17	4	T -> eUICC	Send GET STATUS command to MNO-SD using |   SCP80 with |   P1 = '80' |   P2 = '02' |   Data = '4F 00'.
+8.2.6.17	5	eUICC -> T	GET STATUS command responds with |   - AID of MNO-SD (#instanceAID) |   - Life cycle state (#lifeCyleState) See Note |   - Privileges (#applicationPrivileges) |   - SCP Registry Data is present |   - SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless Activation State | shall not be verified.
+8.2.6.18	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.18	2	eUICC -> T	eUICC response with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.18	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.18	4	T -> eUICC	Send GET DATA command to MNO-SD using SCP80 with | P1 = '00' | P2 = '42' (Issuer Identification Number).
+8.2.6.18	5	eUICC -> T	GET DATA command responds with |   - IIN out of #processData. | SW='9000'.
+8.2.6.18	6	T -> eUICC	Send GET DATA command to MNO-SD using SCP80 with | P1 = '00' | P2 = '45' (Card Image Number).
+8.2.6.18	7	eUICC -> T	GET DATA command responds with |   - CIN out of #processData. | SW='9000'.
+8.2.6.18	8	T -> eUICC	Send GET DATA command to MNO-SD using SCP80 with | P1 = '00' | P2 = '66' (Card Recognition Data).
+8.2.6.18	9	eUICC -> T	GET DATA command responds with | - Card Recognition Data out of #processData. | SW='9000'.
+8.2.6.19	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.19	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.19	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.19	4	T -> eUICC	Send GET DATA command to SSD using SCP80 with | P1 = '00' | P2 = '66'
+8.2.6.19	5	eUICC -> T	GET DATA command responds with |   -  Security Domain Recognition Data containing |     Secure Channel Protocol & Options |     supported by the SSD indicating support of |     SCP11 with the protocol options '1D' |     See Note1 and Note2 |   -    SW='9000'
+8.2.6.19	6	T -> eUICC	Send GET DATA command to SSD using SCP80 with | P1 = '00' | P2 = 'E0'
+8.2.6.19	7	eUICC -> T	GET DATA command responds with |   -    Key Information Template containing |       #keyIdentifier, #keyVersionNumber, |       #keyType values for PK.CA-KLOC.ECDSA, |       SCP11a SK.SD.ECKA, SCP11c |       SK.SD.ECKA (see 6.14.11.9). |   -    SW='9000'.
+8.2.6.19	8	T -> eUICC	Send GET DATA command to SSD using SCP80 with | P1 = 'BF' | P2 = '21' | Data = 'A60483021118' (Control Reference Template | with #keyIdentifier, #keyVersionNumber of SCP11a | SK.SD.ECKA. See 6.14.11.9)
+8.2.6.19	9	eUICC -> T	GET DATA command responds with |   -    SCP11a ECKA Certificate (see 6.14.11.9). |   -    SW='9000'.
+8.2.6.19	10	T -> eUICC	Send GET DATA command to SSD using SCP80 with | P1 = 'BF' | P2 = '21' | Data = 'A60483021518' (Control Reference Template | with #keyIdentifier, #keyVersionNumber of SCP11c | SK.SD.ECKA. See 6.14.11.9)
+8.2.6.19	11	eUICC -> T	GET DATA command responds with |   -    SCP11c ECKA Certificate (see 6.14.11.9). |   -    SW='9000'.
+8.2.6.19	12	T -> eUICC	Send GET DATA command to SSD using SCP80 with | P1 = '00' | P2 = '83' | Data = 'A60C420A43412D4B4C4F432D3031' (Control | Reference Template with CA-KLOC Identifier. See | 6.14.11.9)
+8.2.6.19	13	eUICC -> T	GET DATA command responds with |   -    #keyIdentifier, #keyVersionNumber of PK.CA- |       KLOC.ECDSA (see 6.14.11.9). |   -    SW='9000'. | Note1: The order of the supported SCPs, or the presence of additional supported SCPs shall not be checked. | Note2: according to GlobalPlatform Card Specification there are two encoding options exist for tag '64'. The | implementation may use one, or the other one of these formats.
+8.2.6.20	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.20	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0) . | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.20	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.20	4	T -> eUICC	Send GET DATA command to SSD using SCP80 with | P1 = '00' | P2 = '66'
+8.2.6.20	5	eUICC -> T	GET DATA command responds with |     -   Security Domain Recognition Data containing |       Secure Channel Protocol & Options |       supported by the SSD indicating support of |       SCP11 with the protocol options '3D' |     See Note1 and Note2 |   -   SW='9000' | Note1: The order of the supported SCPs, or the presence of additional supported SCPs shall not be checked. | Note2: according to GlobalPlatform Card Specification there are two encoding options exist for tag '64'. The | implementation may use one, or the other one of these formats.
+8.2.6.21	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.21	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.21	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.21	4	T -> eUICC	Send GET DATA command to SSD using SCP80 with | P1 = '00' | P2 = '66'
+8.2.6.21	5	eUICC -> T	GET DATA command responds with |   -    Security Domain Recognition Data containing |       Secure Channel Protocol & Options |       supported by the SSD indicating support of |       SCP11 with the protocol options '5D' |     See Note1 and Note2 |   -   SW='9000' | Note1: The order of the supported SCPs, or the presence of additional supported SCPs shall not be checked. | Note2: according to GlobalPlatform Card Specification there are two encoding options exist for tag '64'. The | implementation may use one, or the other one of these formats.
+8.2.6.22	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.22	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.22	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.22	4	T -> eUICC	Send GET STATUS command to SSD-10 using SCP80 | with | P1 = '40' | P2 = '02' | Data = '4F10 A00000055910100102736456616C7565 | 5C02 8F90'.
+8.2.6.22	5	eUICC -> T	GET STATUS command responds with |   - template tag 'E3' including |       o 8F Tag (Cumulative Granted Non- |         Volatile Memory) with value as |         '1000'H. |       o 90 Tag (Cumulative Granted Volatile |         Memory) with value as '1000'H. |       See Note |   - SW='9000'. | Note: According to GP Amendment C the length of Tags 8F and 90 can be 2 or 4 bytes
+8.2.6.23	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.23	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.23	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.23	4	T -> eUICC	Send GET DATA command to SSD using SCP80 with | P1 = '00' | P2 = '66'
+8.2.6.23	5	eUICC -> T	GET DATA command responds with |   -  Security Domain Recognition Data containing |     Secure Channel Protocol & Options |     supported by the SSD indicating support of |     SCP03 with the protocol options '71' |       See Note1 and Note2 |   -       SW='9000' | Note1: The order of the supported SCPs, or the presence of additional supported SCPs shall not be checked. | Note2: according to GlobalPlatform Card Specification there are two encoding options exist for tag '64'. The | implementation may use one, or the other one of these formats.
+8.2.6.24	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.6.24	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.6.24	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.6.24	4	T -> eUICC	Send GET DATA command to MNO-SD using SCP80 | with | P1 = '00' | P2 = '85'.
+8.2.6.24	5	eUICC -> T	GET DATA command responds with | - Security Domain Administration Session |   Parameters contained in #sdPersoData. | - SW='9000'.
+8.2.7.1	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.1	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted object. | eUICC response contains no PE Identification.
+8.2.7.1	3	T <-> eUICC	Enable Profile Package (see description in 6.11).
+8.2.7.1	4	T -> eUICC	Send GET STATUS command to MNO-SD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID'.
+8.2.7.1	5	eUICC -> T	GET STATUS command responds with |   - AID of application (#instanceAID) |   - Life cycle state ('07'H) See Note |   - Privileges (#applicationPrivileges) |   - SCP Registry Data is present |   - SW='9000'.
+8.2.7.1	6	T -> eUICC	Send GET STATUS command to MNO-SD using SCP80 with | P1 = '20' | P2 = '02' | Data ='4F 08 #loadPackageAID'.
+8.2.7.1	5	eUICC -> T	GET STATUS command responds with | - Executable Load File AID (#loadPackageAID) |   - Executable Load File Life Cycle State |   - SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless | Activation State shall not be verified.
+8.2.7.2	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.2	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |   -   status not-enough-memory (4) |   -   identification of PE-Application-2, | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |   -   status |         o not-enough-memory (4), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -   identification of PE-Application-2 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status |         o not-enough-memory (4), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -   identification of PE-Application-2 |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.7.2	3	T <-> eUICC	enabling the Profile Package according to 6.11 fail.
+8.2.7.3	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.3	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted object. | eUICC response contains no PE Identification.
+8.2.7.3	3	T <-> eUICC	Enable Profile Package (see description in 6.11).
+8.2.7.3	4	T -> eUICC	Send GET STATUS command to SSD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID'.
+8.2.7.3	5	eUICC -> T	GET STATUS command responds with | - AID of application (#instanceAID) | - Life cycle state (#lifeCycleState) See Note | - Privileges (#applicationPrivileges) | - SCP Registry Data is present | - SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless | Activation State shall not be verified.
+8.2.7.4	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.4	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |     -   status |         o lib-not-supported (8), OR |         o different from (0) |     -   identification of PE-Application-4 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |     -   status |         o lib-not-supported (8), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |     -   identification of PE-Application-4 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |     -   status |         o lib-not-supported (8), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |     -   identification of PE-Application-4 |     -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.7.4	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.7.5	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.5	2	eUICC -> T	eUICC response with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted object. | eUICC response contains no PE Identification.
+8.2.7.5	3	T -> eUICC	Enable Profile Package (see description in 6.11).
+8.2.7.5	4	T -> eUICC	Send GET STATUS command to MNO-SD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID' (first application).
+8.2.7.5	5	eUICC -> T	GET STATUS command responds with |   - AID of the First Instance of application (#instanceAID) |   - Life cycle state ('07'H ) See Note |   - Privileges (#applicationPrivileges) |   - SCP Registry Data is present |   - SW='9000'.
+8.2.7.5	6	T -> eUICC	Send GET STATUS command to MNO-SD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID' (second application).
+8.2.7.5	7	eUICC -> T	GET STATUS command responds with | - AID of the Second Instance of application (#instanceAID) | - Life cycle state ('07'H ) See Note | - Privileges (#applicationPrivileges) | - SCP Registry Data is present | - SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless | Activation State shall not be verified.
+8.2.7.6	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.6	2	eUICC -> T	eUICC response with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.7.6	3	T -> eUICC	Enable Profile Package (see description in 6.11).
+8.2.7.6	4	T -> eUICC	Send GET STATUS command to MNO-SD using | SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID'.
+8.2.7.6	5	eUICC -> T	GET STATUS command responds with | - AID of application1 (#instanceAID) | - Life cycle state ('07'H ) See Note | - Privileges (#applicationPrivileges) | - SCP Registry Data is present | - SW='9000'.
+8.2.7.6	6	T -> eUICC	Send GET DATA command to TAR Application 6 using | SCP80 with | P1 = '00' | P2 = '92' | Lc = '00' | Le = '00'.
+8.2.7.6	7	eUICC -> T	GET DATA command responds with | - #processData information. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless | Activation State shall not be verified.
+8.2.7.7	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.7	2	eUICC -> T	If TCA_VERSION is 3.1, OR BELOW: | eUICC responds with peStatus containing: |   -   status invalid-parameter (6) |   -   identification of PE-Application-3 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status invalid-parameter (6) |   -   identification of PE-Application-3 |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.7.7	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.7.8	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.8	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |   -   status |         o not-enough-memory (4), OR |         o different from (0) |   -   identification of PE-Application-7 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |   -   status |         o not-enough-memory (4), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -   identification of PE-Application-7 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -  status |       o not-enough-memory (4), OR |       o in the range of [1...11] or             [31]   or |           [24576...28671] or [36864...40959] |   -  identification of PE-Application-7 |   -  offset value | The        last      eUICC         response            contains | profileInstallationAborted object.
+8.2.7.8	3	T <-> eUICC	enabling the Profile Package according to 6.11 fail.
+8.2.7.9	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.9	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted object. | eUICC response contains no PE Identification.
+8.2.7.9	3	T <-> eUICC	Enable Profile Package (see description in 6.11).
+8.2.7.9	4	T -> eUICC	Send GET STATUS command to SSD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID 5C 05 4F 9F70 C5 CF'
+8.2.7.9	5	eUICC -> T	GET STATUS command responds with | - AID of application (#instanceAID) |   - Life cycle state (#lifeCycleState) See Note_1 |   - Privileges (#applicationPrivileges) |   - SCP Registry Data is present See Note_2 |   - Implicit Selection Parameter |   (#implicitSelectionParameter) |   - SW='9000'. | Note_1: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless | Activation State shall not be verified. | Note_2: SCP Registry Data may not be present in the response
+8.2.7.10	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.10	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). |   eUICC response contains no profileInstallationAborted object. |   eUICC response contains no PE Identification.
+8.2.7.10	3	T <-> eUICC	Enable Profile Package (see description in 6.11).
+8.2.7.10	4	T -> eUICC	Send GET STATUS command to MNO-SD using SCP80 with |   P1 = '10' |   P2 = '02' |   Data ='4F 08' #loadPackageAID
+8.2.7.10	5	eUICC -> T	GET STATUS command responds with |     - Load Package AID (#loadPackageAID) |     - Life cycle state ('01') See Note |     - First Executable Module AID (A000000559101001112233) |     Note2 |   SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless Activation | State shall not be verified. | Note2: This value is inside loabBlockObject and it corresponds to COMPONENT_Applet (Tag 03) according to | [the virtual machine document].
+8.2.7.11	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.11	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted object. | eUICC response contains no PE Identification.
+8.2.7.11	3	T <-> eUICC	Enable Profile Package (see description in 6.11).
+8.2.7.11	4	T -> eUICC	Send GET STATUS command to SSD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID'
+8.2.7.11	5	eUICC -> T	GET STATUS command responds with | - AID of application (#instanceAID) | - Life cycle state (#lifeCycleState) See Note | - Privileges (#applicationPrivileges) | - SCP Registry Data is present | - SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless | Activation State shall not be verified.
+8.2.7.12	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.12	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |   -   status |       o feature-not-supported (10), OR |       o different from (0) | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |   -   status |       o feature-not-supported (10), OR |       o in the range of [1...11] or [31] or |         [24576...28671] or [36864...40959] | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status |       o feature-not-supported (10), OR |       o in the range of [1...11] or [31] or |         [24576...28671] or [36864...40959] |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.7.12	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.7.13	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.13	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | eUICC response contains no PE Identification object.
+8.2.7.13	3	T <-> eUICC	Enable Profile Package according to 6.11
+8.2.7.13	4	T -> eUICC	Send GET STATUS command to SSD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID 5C 03 4F 87 88'
+8.2.7.13	5	eUICC -> T	GET STATUS command responds with | - AID of application (#instanceAID) | - Assigned Protocols for Implicit Selection ('81') | - Initial Contactless Activation State ('00') | SW='9000'.
+8.2.7.14	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.14	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted object. | eUICC response contains no PE Identification.
+8.2.7.14	3	T <-> eUICC	Enable Profile Package (see description in 6.11).
+8.2.7.14	4	T -> eUICC	Send GET STATUS command to MNO-SD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID'.
+8.2.7.14	5	eUICC -> T	GET STATUS command responds with | - AID of application (#instanceAID) | - Life cycle state ('07'H) See Note | - Privileges (#applicationPrivileges) | - SCP Registry Data is present | SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless | Activation State shall not be verified.
+8.2.7.15	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.15	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted object. | eUICC response contains no PE Identification.
+8.2.7.15	3	T <-> eUICC	Enable Profile Package (see description in 6.11).
+8.2.7.15	4	T -> eUICC	Send GET STATUS command to MNO-SD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID'.
+8.2.7.15	5	eUICC -> T	GET STATUS command responds with | - AID of application (#instanceAID) | - Life cycle state ('07'H) See Note | - Privileges (#applicationPrivileges) | - Implicit selection parameter |   (#implicitSelectionParameter) | - SCP Registry Data is present | SW='9000'. | Note1: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless | Activation State shall not be verified. | Note_2: the Implicit selection parameter may not be present in the response. If present its value shall be | verified.
+8.2.7.16	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.16	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted object. | eUICC response contains no PE Identification.
+8.2.7.16	3	T <-> eUICC	Enable Profile Package (see description in 6.11).
+8.2.7.16	4	T -> eUICC	Send GET STATUS command to MNO-SD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID'.
+8.2.7.16	5	eUICC -> T	GET STATUS command responds with | - AID of application (#instanceAID) | - Life cycle state ('07'H) See Note | - Privileges (#applicationPrivileges) | - SCP Registry Data ('EA0B8009010201020301030501'H) | SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless | Activation State shall not be verified.
+8.2.7.17	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.17	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) . | eUICC response contains no profileInstallationAborted object. | eUICC response contains no PE Identification.
+8.2.7.17	3	T <-> eUICC	Enable Profile Package (see description in 6.11).
+8.2.7.17	4	T -> eUICC	Send GET STATUS command to MNO-SD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID'.
+8.2.7.17	5	eUICC -> T	GET STATUS command responds with | - AID of application (#instanceAID) | - Life cycle state ('07'H) See Note | - Privileges (#applicationPrivileges) | - SCP Registry Data ('EA0B8009010201020301030501'H) | SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless | Activation State shall not be verified.
+8.2.7.18	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.18	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | eUICC response contains no PE Identification object.
+8.2.7.18	3	T <-> eUICC	Enable Profile Package according to 6.11
+8.2.7.18	4	T -> eUICC	Send GET STATUS command to SSD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID 5C 03 4F 87 88'
+8.2.7.18	5	eUICC -> T	GET STATUS command responds with | - AID of application (#instanceAID) | - Assigned Protocols for Implicit Selection ('82') | - Initial Contactless Activation State ('00') | SW='9000'.
+8.2.7.19	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.19	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | eUICC response contains no PE Identification object.
+8.2.7.19	3	T <-> eUICC	Enable Profile Package according to 6.11
+8.2.7.19	4	T -> eUICC	Send GET STATUS command to SSD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID 5C 03 4F 87 88'
+8.2.7.19	5	eUICC -> T	GET STATUS command responds with | - AID of application (#instanceAID) | - Assigned Protocols for Implicit Selection ('84') | - Initial Contactless Activation State ('00') | SW='9000'.
+8.2.7.20	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.20	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted object. | eUICC response contains no PE Identification.
+8.2.7.20	3	T <-> eUICC	Enable Profile Package (see description in 6.11).
+8.2.7.20	4	T -> eUICC	Send GET STATUS command to MNO-SD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID'.
+8.2.7.20	5	eUICC -> T	GET STATUS command responds with | - AID of application (#instanceAID) | - Life cycle state ('07'H) See Note | - Privileges (#applicationPrivileges) | - Implicit selection parameter |   (#implicitSelectionParameter) | - SCP Registry Data is present | SW='9000'. | Note1: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless | Activation State shall not be verified. | Note_2: the Implicit selection parameter may not be present in the response. If present its value shall be | verified.
+8.2.7.21	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.7.21	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted object. | eUICC response contains no PE Identification.
+8.2.7.21	3	T <-> eUICC	Enable Profile Package (see description in 6.11).
+8.2.7.21	4	T -> eUICC	Send GET STATUS command to MNO-SD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID'.
+8.2.7.21	5	eUICC -> T	GET STATUS command responds with | - AID of application (#instanceAID) | - Life cycle state ('87'H) See Note | - Privileges (#applicationPrivileges) | - SCP Registry Data is present |   - SW='9000'.
+8.2.7.21	6	T -> eUICC	Send SET STATUS command to MNO-SD using SCP80 with | P1 = '40' | P2 = '00' | Data ='#instanceAID'.
+8.2.7.21	7	eUICC -> T	SET STATUS command responds with SW='9000'
+8.2.7.21	8	T -> eUICC	Send GET STATUS command to MNO-SD using SCP80 with | P1 = '40' | P2 = '02' | Data ='4F 0C #instanceAID'.
+8.2.7.21	9	eUICC -> T	GET STATUS command responds with | - AID of application (#instanceAID) | - Life cycle state ('07'H) See Note | - Privileges (#applicationPrivileges) | - SCP Registry Data is present | - SW='9000'. | Note: a 2nd byte may be returned containing the Contactless Activation State. The value of the Contactless | Activation State shall not be verified.
+8.2.8.1	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.8.1	2	eUICC -> T	eUICC responds with PEStatus containing status ok |   (0). |   eUICC response contains no profileInstallationAborted |   object. |   eUICC response contains no PE Identification.
+8.2.8.1	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.8.1	4	T -> eUICC	Send SELECT by FILE ID command to the RFM |   instance using SCP80 with |   Data = '2F00'.
+8.2.8.1	5	eUICC -> T	SELECT command fails with an error SW '6A 82' - File | not found
+8.2.8.1	6	T -> eUICC	Send SELECT by FILE ID command with Data = '6F07' | and READ BINARY with Length = 9 | to the RFM instance using SCP80
+8.2.8.1	7	eUICC -> T	SELECT by FILE ID and READ BINARY commands | succeed (SW '90 00')
+8.2.8.2	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.8.2	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.8.2	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.8.2	4	T -> eUICC	Send SELECT by FILE ID command to the RFM | instance using SCP80 with | Data = '6F07'.
+8.2.8.2	5	eUICC -> T	SELECT command fails with error SW '6A 82' - File not | found ,or SW '69 85' - Condition of use is not satisfied.
+8.2.8.2	6	T -> eUICC	Send SELECT by FILE ID command to the RFM | instance using SCP80 with | Data = '2F00'.
+8.2.8.2	7	eUICC -> T	SELECT command succeeds (SW '90 00')
+8.2.8.3	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.8.3	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.8.3	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.8.3	4	T -> eUICC	Send SELECT by FILE ID command to the RFM | instance_1 (TAR value is B00000) using SCP80 with | Data = '6F07'.
+8.2.8.3	5	eUICC -> T	SELECT command succeeds (SW '90 00')
+8.2.8.3	6	T -> eUICC	Send SELECT by FILE ID command to the RFM | instance_2 (TAR value is B00002) using SCP80 with | Data = '2F00'.
+8.2.8.3	7	eUICC -> T	SELECT command succeeds (SW '90 00')
+8.2.8.4	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.8.4	2	eUICC -> T	eUICC responds with PEStatus containing status ok | (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.8.4	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.8.4	4	T -> eUICC	Send SELECT by FILE ID command to the RFM | instance using SCP80 with the SCP80 parameters of | SSD1 and with | Data = '2F00'.
+8.2.8.4	5	eUICC -> T	SELECT command succeeds (SW '90 00')
+8.2.9.1	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.9.1	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification object.
+8.2.9.1	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.9.1	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.9.1	5	T <-> eUICC	Read all files in MF except EF UMPC and verify that the | content is the same as defined in the MF-by-Generic-File- | Management-1
+8.2.9.2	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.9.2	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |   -   status different from (0) |   -   identification of PE-NonStandard-2 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |   -   status in the range of [1...11] or [31] or |     [24576...28671] or [36864...40959] |   -   identification of PE-NonStandard-2 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status in the range of [1...11] or [31] or |     [24576...28671] or [36864...40959] |   -   identification of PE-NonStandard-2 |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.9.2	3	T <-> eUICC	Enabling Profile Package according to 6.11 fails.
+8.2.9.3	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.9.3	2	eUICC -> T	eUICC responds with PEStatus different from (0) and | identification of PE-NonStandard-1. | eUICC response contains no profileInstallationAborted | object.
+8.2.9.3	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.9.3	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.9.3	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.11.1	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.1	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |   -  status unsupported-profile-version (31) | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |   -   status unsupported-profile-version (31) | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status unsupported-profile-version (31) |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.11.1	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.11.2	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.2	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |   -   status |       o template-not-supported (9), OR |       o different from (0) | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |   -   status |       o template-not-supported (9), OR |       o in the range of [1...11] or [31] or |         [24576...28671] or [36864...40959] | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status |       o template-not-supported (9), OR |       o in the range of [1...11] or [31] or |         [24576...28671] or [36864...40959] |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.11.2	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.11.3	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.3	2	eUICC -> T	If TCA_VERSION IS 2.2: | eUICC responds with peStatus containing: |   -   status |         o template-not-supported (9), OR |         o different from (0) |   -   offset value between 43 and 50 inclusive | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR ABOVE: | eUICC responds with peStatus containing: |   -   status |         o template-not-supported (9), OR |         o in the range of [1...11] or [31]              or |           [24576...28671] or [36864...40959] |   -   offset with value between 43 and 50 inclusive. | The last eUICC response contains profileInstallationAborted | object.
+8.2.11.3	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.11.4	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.4	2	eUICC -> T	If TCA_VERSION is 3.1, OR BELOW: | eUICC responds with peStatus containing: |   -   status invalid-parameter (6) |   -   identification of DF-CUSTOM-by-Generic-File- |     Management-4 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status invalid-parameter (6) |   -   identification of DF-CUSTOM-by-Generic-File- |     Management-4 |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.11.4	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.11.5	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.5	2	eUICC -> T	If Profile Package v2 is used: | eUICC responds with PEStatus containing status (10) feature- | not-supported and identification of PE-OPT-USIM-by-Template- | 5 and additional-information field set to '1'. | eUICC response contains no profileInstallationAborted object | If Profile Package v3 is used: | eUICC responds with PEStatus containing status (10) feature- | not-supported and identification of PE-OPT-USIM-by-Template- | 5-v2 and additional-information field set to '1'. | eUICC response contains no profileInstallationAborted object
+8.2.11.5	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.11.5	4	T <-> eUICC	Select EF UST from the ADF USIM and ensure that service no | 68 is not available.
+8.2.11.5	5	T <-> eUICC	If Profile Package v2 is used: | Select all files in OPT USIM and verify their FCPs | Only those files shall be present which are explicitly included in | PE-OPT-USIM-by-Template-5. | EF GBABP, EF GBANL and EF NAFKCA shall not be present. | If Profile Package v3 is used: | Select all files in OPT USIM and verify their FCPs | Only those files shall be present which are explicitly included in | PE-OPT-USIM-by-Template-5-v2. | EF GBABP, EF GBANL and EF NAFKCA shall not be present.
+8.2.11.6	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.6	2	eUICC -> T	If Profile Package v2 is used: | eUICC responds with PEStatus containing status (10) feature- | not-supported and identification of PE-OPT-USIM-by-Template- | 5 and additional-information field set to '2'. | eUICC response contains no profileInstallationAborted object | If Profile Package v3 is used: | eUICC responds with PEStatus containing status (10) feature- | not-supported and identification of PE-OPT-USIM-by-Template- | 5-v2 and additional-information field set to '2'. | eUICC response contains no profileInstallationAborted object
+8.2.11.6	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.11.6	4	T <-> eUICC	Select EF UST from the ADF USIM and ensure that service no | 69 is not available.
+8.2.11.6	5	T <-> eUICC	If Profile Package v2 is used: | Select all files in OPT USIM and verify their FCPs | Only those files shall be present which are explicitly included in | PE-OPT-USIM-by-Template-5. | EF MSK and EF MUK shall not be present. | If Profile Package v3 is used: | Select all files in OPT USIM and verify their FCPs | Only those files shall be present which are explicitly included in | PE-OPT-USIM-by-Template-5-v2. | EF MSK and EF MUK shall not be present.
+8.2.11.7	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.7	2	eUICC -> T	If Profile Package v2 is used: | eUICC responds with PEStatus containing status (10) feature- | not-supported and identification of PE-OPT-USIM-by-Template- | 5 and additional-information field set to '3'. | eUICC response contains no profileInstallationAborted object | OR | eUICC responds with multiple PEStatus fields containing status | (10) feature-not-supported and identification of PE-OPT-USIM- | by-Template-5, one PEStatus with additional-information field | set to '1' and another PEStatus with additional-information field | set to '2'. | eUICC response contains no profileInstallationAborted object | If Profile Package v3 is used: | eUICC responds with PEStatus containing status (10) feature- | not-supported and identification of PE-OPT-USIM-by-Template- | 5-v2 and additional-information field set to '3'. | eUICC response contains no profileInstallationAborted object | OR | eUICC responds with multiple PEStatus fields containing status | (10) feature-not-supported and identification of PE-OPT-USIM- | by-Template-5-v2, one PEStatus with additional-information | field set to '1' and another PEStatus with additional-information | field set to '2'. | eUICC response contains no profileInstallationAborted object
+8.2.11.7	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.11.7	4	T <-> eUICC	Select EF UST from the ADF USIM and ensure that service no | 68 and service no 69 are not available.
+8.2.11.7	5	T <-> eUICC	If Profile Package v2 is used: | Select all files in OPT USIM and verify their FCPs | Only those files shall be present which are explicitly included in | PE-OPT-USIM-by-Template-5. | EF GBABP, EF MSK, EF MUK, EF GBANL and EF NAFKCA | shall not be present. | If Profile Package v3 is used: | Select all files in OPT USIM and verify their FCPs | Only those files shall be present which are explicitly included in | PE-OPT-USIM-by-Template-5-v2. | EF GBABP, EF MSK, EF MUK, EF GBANL and EF NAFKCA | shall not be present.
+8.2.11.8	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.8	2	eUICC -> T	If Profile Package v2 is used and (TCA_VERSION is 3.1, OR | BELLOW): | eUICC responds with peStatus containing: |   -     status feature-not-supported (10) |   -     identification of PE-OPT-USIM-by-Template-6 |   -     additional-information set to '1' | The last eUICC response contains profileInstallationAborted | object. | If Profile Package v2 is used and (TCA_VERSION IS 3.2, OR | ABOVE): | eUICC responds with peStatus containing: |   -     status feature-not-supported (10) |   -     identification of PE-OPT-USIM-by-Template-6 |   -     additional-information set to '1' |   -     offset value | The last eUICC response contains profileInstallationAborted | object. | If Profile Package v3 is used and (TCA_VERSION is 3.1, OR | BELLOW): | eUICC responds with peStatus containing: |   -     status feature-not-supported (10) |   -     identification of PE-OPT-USIM-by-Template-6-v2 |   -     additional-information set to '1' | The last eUICC response contains profileInstallationAborted | object. | If Profile Package v3 is used and (TCA_VERSION IS 3.2, OR | ABOVE): | eUICC responds with peStatus containing: |   -     status feature-not-supported (10) |   -     identification of PE-OPT-USIM-by-Template-6-v2 |   -     additional-information set to '1' |   -     offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.11.8	3	T <-> eUICC	Enable Profile Package according to 6.11 shall fail.
+8.2.11.9	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.9	2	eUICC -> T	If Profile Package v2 is used and (TCA_VERSION is 3.1, OR | BELLOW): | eUICC responds with peStatus containing: |   -     status feature-not-supported (10) |   -     identification of PE-OPT-USIM-by-Template-6 |   -     additional-information set to '2' | The last eUICC response contains profileInstallationAborted | object. | If Profile Package v2 is used and (TCA_VERSION IS 3.2, OR | ABOVE): | eUICC responds with peStatus containing: |   -     status feature-not-supported (10) |   -     identification of PE-OPT-USIM-by-Template-6 |   -     additional-information set to '2' |   -     offset value | The last eUICC response contains profileInstallationAborted | object. | If Profile Package v3 is used and (TCA_VERSION is 3.1, OR | BELLOW): | eUICC responds with peStatus containing: |   -     status feature-not-supported (10) |   -     identification of PE-OPT-USIM-by-Template-6-v2 |   -     additional-information set to '2' | The last eUICC response contains profileInstallationAborted | object. | If Profile Package v3 is used and (TCA_VERSION IS 3.2, OR | ABOVE): | eUICC responds with peStatus containing: |   -     status feature-not-supported (10) |   -     identification of PE-OPT-USIM-by-Template-6-v2 |   -     additional-information set to '2' |   -     offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.11.9	3	T <-> eUICC	Enable Profile Package according to 6.11 shall fail.
+8.2.11.10	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.10	2	eUICC -> T	If Profile Package v2 is used and (TCA_VERSION is 3.1, OR | BELLOW): | eUICC responds with peStatus containing: |   -     status feature-not-supported (10) |   -     identification of PE-OPT-USIM-by-Template-6 |   -     additional-information set to '3', or '2', or '1' | The last eUICC response contains profileInstallationAborted | object. | If Profile Package v2 is used and (TCA_VERSION IS 3.2, OR | ABOVE): | eUICC responds with peStatus containing: |   -     status feature-not-supported (10) |   -     identification of PE-OPT-USIM-by-Template-6 |   -     additional-information set to to '3', or '2', or '1' |   -     offset value | The last eUICC response contains profileInstallationAborted | object. | If Profile Package v3 is used and (TCA_VERSION is 3.1, OR | BELLOW): | eUICC responds with peStatus containing: |   -     status feature-not-supported (10) |   -     identification of PE-OPT-USIM-by-Template-6-v2 |   -     additional-information set to '3', or '2', or '1' | The last eUICC response contains profileInstallationAborted | object. | If Profile Package v3 is used and (TCA_VERSION IS 3.2, OR | ABOVE): | eUICC responds with peStatus containing: |   -     status feature-not-supported (10) |   -     identification of PE-OPT-USIM-by-Template-6-v2 |   -     additional-information set to '3', or '2', or '1' |   -     offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.11.10	3	T <-> eUICC	Enable Profile Package according to 6.11 shall fail.
+8.2.11.11	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.11	2	eUICC -> T	eUICC response with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted object. | eUICC response contains no PE Identification.
+8.2.11.11	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.11.11	4	T <-> eUICC	Select EF UST from the ADF USIM and ensure that service no | 68 and service no 69 are still available.
+8.2.11.11	5	T <-> eUICC	If Profile Package v2 is used: | Select all files in OPT USIM and verify their FCPs | Only those files shall be present which are explicitly included in | PE-OPT-USIM-by-Template-6. | If Profile Package v3 is used: | Select all files in OPT USIM and verify their FCPs | Only those files shall be present which are explicitly included in | PE-OPT-USIM-by-Template-6-v2.
+8.2.11.12	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.12	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |   -   status |         o template-not-supported (9), OR |         o different from (0) |   -   identification of PE-MF-by-Template-7 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |   -  status |       o template-not-supported (9), OR |       o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -  identification of PE-MF-by-Template-7 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status |         o template-not-supported (9), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -   identification of PE-MF-by-Template-7 |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.11.12	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.11.13	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.13	2	eUICC -> T	eUICC responds with peStatus containing: |   -    status |         o template-not-supported (9), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -    identification of PE-MF-by-Template-8 |   -    offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.11.13	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.11.14	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.14	2	eUICC -> T	If TCA_VERSION is 2.2, OR BELOW: | eUICC responds with peStatus containing: |   -   status |         o template-not-supported (9), OR |         o different from (0) |   -   identification of PE-USIM-by-Template-19 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 2.3, OR 2.3.1, OR 3.1: | eUICC responds with peStatus containing: |   -   status |         o template-not-supported (9), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -   identification of PE-USIM-by-Template-19 | The last eUICC response contains profileInstallationAborted | object. | If TCA_VERSION IS 3.2, OR ABOVE: | eUICC responds with peStatus containing: |   -   status |         o template-not-supported (9), OR |         o in the range of [1...11] or [31] or |           [24576...28671] or [36864...40959] |   -   identification of PE-USIM-by-Template-19 |   -   offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.11.14	3	T <-> eUICC	Enabling Profile Package according to 6.11 fail.
+8.2.11.15	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10.
+8.2.11.15	2	eUICC -> T	eUICC responds with peStatus containing: |   -   status |         o template-not-supported (9), OR |         o different from (0) |   -   identification of PE-GSM-ACCESS-by-Template-2 | eUICC response contains no profileInstallationAborted object.
+8.2.11.15	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.11.15	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.11.15	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their content.
+8.2.11.15	6	T -> eUICC	Select the USIM application
+8.2.11.15	7	T <-> eUICC	Select DF GSM ACCESS (fileID '5F3B') and verify that it does | not exist e.g. SW '6A82'.
+8.2.12.1	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.1	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.12.1	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.1	4	T -> eUICC	Select the USIM application
+8.2.12.1	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.1	6	T -> eUICC	Send GET IDENTITY command with: | P1 = '00' | P2 = '01' | Le = '00'
+8.2.12.1	7	eUICC -> T	GET IDENTITY command returns with: | A1 35 |   01 |   32F401F0FF |   01 |   01 |   [USIM Public] 32 bytes |   [Concealed SUPI] 5 bytes |   [MAC Tag] 8 bytes | 9000
+8.2.12.1	8	T	Using the received [USIM Public] and the Home Network | Private Key as defined in Section 6.14.5.6.1 PE-SAIP-by- | Template-1 the Test Tool: |   -   decrypts the received [Concealed SUPI] and |     checks, if it equals to '9134876765'H |   -   verifies the [MAC Tag]
+8.2.12.2	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.2	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.12.2	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.2	4	T -> eUICC	Select the USIM application
+8.2.12.2	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.2	6	T -> eUICC	Send GET IDENTITY command with: | P1 = '00' | P2 = '01' | Le = '00'
+8.2.12.2	7	eUICC -> T	GET IDENTITY command returns with: | A1 36 |   01 |   32F401F0FF |   02 |   01 |   [USIM Public] 33 bytes |   [Concealed SUPI] 5 bytes |   [MAC Tag] 8 bytes | 9000
+8.2.12.2	8	T	Using the received [USIM Public] and the Home Network | Private Key as defined in Section 6.14.5.6.2 PE-SAIP-by- | Template-2 the Test Tool: | -    decrypts the received [Concealed SUPI] and | checks, if it equals to '9134876765'H | -    verifies the [MAC Tag]
+8.2.12.3	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.3	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.12.3	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.3	4	T -> eUICC	Select the USIM application
+8.2.12.3	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.3	6	T -> eUICC	Send GET IDENTITY command with: | P1 = '00' | P2 = '01' | Le = '00'
+8.2.12.3	7	eUICC -> T	GET IDENTITY command returns with: | A1 0D |   01 |   32F401F0FF |   00 |   00 |   9134876765 | 9000
+8.2.12.4	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.4	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.12.4	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.4	4	T -> eUICC	Select the USIM application
+8.2.12.4	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.4	6	T -> eUICC	Send GET IDENTITY command with: | P1 = '00' | P2 = '01' | Le = '00'
+8.2.12.4	7	eUICC -> T	GET IDENTITY command returns with: | A1 8190 |   11 |   74797065312E726964302E7363686964312E686E6B6 | 579312E6563636B6579 |   [USIM Public] 64 bytes |   2E636970 |   [Concealed SUPI username] 12 bytes |   2E6D6163 |   [MAC Tag] 16 bytes |   406578616D706C652E636F6D | 9000
+8.2.12.4	8	T	Using the received [USIM Public] and the Home Network | Private Key as defined in Section 6.14.5.6.1 PE-SAIP-by- | Template-1 the Test Tool: |   -   decrypts the received [Concealed SUPI username] |     and checks, if it equals to '757365723137'H |   -   verifies the [MAC Tag]
+8.2.12.5	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.5	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.12.5	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.5	4	T -> eUICC	Select the USIM application
+8.2.12.5	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.5	6	T -> eUICC	Send GET IDENTITY command with: | P1 = '00' | P2 = '01' | Le = '00'
+8.2.12.5	7	eUICC -> T	GET IDENTITY command returns with: | A1 8192 |   11 |   74797065312E726964302E7363686964322E686E6B6 | 579312E6563636B6579 |   [USIM Public] 66 bytes |   2E636970 |   [Concealed SUPI username] 12 bytes |   2E6D6163 |   [MAC Tag] 16 bytes |   406578616D706C652E636F6D | 9000
+8.2.12.5	8	T	Using the received [USIM Public] and the Home Network | Private Key as defined in Section 6.14.5.6.2 PE-SAIP-by- | Template-2 the Test Tool: |   -   decrypts the received [Concealed SUPI username] |     and checks, if it equals to '757365723137'H |   -   verifies the [MAC Tag]
+8.2.12.6	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.6	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.12.6	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.6	4	T -> eUICC	Select the USIM application
+8.2.12.6	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.6	6	T -> eUICC	Send GET IDENTITY command with: | P1 = '00' | P2 = '01' | Le = '00'
+8.2.12.6	7	eUICC -> T	GET IDENTITY command returns with: | A1 2B |   11 |   74797065312E726964302E7363686964302E75736572 | 6964757365723137406578616D706C652E636F6D | 9000
+8.2.12.7	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.7	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). |   eUICC response contains no profileInstallationAborted |   object. |   eUICC response contains no PE Identification.
+8.2.12.7	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.7	4	T -> eUICC	Select the USIM application
+8.2.12.7	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.7	6	T -> eUICC	Send GET IDENTITY command with: |   P1 = '00' |   P2 = '01' |   Le = '00'
+8.2.12.7	7	eUICC -> T	GET IDENTITY command returns with: |   A1 0D |     01 |     32F401F0FF |     00 |     00 (See Note) |     9134876765 |   9000 | Note: the test tool shall not check the value of this byte
+8.2.12.8	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.8	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.12.8	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.8	4	T -> eUICC	Select the USIM application
+8.2.12.8	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.8	6	T -> eUICC	Send GET IDENTITY command with: | P1 = '00' | P2 = '01' | Le = '00'
+8.2.12.8	7	eUICC -> T	GET IDENTITY command returns with: |   A1 0D |     01 |     32F401F0FF |     00 |     00 (See Note) |     9134876765 |   9000 | Note: the test tool shall not check the value of this byte
+8.2.12.9	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.9	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.12.9	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.9	4	T -> eUICC	Select the USIM application
+8.2.12.9	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.9	6	T -> eUICC	Send GET IDENTITY command with: | P1 = '00' | P2 = '01' | Le = '00'
+8.2.12.9	7	eUICC -> T	GET IDENTITY command returns an error SW.
+8.2.12.10	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.10	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.12.10	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.10	4	T -> eUICC	Select the USIM application
+8.2.12.10	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.10	6	T -> eUICC	Send GET IDENTITY command with: | P1 = '00' | P2 = '02' | Le = '00'
+8.2.12.10	7	eUICC -> T	GET IDENTITY command returns with: | 'A1 81A9' |   '01' |   "type0.rid0.schid1.hnkey1.ecckey" |   [USIM Public] 64 bytes |   ".cip" |   [Concealed SUPI username] 10 bytes |   ".mac" |   [MAC Tag] 16 bytes |   "@5gc-nswo.mnc010.mcc234.3gppnetwork.org" | '9000'
+8.2.12.10	8	T	Using the received [USIM Public] and the Home Network | Private Key as defined in Section 6.14.5.6.1 PE-SAIP-by- | Template-1 the Test Tool: |   -    decrypts the received [Concealed SUPI] and |       checks, if it equals to '1943787656'H |   -    verifies the [MAC Tag]
+8.2.12.11	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.11	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.12.11	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.11	4	T -> eUICC	Select the USIM application
+8.2.12.11	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.11	6	T -> eUICC	Send GET IDENTITY command with: | P1 = '00' | P2 = '02' | Le = '00'
+8.2.12.11	7	eUICC -> T	GET IDENTITY command returns with: | 'A1 81AB' |   '01' |   "type0.rid0.schid2.hnkey1.ecckey" |   [USIM Public] 66 bytes |   ".cip" |   [Concealed SUPI username] 10 bytes |   ".mac" |   [MAC Tag] 16 bytes |   "@5gc-nswo.mnc010.mcc234.3gppnetwork.org"'9000'
+8.2.12.11	8	T	Using the received [USIM Public] and the Home Network | Private Key as defined in Section 6.14.5.6.2 PE-SAIP-by- | Template-2 the Test Tool: |   -    decrypts the received [Concealed SUPI] and |       checks, if it equals to '1943787656'H |   -    verifies the [MAC Tag]
+8.2.12.12	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.12	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.12.12	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.12	4	T -> eUICC	Select the USIM application
+8.2.12.12	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.12	6	T -> eUICC	Send GET IDENTITY command with: | P1 = '00' | P2 = '02' | Le = '00'
+8.2.12.12	7	eUICC -> T	GET IDENTITY command returns with: | 'A1 4A' |   '01' | "type0.rid0.schid0.userid1943787656@5gc- | nswo.mnc010.mcc234.3gppnetwork.org" | '9000'
+8.2.12.13	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.13	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.12.13	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.13	4	T -> eUICC	Select the USIM application
+8.2.12.13	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.13	6	T -> eUICC	Send GET IDENTITY command with: | P1 = '00' | P2 = '02' | Le = '00'
+8.2.12.13	7	eUICC -> T	GET IDENTITY command returns with: | 'A1 81B8' |   '01' |   "type0.rid0.schid1.hnkey1.ecckey" |   [USIM Public] 64 bytes |   ".cip" |   [Concealed SUPI username] 10 bytes |   ".mac" |   [MAC Tag] 16 bytes |   "@5gc- | nswo.nid121436587A9.mnc010.mcc234.3gppnetwork.org" | '9000'
+8.2.12.13	8	T	Using the received [USIM Public] and the Home Network | Private Key as defined in Section 6.14.5.6.1 PE-SAIP-by- | Template-1 the Test Tool: |   -    decrypts the received [Concealed SUPI] and |     checks, if it equals to "1943787656"H |   -    verifies the [MAC Tag]
+8.2.12.14	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.14	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.12.14	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.14	4	T -> eUICC	Select the USIM application
+8.2.12.14	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.14	6	T -> eUICC	Send GET IDENTITY command with: | P1 = '00' | P2 = '02' | Le = '00'
+8.2.12.14	7	eUICC -> T	GET IDENTITY command returns with: | 'A1 81BA' |   '01' |   "type0.rid0.schid2.hnkey1.ecckey" |   [USIM Public] 66 bytes |   ".cip" |   [Concealed SUPI username] 10 bytes |   ".mac" |   [MAC Tag] 16 bytes |   "@5gc- | nswo.nid121436587A9.mnc010.mcc234.3gppnetwork.org"'9 | 000'
+8.2.12.14	8	T	Using the received [USIM Public] and the Home Network | Private Key as defined in Section 6.14.5.6.2 PE-SAIP-by- | Template-2 the Test Tool: |   -    decrypts the received [Concealed SUPI] and |       checks, if it equals to "1943787656"H |   -    verifies the [MAC Tag]
+8.2.12.15	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.12.15	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0). | eUICC response contains no profileInstallationAborted | object. | eUICC response contains no PE Identification.
+8.2.12.15	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.12.15	4	T -> eUICC	Select the USIM application
+8.2.12.15	5	T -> eUICC	Send VERIFY PIN pinAppl1
+8.2.12.15	6	T -> eUICC	Send GET IDENTITY command with: | P1 = '00' | P2 = '02' | Le = '00'
+8.2.12.15	7	eUICC -> T	GET IDENTITY command returns with: | 'A1 59' |   '01' | "type0.rid0.schid0.userid1943787656@5gc- | nswo.nid121436587A9.mnc010.mcc234.3gppnetwork.org" | '9000'
+8.2.13.1	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.13.1	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.13.1	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.13.1	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.13.1	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.13.1	6	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.13.1	7	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content.
+8.2.13.1	8	T <-> eUICC	Select all files in OPT IoT and verify their FCPs.
+8.2.13.1	9	T <-> eUICC	Read all files in OPT IoT and verify their content.
+8.2.13.2	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.13.2	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.13.2	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.13.2	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.13.2	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.13.2	6	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.13.2	7	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content.
+8.2.13.2	8	T <-> eUICC	Select all files in OPT IoT and verify their FCPs.
+8.2.13.2	9	T <-> eUICC	Read all files in OPT IoT and verify their content.
+8.2.13.3	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.13.3	2	eUICC -> T	eUICC responds with peStatus containing: |   -    status |         o feature-not-supported (10) |   -    offset value | The last eUICC response contains profileInstallationAborted | object.
+8.2.13.3	3	T <-> eUICC	Enabling Profile Package according to 6.11 fails.
+8.2.13.4	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.13.4	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.13.4	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.13.4	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.13.4	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.13.4	6	T <-> eUICC	Select all files in ADF USIM and verify their FCPs..
+8.2.13.4	7	T <-> eUICC	Read all files in ADF USIM except the EF UST and verify | their content.
+8.2.13.4	8	T <-> eUICC	Select all files in OPT IoT and verify their FCPs.
+8.2.13.4	9	T <-> eUICC	Read all files in OPT IoT and verify their content. | Only those files shall be present which are explicitly included | in PE-OPT-IoT-by-Template-3.
+8.2.13.4	10	T <-> eUICC	Select all files in OPT USIM and verify their FCPs.
+8.2.13.4	11	T <-> eUICC	Read all files in OPT USIM and verify their content. | Only those files shall be present which are explicitly included | in PE-OPT-USIM-by-Template-9-v2.
+8.2.13.5	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.13.5	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.13.5	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.13.5	4	T <-> eUICC	Select all files in MF and verify their FCPs.
+8.2.13.5	5	T <-> eUICC	Read all files in MF except EF UMPC and verify their | content.
+8.2.13.5	6	T <-> eUICC	Select all files in ADF USIM and verify their FCPs.
+8.2.13.5	7	T <-> eUICC	Read all files in ADF USIM except EF UST and verify their | content.
+8.2.13.5	8	T <-> eUICC	Select all files in OPT IoT and verify their FCPs.
+8.2.13.5	9	T <-> eUICC	Read all files in OPT IoT and verify their content.
+8.2.13.5	10	T <-> eUICC	Select all files in DF CUSTOM and verify their FCPs.
+8.2.13.5	11	T <-> eUICC	Read all files in DF CUSTOM and verify their content
+8.2.13.6	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.13.6	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.13.6	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.13.6	4	T <-> eUICC	Select EF ARR from the MF and verify its FCP.
+8.2.13.6	5	T <-> eUICC	Read EF ARR (under the MF) and verify its content. | The content of EF ARR shall match the default content as | defined in Section 9.10.3 of [SA PP TS] v3.3.1, except for | record (access rule) 2 which will contain | 800111A406830101950108 80014AA40683010A950108 | FF..FF.
+8.2.13.6	6	T <-> eUICC	Select EF ARR from ADF USIM and verify its FCP.
+8.2.13.6	7	T <-> eUICC	Read EF ARR (under the ADF USIM) and verify its content. | The content of EF ARR shall match the default content as | defined in Section 9.10.3 of [SA PP TS] v3.3.1, except for | record (access rule) 2 which will contain | 800111A406830101950108 80014AA40683010A950108 | FF..FF.
+8.2.13.7	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.13.7	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.13.7	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.13.7	4	T <-> eUICC	Select EF ARR from the MF and verify its FCP.
+8.2.13.7	5	T <-> eUICC	Read EF ARR (under the MF) and verify its content. | The content of EF ARR shall match the default content as | defined in Section 9.10.3 of [SA PP TS] v3.3.1, except for | an additional record (access rule) 9 which has been added | and will contain | 800103A406830101950108 800158A40683010A950108 | 840132A406830101950108 FF..FF.
+8.2.13.7	6	T <-> eUICC	Select EF ARR from ADF USIM and verify its FCP.
+8.2.13.7	7	T <-> eUICC	Read EF ARR (under the ADF USIM) and verify its content. | The content of EF ARR shall match the default content as | defined in Section 9.10.3 of [SA PP TS] v3.3.1, except for | an additional record (access rule) 9 which has been added | and will contain | 800103A406830101950108 800158A40683010A950108 | 840132A406830101950108 FF..FF.
+8.2.13.8	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.13.8	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.13.8	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.13.8	4	T <-> eUICC	Select EF ARR from the MF and verify its FCP.
+8.2.13.8	5	T <-> eUICC	Read EF ARR (under the MF) and verify its content. | The content of EF ARR shall match the default content as | defined in Section 9.10.3 of [SA PP TS] v3.3.1, except for | record (access rule) 8 which will not exist.
+8.2.13.8	6	T <-> eUICC	Select EF ARR from ADF USIM and verify its FCP.
+8.2.13.8	7	T <-> eUICC	Read EF ARR (under the ADF USIM) and verify its content. | The content of EF ARR shall match the default content as | defined in Section 9.10.3 of [SA PP TS] v3.3.1, except for | record (access rule) 8 which will not exist.
+8.2.13.9	1	T -> eUICC	Load Profile Package to the eUICC according to 6.10 .
+8.2.13.9	2	eUICC -> T	eUICC responds with PEStatus containing status ok (0) | eUICC response contains no profileInstallationAborted | object | eUICC response contains no PE Identification object.
+8.2.13.9	3	T <-> eUICC	Enable Profile Package according to 6.11.
+8.2.13.9	4	T <-> eUICC	Select EF ARR from the MF and verify its FCP.
+8.2.13.9	5	T <-> eUICC	Read EF ARR (under the MF) and verify its content. | The content of EF ARR shall match the default content as | defined in Section 9.10.3 of [SA PP TS] v3.3.1.
+8.2.13.9	6	T <-> eUICC	Select EF ARR from ADF USIM and verify its FCP.
+8.2.13.9	7	T <-> eUICC	Read EF ARR (under the ADF USIM) and verify that its | content is the same as defined in ef-arr-usim in PE-IoT-by- | Template-5.

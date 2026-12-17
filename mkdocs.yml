@@ -1,0 +1,265 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# -----------------------------------------------------------------------------
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program. If not, see <https://www.gnu.org/licenses/>.
+#
+# Copyright (c) 2026 1oT OÜ. Authored by Hampus Hellsberg.
+# -----------------------------------------------------------------------------
+
+site_name: UrdOS
+site_description: A SIM operating system in C - a UICC with an SGP.32 IoT eUICC, and Java Card applets through VefrRT.
+site_author: Hampus Hellsberg
+docs_dir: site-docs
+site_dir: site
+strict: true
+copyright: Copyright &copy; 2026 1oT OÜ. Authored by Hampus Hellsberg.
+use_directory_urls: false
+
+extra:
+  generator: false
+
+theme:
+  name: material
+  font: false
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - navigation.tracking
+    - toc.follow
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+plugins:
+  - search
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.highlight:
+      use_pygments: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - getting-started/index.md
+      - Installation: getting-started/install.md
+      - The workstation card: getting-started/workstation-card.md
+      - Card images: getting-started/images.md
+      - Your own certificates and kit: getting-started/your-own-material.md
+      - The Pico 2: getting-started/pico2.md
+  - Operation:
+      - operation/index.md
+      - Power-up and reset: operation/power-up.md
+      - The toolkit session: operation/toolkit-session.md
+      - Status words: operation/status-words.md
+      - Remote management: operation/remote-management.md
+      - Access rules for device applications: operation/access-control.md
+      - The eUICC's defaults: operation/euicc-defaults.md
+      - Workstation and board compared: operation/workstation-and-board.md
+      - Flows:
+          - operation/flows/index.md
+          - Power-up and reset: operation/flows/power-up.md
+          - File access: operation/flows/file-access.md
+          - PIN: operation/flows/pin.md
+          - AUTHENTICATE and GET IDENTITY: operation/flows/authenticate.md
+          - The toolkit session: operation/flows/toolkit-session.md
+          - BIP and OTA: operation/flows/bip-ota.md
+          - HTTP admin and RAS polling: operation/flows/http-admin.md
+          - RFM and RAM: operation/flows/rfm-ram.md
+          - GlobalPlatform secure channels: operation/flows/gp-secure-channels.md
+          - Profile download: operation/flows/euicc-download.md
+          - Profile management and eUICC Packages: operation/flows/euicc-management.md
+          - The OS update and termination: operation/flows/os-update-and-termination.md
+  - Configuration:
+      - configuration/index.md
+      - Build options: configuration/build-options.md
+      - Ports and board constants: configuration/ports.md
+      - The image script: configuration/image-script.md
+      - urdos-host flags: configuration/host-flags.md
+      - Run-time settings: configuration/runtime-settings.md
+      - urdos-build: configuration/urdos-build.md
+  - Reference:
+      - meson options: reference/meson-options.md
+      - Status words by command: reference/status-words.md
+      - Platform items: reference/platform-items.md
+      - Budget: reference/budget.md
+      - The Pico 2 in figures: reference/board-figures.md
+      - urdos-build keys: reference/urdos-build-keys.md
+      - Coverage: reference/coverage.md
+      - Card differences: reference/card-differences.md
+  - Extensions and deviations:
+      - register/index.md
+      - "UX-01: The USB link between urdos-host and the board": register/ux-01-usb-link.md
+      - "UX-02: The store's pages ciphered and tagged, and the board's sealing": register/ux-02-store-cipher-and-sealing.md
+      - "UX-03: The ISD-A, the card's own security domain": register/ux-03-isd-a.md
+      - "UX-04: The IPAe polls on its own timers, never on STATUS": register/ux-04-ipae-timers.md
+      - "UX-05: Fault count and termination of the card": register/ux-05-fault-count-and-termination.md
+      - "UX-06: Signed OS images, the OS update application and the trial start": register/ux-06-os-update.md
+      - "UX-07: OS orders: update, keep profiles, reflash, delete, terminate; the factory reset": register/ux-07-os-orders-and-factory-reset.md
+      - "UX-08: The OS's HTTP administration service for the polling applet (SCP81)": register/ux-08-ras-polling.md
+      - "UX-09: ELF Upgrade off by default, and taken only over SCP03": register/ux-09-elf-upgrade.md
+      - "UX-10: urdos-build, the image builder": register/ux-10-urdos-build.md
+      - "UX-11: Two-tier OS keys and their rotation": register/ux-11-two-tier-os-keys.md
+      - "UX-12: Key sets of the ISD-R": register/ux-12-isd-r-key-sets.md
+      - "UX-13: ML-DSA beside ECDSA on OS images": register/ux-13-ml-dsa-os-images.md
+      - "UX-14: The hybrid SUCI protection scheme 0xC": register/ux-14-hybrid-suci.md
+      - "UX-15: Store format 3: a 64-bit page checksum": register/ux-15-store-format-3.md
+      - "UX-16: A failed entropy test answers '6F00'": register/ux-16-entropy-6f00.md
+      - "UX-17: The IPAe on by default, and the card owning the toolkit session": register/ux-17-ipae-default-and-toolkit-session.md
+      - "UX-18: The IPAe's settings and the initial eIM in the image": register/ux-18-ipae-settings-in-the-image.md
+      - "UX-19: 'Poll now': an unsigned command from the terminal": register/ux-19-poll-now.md
+      - "UX-20: UrdOS alternatives in SGP.32's eUICC Package": register/ux-20-euicc-package-alternatives.md
+      - "UX-21: Network loss, attempts, and the Fallback or Rollback trigger": register/ux-21-network-loss-trigger.md
+      - "UX-22: A new mobile country code starts an eIM poll": register/ux-22-mcc-change-poll.md
+      - "UX-23: The SCP81 agent as an applet in the profile": register/ux-23-scp81-agent-applet.md
+      - "UX-24: A TERMINAL RESPONSE the card does not understand answers '6F00'": register/ux-24-terminal-response-6f00.md
+      - "UX-25: A fetched proactive command is dropped after 32 other commands": register/ux-25-proactive-patience.md
+      - "UX-26: T=1: the card resolves '61 XX' and '6C XX' itself": register/ux-26-t1-internal-get-response.md
+      - "UX-27: The BIP agent in every default build, and the session events asked after TERMINAL PROFILE": register/ux-27-bip-agent-and-event-list.md
+      - "UX-28: The services the polling applet calls on: the OS lends them, the applet is the profile owner's": register/ux-28-applet-scaffolding.md
+      - "UX-29: The HPSIM's poll interval, an item of the image": register/ux-29-hpsim-poll-interval.md
+      - "UX-30: An application without processData, given a processData string, answers feature-not-supported": register/ux-30-pe-application-without-processdata.md
+      - "UX-31: Secure Element Access Control: what the card holds, answers and refuses": register/ux-31-seac-card-side.md
+      - "UX-32: The CAT runtime's file update events and its memory reliability monitoring": register/ux-32-file-updates-and-memory-monitoring.md
+      - "UX-33: The Upgrade API's Elements, and the objects an ELF Upgrade Session keeps": register/ux-33-upgrade-api-elements.md
+      - "UX-34: The SEMS Application's provisioning, and its readings where GP Amendment I is silent": register/ux-34-sems-card-choices.md
+      - "UX-35: Masked AES and Keccak for the long-term keys, on by default": register/ux-35-masked-aes-and-keccak.md
+      - "UX-36: SCP82 on the terminal's UDP channel and timers, and the card's readings where Amendment M is silent": register/ux-36-scp82-on-bip.md
+      - "UX-37: The SEMS Application's virtual I/O: what it answers where GP Amendment I is silent": register/ux-37-sems-virtual-io.md
+      - "UX-38: Triple DES for SCP80 and the DAPs, backward compatibility with TS 102 225 before v18.1.0": register/ux-38-triple-des-backward-compatibility.md
+      - "UX-39: The PKCS#15 directory around the ARF, and a profile package's access rule applications": register/ux-39-pkcs15-directory-and-package-aras.md
+      - "UX-41: A domain has one secure messaging mode: SCP11 takes S16 from the SCP03 \"i\"": register/ux-41-scp11-s16-follows-scp03.md
+      - "UX-43: eIM Package Injection over CoAP: the IPAe opens the association and serves the eIM's requests": register/ux-43-coap-injection.md
+      - "UX-44: SEMS keys, binding and ELF updates by a script: the readings where GP Amendment I is silent": register/ux-44-sems-keys-binding-elf-update.md
+      - "UX-46: Ed25519 in the eIM's TLS: the card reads it, the handshake refuses it": register/ux-46-ed25519-in-the-eim-tls.md
+      - "UX-47: GET STATUS in the deprecated response format of GPCS v2.2.1": register/ux-47-get-status-deprecated-format.md
+      - "UX-48: The IPAe resumes its DTLS session with an eIM: one session, a day, a ticket that fits a datagram": register/ux-48-dtls-session-resumption.md
+      - "UX-49: Formatted and linked messages for toolkit applets: the card's choices": register/ux-49-formatted-and-linked-messages.md
+      - "UX-50: Supplementary Security Domains made by a SEMS script under the ISD-A": register/ux-50-sems-supplementary-domains.md
+      - "UX-51: CREATE FILE, RESIZE FILE and DELETE FILE where TS 102 222 leaves the card's answer open": register/ux-51-file-administration-open-points.md
+      - "UX-52: The BIP agent's maximum of CAT_TP retries, a build setting, and the identification data whole": register/ux-52-cattp-retries-setting.md
+      - "UX-56: The USAT Interpreter in the toolkit runtime: its reset, menu entries, events and commands": register/ux-56-usat-interpreter-in-the-toolkit-runtime.md
+      - "UX-57: The power bench command, a build option for a bench on the reader's VCC": register/ux-57-power-bench-command.md
+      - "UX-66: The SCWS local server, the USAT Interpreter and the eCAT client: build options, off in the release": register/ux-66-optional-applications-off-in-the-release.md
+      - "UX-64: The 8-octet checksum with CRC 32, and the padding of an Encrypted TLV list": register/ux-64-sc484-crc32-checksum-and-ecat-padding.md
+      - "UX-65: The GBA_U key Ks is kept until the next bootstrapping; the ME judges its lifetime": register/ux-65-gba-ks-kept-until-the-next-bootstrapping.md
+      - "UX-70: GET DATA 'FF 1F' and 'FF 20' of TS 123 048 at a security domain": register/ux-70-get-data-menu-and-card-resources.md
+      - "UX-90: The card declares no extended length, so its applets get none": register/ux-90-no-extended-length.md
+      - "UX-58: Status words where the tables leave the answer to the card": register/ux-58-status-words-left-to-the-card.md
+      - "UX-59: SELECT where TS 102 221 clauses 8.4 and 8.5 leave the answer open": register/ux-59-select-open-answers.md
+      - "UX-60: ES10 STORE DATA: the order of the checks, its P1, and ListNotification beside an IPAd": register/ux-60-es10-checks-and-gate.md
+      - "UX-61: GET DATA at the edge of its lists: 'FF1F' and 'FF20' refused, 'D3' answered": register/ux-61-get-data-ff20-and-d3.md
+      - "UX-62: The eIM's channel: the DNS servers asked of the terminal, and kept for one card session": register/ux-62-eim-channel-dns-servers.md
+      - "UX-63: The offset in PEStatus when an installation stops": register/ux-63-pestatus-offset-on-abort.md
+      - "UX-91: The encrypted Device Change data: what its plaintext is, and the Delete Notification made last": register/ux-91-device-change-encrypted-data.md
+      - "UX-92: The card's self-test, known answers on its own CPU": register/ux-92-self-test.md
+      - "UX-93: The identity born on the card: a key pair made in personalisation and a certificate request": register/ux-93-identity-born-on-the-card.md
+      - "UX-94: DF links and shared PINs of a profile package: what a link names, and the PIN context": register/ux-94-df-links-of-a-profile-package.md
+      - "UX-95: Multiple Enabled Profiles on an IoT eUICC: two eSIM Ports, MEP-B of SGP.22 v3.1": register/ux-95-multiple-enabled-profiles.md
+      - "UX-97: What the card takes of a profile package beyond the format's rules": register/ux-97-packages-of-the-field.md
+      - "UD-01: The board's electrical description: no clock stop, class B alone": register/ud-01-board-electrical.md
+      - "UD-02: The transmission factor (512,32) is not offered by default": register/ud-02-transmission-factor.md
+      - "UD-03: OTA counters per security domain, key version and TAR": register/ud-03-ota-counters-per-tar.md
+      - "UD-04: The Smartcard Web Server's agent runs TLS 1.2 alone": register/ud-04-scws-tls-12.md
+      - "UD-05: One RSP session at a time: the terminal's and the IPAe's hold each other": register/ud-05-rsp-one-session.md
+      - "UD-06: The Upgrade API's answers where its texts give none, or two": register/ud-06-upgrade-api-answers.md
+      - "UD-07: The SEMS Application makes SCP03 key sets alone, and bounds a script's certificate chain": register/ud-07-sems-pull-key-scp03.md
+      - "UD-09: SCP82: a DTLS handshake no server answers is a connection failure, and a response without SCP82-Params is read": register/ud-09-scp82-handshake-timeout-and-params.md
+      - "UD-10: No applet is a Target on the SEMS virtual I/O": register/ud-10-sems-targets.md
+      - "UD-11: Triple DES packets ask for a counter and a CC of 8; PUT KEY reads '82' as DES": register/ud-11-triple-des-counter-and-cc.md
+      - "UD-13: The MBMS security context: replay held by the card, the answers its clauses leave open": register/ud-13-mbms-security-context.md
+      - "UD-15: Over CoAP injection a direct profile download trigger is answered undefinedError": register/ud-15-coap-injection-direct-trigger.md
+      - "UD-16: SEMS key commands without SCP02, scenario #3 in AES, and no OnUpgradeListener check": register/ud-16-sems-key-types-and-listener.md
+      - "UD-17: A new ELF version under another AID may carry the old version's module AIDs": register/ud-17-elf-module-aid-uniqueness.md
+      - "UD-20: The TCA test specification's Concealed SUPI MSIN order": register/ud-20-concealed-supi-msin-order.md
+      - "UD-21: A list of Notifications longer than the ISD-R's response goes in part, the oldest first": register/ud-21-notifications-past-the-body.md
+      - "UD-22: No Response Packet in a SEND USSD, and stored short messages of other protocols not linked": register/ud-22-ota-messages-not-linked-or-answered.md
+      - "UD-23: A Security Domain a SEMS script makes: no Authorized or Delegated Management, Card Reset or interface parameters; the card's key versions": register/ud-23-sems-domain-privileges.md
+      - "UD-24: A build without the applet runtime: no Java Card entry in the Card Recognition Data, no load file, no applet": register/ud-24-build-without-applet-runtime.md
+      - "UD-25: The resident Java Card packages carry UrdOS's own AIDs and tokens; load files of other toolchains link only on a compat build": register/ud-25-own-numbering-of-the-resident-api.md
+      - "UD-27: CAT_TP where the figures of TS 102 127 and its text disagree": register/ud-27-cattp-figures-and-text.md
+      - "UD-30: Under T=1 the configuration of LSIs offers the NAD, also to a terminal that asked without the LSI options": register/ud-30-lsi-nad-offered-under-t1.md
+      - "UD-31: A pushed page is answered only by what it submits, under the linked Pull TAR": register/ud-31-push-answered-only-by-its-page.md
+      - "UD-32: The board is powered from USB and declares more than 10 mA": register/ud-32-board-supply-current.md
+      - "UD-33: The board answers a cold reset with its description's ATR, before its store is mounted": register/ud-33-atr-before-the-store.md
+      - "UD-35: The LwM2M end-point at TAR 'B2 02 03': silent on a security error, and its command interface": register/ud-35-lwm2m-smartcard-end-point.md
+      - "UD-36: A TERMINATED card answers '6E 00', not GlobalPlatform's '6D00'": register/ud-36-terminated-answers-6e00.md
+      - "UD-40: A command that aborts a SET DATA transfer and updates another EF raises two file update events": register/ud-40-abort-and-update-in-one-command.md
+      - "UD-34: sasAcreditationNumber is empty on a card made without an accreditation number": register/ud-34-sas-accreditation-number.md
+      - "UD-41: Cumulative Delete refuses a hierarchy whose load file another hierarchy imports": register/ud-41-cumulative-delete-without-logical-deletion.md
+      - "UD-42: A load file's Application Provider Identifier is read and not kept": register/ud-42-load-file-provider-not-kept.md
+      - "UD-43: An applet personalized through an SCP '80' secured packet gets no SCP '80' SecureChannel": register/ud-43-no-scp80-securechannel-for-applets.md
+      - "UD-44: A remote update of EF IMSI or EF SUPI_NAI is written at once, not held for the 3G session's end": register/ud-44-imsi-update-not-held.md
+      - "UD-45: A service the build lacks is cleared from EF UST and EF IST without a feature-not-supported warning": register/ud-45-service-table-warnings-off.md
+      - "UD-46: The profile's Issuer Security Domain does not hold UICC Configuration's initial privileges": register/ud-46-isd-initial-privileges.md
+      - "UD-47: The image tool takes CI keys without their certificate's information, for the recorded download's card": register/ud-47-ci-keys-without-ci-info.md
+      - "UD-48: A memory reset the storage refuses stays pending until a later change or the next start": register/ud-48-refused-memory-reset.md
+  - Limitations:
+      - limitations/index.md
+      - Transport, file system and applications: limitations/transport-and-file-system.md
+      - Security and algorithms: limitations/security-and-algorithms.md
+      - Toolkit and BIP: limitations/toolkit-and-bip.md
+      - OTA and remote management: limitations/ota-and-remote-management.md
+      - GlobalPlatform: limitations/globalplatform.md
+      - eUICC (SGP.22, SGP.32): limitations/euicc.md
+      - Applet runtime: limitations/java-card.md
+      - The board and the OS update: limitations/board-and-os-update.md
+      - Known limits: limitations/known-limits.md
+  - eIM integration:
+      - eim-integration/index.md
+      - ASN.1 module: eim-integration/asn1-module.md
+      - Operations: eim-integration/operations.md
+      - Signing and counters: eim-integration/signing-and-counters.md
+      - Delivery paths: eim-integration/delivery-paths.md
+      - Discovery: eim-integration/discovery.md
+      - Test vectors: eim-integration/test-vectors.md
+      - Worked example: eim-integration/worked-example.md
+  - Architecture:
+      - architecture/index.md
+      - Hardware: architecture/hardware.md
+      - OS layers: architecture/os-layers.md
+      - Internals: architecture/internals.md
+      - Testing: architecture/testing.md
+  - Conformance:
+      - conformance/index.md
+      - Implementation status: conformance/implementation-status.md

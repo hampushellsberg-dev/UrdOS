@@ -1,0 +1,228 @@
+# 3GPP TS 31.124 V18.7.0: the sequences the applicability table and the cases' text do not both have, as tools/cat_conformance.py reads them: clause, sequence, where it is
+27.22.14.2	2.3	the applicability table only
+27.22.14.2	2.6	the applicability table only
+27.22.14.2	2.8	the applicability table only
+27.22.14.3	1.1	the applicability table only
+27.22.14.3	1.2	the applicability table only
+27.22.4.21.1	1.4	the applicability table only
+27.22.4.21.1	1.5	the applicability table only
+27.22.4.28	1.1	the applicability table only
+27.22.4.28	1.2	the applicability table only
+27.22.4.28	1.3	the applicability table only
+27.22.4.28	2.1	the applicability table only
+27.22.4.28	2.10	the applicability table only
+27.22.4.28	2.2	the applicability table only
+27.22.4.28	2.3	the applicability table only
+27.22.4.28	2.4	the applicability table only
+27.22.4.28	2.5	the applicability table only
+27.22.4.28	2.6	the applicability table only
+27.22.4.28	2.7	the applicability table only
+27.22.4.28	2.8	the applicability table only
+27.22.4.28	2.9	the applicability table only
+27.22.4.28	3.1	the applicability table only
+27.22.4.28	3.2	the applicability table only
+27.22.4.28	3.3	the applicability table only
+27.22.4.28	4.1	the applicability table only
+27.22.4.29	1.1	the applicability table only
+27.22.4.29	1.2	the applicability table only
+27.22.4.29	1.3	the applicability table only
+27.22.4.29	1.5	the applicability table only
+27.22.4.29	1.7	the applicability table only
+27.22.4.29	2.1	the applicability table only
+27.22.4.29	2.10	the applicability table only
+27.22.4.29	2.2	the applicability table only
+27.22.4.29	2.3	the applicability table only
+27.22.4.29	2.4	the applicability table only
+27.22.4.29	2.5	the applicability table only
+27.22.4.29	2.6	the applicability table only
+27.22.4.29	2.7	the applicability table only
+27.22.4.29	2.8	the applicability table only
+27.22.4.29	2.9	the applicability table only
+27.22.4.29.2.2.4.2	1.10	the applicability table only
+27.22.4.29.2.2.4.2	1.11	the applicability table only
+27.22.4.29.2.2.4.2	1.7	the applicability table only
+27.22.4.29.2.2.4.2	1.8	the applicability table only
+27.22.4.29.2.2.4.2	1.9	the applicability table only
+27.22.4.29.2.5.4.2	1.12	the applicability table only
+27.22.4.29.2.5.4.2	1.13	the applicability table only
+27.22.4.29.2.5.4.2	1.14	the applicability table only
+27.22.4.29.2.5.4.2	2.1	the applicability table only
+27.22.4.29.2.5.4.2	2.2	the applicability table only
+27.22.4.29.2.8.4.2	2.3	the applicability table only
+27.22.4.29.2.8.4.2	2.4	the applicability table only
+27.22.4.29.2.8.4.2	3.1	the applicability table only
+27.22.4.29.2.8.4.2	3.2	the applicability table only
+27.22.4.29.2.8.4.2	3.3	the applicability table only
+27.22.4.29.2.8.4.2	3.4	the applicability table only
+27.22.4.30	1.1	the applicability table only
+27.22.4.30	1.2	the applicability table only
+27.22.4.30	1.3	the applicability table only
+27.22.4.30	1.4	the applicability table only
+27.22.4.30	1.5	the applicability table only
+27.22.4.30	2.1	the applicability table only
+27.22.4.30	2.10	the applicability table only
+27.22.4.30	2.2	the applicability table only
+27.22.4.30	2.3	the applicability table only
+27.22.4.30	2.4	the applicability table only
+27.22.4.30	2.5	the applicability table only
+27.22.4.30	2.6	the applicability table only
+27.22.4.30	2.7	the applicability table only
+27.22.4.30	2.8	the applicability table only
+27.22.4.30	2.9	the applicability table only
+27.22.4.30	3.1	the applicability table only
+27.22.4.30	3.2	the applicability table only
+27.22.4.30	4.1	the applicability table only
+27.22.4.30	4.2	the applicability table only
+27.22.4.30.1.4.2	3.5	the applicability table only
+27.22.4.30.1.4.2	4.1	the applicability table only
+27.22.4.30.1.4.2	4.2	the applicability table only
+27.22.4.30.1.4.2	4.3	the applicability table only
+27.22.4.30.1.4.2	5.1	the applicability table only
+27.22.4.30.2.10.4.2	1.2	the applicability table only
+27.22.4.30.2.10.4.2	1.3	the applicability table only
+27.22.4.30.2.10.4.2	1.4	the applicability table only
+27.22.4.30.2.10.4.2	1.6	the applicability table only
+27.22.4.30.2.7.4.2	1.2	the applicability table only
+27.22.4.30.2.7.4.2	1.3	the applicability table only
+27.22.4.30.2.7.4.2	1.4	the applicability table only
+27.22.4.30.2.7.4.2	1.5	the applicability table only
+27.22.4.30.4.4.2	1.10	the applicability table only
+27.22.4.30.4.4.2	1.11	the applicability table only
+27.22.4.30.4.4.2	1.12	the applicability table only
+27.22.4.30.4.4.2	1.13	the applicability table only
+27.22.4.30.4.4.2	1.14	the applicability table only
+27.22.4.30.4.4.2	1.15	the applicability table only
+27.22.4.30.4.4.2	1.16	the applicability table only
+27.22.4.30.4.4.2	1.4	the applicability table only
+27.22.4.30.4.4.2	1.5	the applicability table only
+27.22.4.30.4.4.2	1.6	the applicability table only
+27.22.4.30.4.4.2	1.7	the applicability table only
+27.22.4.30.4.4.2	1.8	the applicability table only
+27.22.4.31	1.1	the applicability table only
+27.22.4.31	1.2	the applicability table only
+27.22.4.31	1.3	the applicability table only
+27.22.4.31.4.2	1.17	the applicability table only
+27.22.4.6	1.1	the applicability table only
+27.22.5.2.4.2	1.3	the applicability table only
+27.22.5.2.4.2	1.4	the applicability table only
+27.22.5.2.4.2	1.5	the applicability table only
+27.22.5.2.4.2	1.6	the applicability table only
+27.22.5.2.4.2	1.7	the applicability table only
+27.22.7.10	1.1	the applicability table only
+27.22.7.12	1.1	the applicability table only
+27.22.7.17	1.1	the applicability table only
+27.22.11	1.3	the text only
+27.22.11	1.4	the text only
+27.22.11	1.5	the text only
+27.22.11	1.6	the text only
+27.22.11	1.7	the text only
+27.22.12	1.1	the text only
+27.22.12	1.2	the text only
+27.22.12	1.5	the text only
+27.22.13	1.7	the text only
+27.22.15	1.1	the text only
+27.22.15	1.2	the text only
+27.22.4.1	8.10	the text only
+27.22.4.10	1.1	the text only
+27.22.4.10	1.2	the text only
+27.22.4.10	1.3	the text only
+27.22.4.10	1.4	the text only
+27.22.4.10	1.5	the text only
+27.22.4.10	1.6	the text only
+27.22.4.10	1.7	the text only
+27.22.4.10	1.8	the text only
+27.22.4.15	1.1	the text only
+27.22.4.15	1.18	the text only
+27.22.4.15	1.19	the text only
+27.22.4.15	1.20	the text only
+27.22.4.15	1.21	the text only
+27.22.4.15	1.23	the text only
+27.22.4.15	1.25	the text only
+27.22.4.15	1.32	the text only
+27.22.4.15	1.33	the text only
+27.22.4.15	1.34	the text only
+27.22.4.15	1.35	the text only
+27.22.4.15	1.8	the text only
+27.22.4.23	1.4	the text only
+27.22.4.23	1.5	the text only
+27.22.4.23	1.6	the text only
+27.22.4.26	8.1	the text only
+27.22.4.27	10.3	the text only
+27.22.4.27	10.4	the text only
+27.22.4.27	6.2	the text only
+27.22.4.27	6.3	the text only
+27.22.4.27	6.4	the text only
+27.22.4.27	6.5	the text only
+27.22.4.27	6.6	the text only
+27.22.4.27	7.1	the text only
+27.22.4.27	8.1	the text only
+27.22.4.27	8.2	the text only
+27.22.4.27	8.5	the text only
+27.22.4.27	8.6	the text only
+27.22.4.27	9.1	the text only
+27.22.4.27	9.2	the text only
+27.22.4.27	9.3	the text only
+27.22.4.27	9.4	the text only
+27.22.4.27	9.5	the text only
+27.22.4.27	9.6	the text only
+27.22.4.5	4.1	the text only
+27.22.4.7	3.4	the text only
+27.22.4.7	6.4	the text only
+27.22.4.7	7.4	the text only
+27.22.4.9	9.1	the text only
+27.22.5.1	1.1	the text only
+27.22.5.1	1.2	the text only
+27.22.5.1	1.3	the text only
+27.22.5.1	1.4	the text only
+27.22.5.1	1.5	the text only
+27.22.5.1	1.6	the text only
+27.22.5.1	1.7	the text only
+27.22.5.1	1.8	the text only
+27.22.5.2	1.2	the text only
+27.22.6	1.10	the text only
+27.22.6	1.11	the text only
+27.22.6	1.12	the text only
+27.22.6	1.13	the text only
+27.22.6	1.14	the text only
+27.22.6	1.2	the text only
+27.22.6	1.8	the text only
+27.22.6	1.9	the text only
+27.22.6	2.1	the text only
+27.22.6	2.2	the text only
+27.22.6	2.3	the text only
+27.22.6	2.4	the text only
+27.22.6	3.1	the text only
+27.22.6	3.2	the text only
+27.22.6	3.3	the text only
+27.22.6	3.4	the text only
+27.22.6	3.5	the text only
+27.22.6	4.1	the text only
+27.22.6	4.2	the text only
+27.22.6	4.3	the text only
+27.22.6	5.1	the text only
+27.22.7.11	1.3	the text only
+27.22.7.11	1.4	the text only
+27.22.7.15	1.2	the text only
+27.22.7.15	1.3	the text only
+27.22.7.15	1.4	the text only
+27.22.7.15	1.5	the text only
+27.22.7.15	1.6	the text only
+27.22.7.2.1	1.2	the text only
+27.22.7.2.1	1.3	the text only
+27.22.7.2.1	1.4	the text only
+27.22.7.23.1	1.1	the text only
+27.22.7.23.1	1.2	the text only
+27.22.7.23.1	1.3	the text only
+27.22.8	1.10	the text only
+27.22.8	1.11	the text only
+27.22.8	1.12	the text only
+27.22.8	1.13	the text only
+27.22.8	1.14	the text only
+27.22.8	1.15	the text only
+27.22.8	1.16	the text only
+27.22.8	1.17	the text only
+27.22.8	1.4	the text only
+27.22.8	1.5	the text only
+27.22.8	1.6	the text only
+27.22.8	1.7	the text only
+27.22.8	1.8	the text only

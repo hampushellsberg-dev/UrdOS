@@ -1,0 +1,10 @@
+# SGP.33-1 v1.2 Table 4 (page 9), the eUICC options: mnemonic, the option as the table words it.
+O_E_CATBUSY_EN_DIS_REFRESH	The eUICC terminates EnableProfile and DisableProfile with error "catBusy" when a proactive session is ongoing and the refresh Flag is set.
+O_E_CATBUSY_EN_DIS_NOREFRESH	The eUICC terminates EnableProfile and DisableProfile with error "catBusy" when a proactive session is ongoing and the refresh Flag is not set.
+O_E_IPAe	The eUICC supports the IPAe
+O_E_IPAS	The eUICC supports IPA Services
+O_E_CATBUSY_MR	The eUICC terminates eUICCMemoryReset with error "catBusy" when a proactive session is ongoing
+O_E_2_PIR	-- as defined in SGP.23 [8]
+O_E_INTEGRATED	-- as defined in SGP.23 [8]
+O_E_NIST	The eUICC supports NIST P-256 [11] for signing and for verification (see NOTE 1)
+O_E_BRP	The eUICC supports brainpoolP256r1 [8] for signing and for verification (see NOTE 1)

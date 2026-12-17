@@ -1,0 +1,77 @@
+# SGP.33-1 v1.2 Table 5 (pages 9 to 13): test case, name, the sequences the row takes (all where the page says nothing), role, applicability (SGP.33-1 V1.2 column), test environment. Transcribed from the rendered pages, where the PDF's text layer lacks the case and name of 23 rows; tools/sgp33_spec.py holds every row to what the text layer has. Misprints kept as the page has them: "Downlaod" (4.2.19.2.5, 4.2.19.2.6), "eUCC" (4.2.19.2.6), "Te_eUICC" (4.2.16.2.2); 4.2.13.2.2, an integrated eUICC's case, says C3004 where C3006 is the integrated condition and no row uses C3006: taken as printed.
+4.2.1.2.1	TC_eUICC_ATR_And_ISDR_Selection	all	eUICC	M	TE_eUICC
+4.2.2.2.1	TC_eUICC_ES6.UpdateMetadata	all	eUICC	SGP.23	TE_eUICC
+4.2.3.2.1	TC_eUICC_ES8+.InitialiseSecureChannel	all	eUICC	SGP.23	TE_eUICC
+4.2.4.2.1	TC_eUICC_ES8+.ConfigureISDP	all	eUICC	SGP.23	TE_eUICC
+4.2.5.2.1	TC_eUICC_ES8+.StoreMetadata	all	eUICC	SGP.23	TE_eUICC
+4.2.5.2.2	TC_eUICC_ES8+.StoreMetadata_Service_Specific_Data	all	eUICC	SGP.23	TE_eUICC
+4.2.6.2.1	TC_eUICC_ES8+.ReplaceSessionKeys	all	eUICC	SGP.23	TE_eUICC
+4.2.7.2.1	TC_eUICC_ES8+.LoadProfileElements	all	eUICC	SGP.23	TE_eUICC
+4.2.8.2.1	TC_eUICC_ES10a.GetEuiccConfiguredAddresses	all	eUICC	C3004	TE_eUICC
+4.2.9.2.1	TC_eUICC_ES10a.SetDefaultDPAddress	all	eUICC	C3004	TE_eUICC
+4.2.10.2.1	TC_eUICC_ES10b.PrepareDownloadNIST	all	eUICC	C3009	TE_eUICC
+4.2.10.2.2	TC_eUICC_ES10b.PrepareDownloadBRP	all	eUICC	C3008	TE_eUICC
+4.2.10.2.4	TC_eUICC_ES10b.PrepareDownloadErrorCases	all	eUICC	C3004	TE_eUICC
+4.2.11.2.1	TC_eUICC_ES10b.LoadBoundProfilePackageNIST	all	eUICC	C3009	TE_eUICC
+4.2.11.2.2	TC_eUICC_ES10b.LoadBoundProfilePackageBRP	all	eUICC	C3008	TE_eUICC
+4.2.11.2.4	TC_eUICC_ES10b.LoadBoundProfilePackage_ErrorCases	all	eUICC	C3004	TE_eUICC
+4.2.12.2.1	TC_eUICC_ES10b.GetEUICCChallenge	all	eUICC	C3004	TE_eUICC
+4.2.13.2.1	TC_eUICC_ES10b.GetEUICCInfo1	all	eUICC	C3004	TE_eUICC
+4.2.13.2.2	TC_eUICC_ES10b.GetEUICCInfo2_RSP_Integrated_eUICC	all	eUICC	C3004	TE_eUICC
+4.2.15.2.1	TC_eUICC_ES10b.RetrieveNotificationsList	all but #5 and #15	eUICC	SGP.23	TE_eUICC
+4.2.15.2.1	TC_eUICC_ES10b.RetrieveNotificationsList	#5 and #15	eUICC	SGP.23	TE_eUICC
+4.2.16.2.1	TC_eUICC_ES10b.RemoveNotificationFromList	all but #5	eUICC	C3004	TE_eUICC
+4.2.16.2.1	TC_eUICC_ES10b.RemoveNotificationFromList	#5	eUICC	C3005	TE_eUICC
+4.2.16.2.2	TC_eUICC_ES10b.eUICCPackageResultsList	all	eUICC	C3004	Te_eUICC
+4.2.18.2.1	TC_eUICC_ES10b.AuthenticateServer_SM-DP+_NIST	all	eUICC	C3009	TE_eUICC
+4.2.18.2.2	TC_eUICC_ES10b.AuthenticateServer_SM-DP+_BRP	all	eUICC	C3008	TE_eUICC
+4.2.18.2.4	TC_eUICC_ES10b.AuthenticateServer_SM-DP+_ErrorCases	all	eUICC	C3004	TE_eUICC
+4.2.18.2.5	TC_eUICC_ES10b.AuthenticateServer_SM-DS_BRP	all	eUICC	C3008	TE_eUICC
+4.2.18.2.6	TC_eUICC_ES10b.AuthenticateServer_SM-DS_NIST	all	eUICC	C3009	TE_eUICC
+4.2.18.2.8	TC_eUICC_ES10b.AuthenticateServer_SM-DS_ErrorCases	all	eUICC	C3004	TE_eUICC
+4.2.19.2.1	TC_eUICC_ES10b.CancelSessionNIST	all	eUICC	C3009	TE_eUICC
+4.2.19.2.2	TC_eUICC_ES10b.CancelSessionBRP	all	eUICC	C3008	TE_eUICC
+4.2.19.2.4	TC_eUICC_ES10b.CancelSession_ErrorCase	all	eUICC	C3004	TE_eUICC
+4.2.19.2.5	TC_eUICC_ES10b.CancelSession_Indirect_Profile_Downlaod	all	eUICC	C3004	TE_eUICC
+4.2.19.2.6	TC_eUICC_ES10b.CancelSession_Indirect_Profile_Downlaod_ErrorCases	all	eUCC	C3004	TE_eUICC
+4.2.20.2.1	TC_eUICC_ES10b.eUICCMemoryReset	all	eUICC	C3004	TE_eUICC
+4.2.20.2.2	TC_eUICC_ES10b.eUICCMemoryReset_ErrorCases	#1	eUICC	C3007	TE_eUICC
+4.2.20.2.2	TC_eUICC_ES10b.eUICCMemoryReset_ErrorCases	all but #1	eUICC	C3004	TE_eUICC
+4.2.21.2.1	TC_eUICC_ES10b.GetEID	all	eUICC	C3004	TE_eUICC
+4.2.22.2.1	TC_eUICC_ES10b.GetRAT	all	eUICC	C3004	TE_eUICC
+4.2.23.2.1	TC_eUICC_ES10b.GetProfilesInfo	all	eUICC	C3004	TE_eUICC
+4.2.24.2.1	TC_eUICC_ES10b.LoadEUICCPackage	all	eUICC	NA	TE_eUICC
+4.2.24.2.2	TC_eUICC_ES10b.LoadEUICCPackage_ErrorCases	all	eUICC	C3004	TE_eUICC
+4.2.25.2.1	TC_eUICC_ES10b.AddInitialEim	all	eUICC	C3004	TE_eUICC
+4.2.25.2.2	TC_eUICC_ES10b.AddInitialEim_ErrorCases	all	eUICC	C3004	TE_eUICC
+4.2.26.2.1	TC_eUICC_ES10b.GetCertificates	all	eUICC	C3004	TE_eUICC
+4.2.26.2.2	TC_eUICC_ES10b.GetCertificates_ErrorCases	all	eUICC	C3004	TE_eUICC
+4.2.27.2.1	TC_eUICC_ES10b.ImmediateEnable	all	eUICC	C3004	TE_eUICC
+4.2.27.2.2	TC_eUICC_ES10b.ImmediateEnable_ErrorCases	all	eUICC	C3004	TE_eUICC
+4.2.28.2.1	TC_eUICC_ES10b.ProfileRollback	all but #3, #4, #5 and #6	eUICC	C3004	TE_eUICC
+4.2.28.2.1	TC_eUICC_ES10b.ProfileRollback	#3 and #5	eUICC	C3001	TE_eUICC
+4.2.28.2.1	TC_eUICC_ES10b.ProfileRollback	#4 and #6	eUICC	C3003	TE_eUICC
+4.2.28.2.2	TC_eUICC_ES10b.ProfileRollback_ErrorCases	all but #3 and #4	eUICC	C3004	TE_eUICC
+4.2.28.2.2	TC_eUICC_ES10b.ProfileRollback_ErrorCases	#3	eUICC	C3000	TE_eUICC
+4.2.28.2.2	TC_eUICC_ES10b.ProfileRollback_ErrorCases	#4	eUICC	C3002	TE_eUICC
+4.2.29.2.1	TC_eUICC_ES10b.ConfigureImmediateProfileEnabling	all	eUICC	C3004	TE_eUICC
+4.2.29.2.2	TC_eUICC_ES10b.ConfigureImmediateProfileEnabling_ErrorCases	all	eUICC	C3004	TE_eUICC
+4.2.30.2.1	TC_eUICC_ES10b.GetEimConfigurationData	all	eUICC	C3004	TE_eUICC
+4.2.31.2.1	TC_eUICC_ESep.Enable	all	eUICC	M	TE_eUICC
+4.2.31.2.2	TC_eUICC_ESep.Enable_ErrorCases	all	eUICC	M	TE_eUICC
+4.2.32.2.1	TC_eUICC_ESep.Disable	all	eUICC	M	TE_eUICC
+4.2.32.2.2	TC_eUICC_ESep.Disable_ErrorCases	all	eUICC	M	TE_eUICC
+4.2.33.2.1	TC_eUICC_ESep.Delete	all	eUICC	M	TE_eUICC
+4.2.33.2.2	TC_eUICC_ESep.Delete_ErrorCases	all	eUICC	M	TE_eUICC
+4.2.34.2.1	TC_eUICC_ESep.ListProfileInfo	all	eUICC	M	TE_eUICC
+4.2.34.2.2	TC_eUICC_ESep.ListProfileInfo_ErrorCases	all	eUICC	M	TE_eUICC
+4.2.35.2.1	TC_eUICC_ESep.GetRat	all	eUICC	M	TE_eUICC
+4.2.36.2.1	TC_eUICC_ESep.AddEIM	all	eUICC	M	TE_eUICC
+4.2.36.2.2	TC_eUICC_ESep.AddEIM_ErrorCases	all	eUICC	M	TE_eUICC
+4.2.37.2.1	TC_eUICC_ESep.UpdateEIM	all	eUICC	M	TE_eUICC
+4.2.37.2.2	TC_eUICC_ESep.UpdateEIM_ErrorCases	all	eUICC	M	TE_eUICC
+4.2.38.2.1	TC_eUICC_ESep.DeleteEIM	all	eUICC	M	TE_eUICC
+4.2.38.2.2	TC_eUICC_ESep.DeleteEIM_ErrorCases	all	eUICC	M	TE_eUICC
+4.2.39.2.1	TC_eUICC_ESep.ListEIM	all	eUICC	M	TE_eUICC
+4.2.39.2.2	TC_eUICC_ESep.ListEIM_ErrorCases	all	eUICC	NA	NA
+7.1	TCA eUICC Profile Package Test Specification	all	eUICC	SGP.23	See section 7.1

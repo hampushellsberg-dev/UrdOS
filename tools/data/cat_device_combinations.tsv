@@ -1,0 +1,76 @@
+# TS 102 223 v18.3 clause 10, read by tools/cat_tables.py: command, envelope or event, source device, destination device.
+ENVELOPE(CALL CONTROL)	Terminal	UICC
+COMMAND RESULT	Terminal	UICC
+DISPLAY TEXT	UICC	Display
+EVENT DOWNLOAD - MT call	Network	UICC
+EVENT DOWNLOAD - Call connected at near end (MT call)	Terminal	UICC
+EVENT DOWNLOAD - Call connected at far end (MO call)	Network	UICC
+EVENT DOWNLOAD - Call disconnected at near end	Terminal	UICC
+EVENT DOWNLOAD - Call disconnected at far end	Network	UICC
+EVENT DOWNLOAD - Location status	Terminal	UICC
+EVENT DOWNLOAD - User activity	Terminal	UICC
+EVENT DOWNLOAD - Idle screen available	Display	UICC
+EVENT DOWNLOAD - Card reader status	Terminal	UICC
+EVENT DOWNLOAD - Language selection	Terminal	UICC
+EVENT DOWNLOAD - Browser termination	Terminal	UICC
+EVENT DOWNLOAD - Data available	Terminal	UICC
+EVENT DOWNLOAD - Channel status	Terminal	UICC
+EVENT DOWNLOAD - Access Technology Change	Terminal	UICC
+EVENT DOWNLOAD - Display parameters changed	Terminal	UICC
+EVENT DOWNLOAD - Local connection	Network	UICC
+EVENT DOWNLOAD - Network Search Mode Change	Terminal	UICC
+EVENT DOWNLOAD - Browsing status	Terminal	UICC
+EVENT DOWNLOAD - Frames Information changed	Terminal	UICC
+EVENT DOWNLOAD - HCI Connectivity	Terminal	UICC
+EVENT DOWNLOAD - Contactless state request	Terminal	UICC
+EVENT DOWNLOAD - Profile Container	Terminal or eCAT client x	UICC
+EVENT DOWNLOAD - Poll Interval	Terminal	UICC
+GET INKEY	UICC	Terminal
+GET INPUT	UICC	Terminal
+GET READER STATUS - If card reader status requested	UICC	Terminal
+GET READER STATUS - If card reader identifier requested	UICC	Card reader x
+LANGUAGE NOTIFICATION	UICC	Terminal
+LAUNCH BROWSER	UICC	Terminal
+MENU SELECTION	Keypad	UICC
+MORE TIME	UICC	Terminal
+PERFORM CARD APDU	UICC	Card reader x
+PLAY TONE	UICC	Earpiece (see note)
+POLLING OFF	UICC	Terminal
+POLL INTERVAL	UICC	Terminal
+POWER ON CARD	UICC	Card reader x
+POWER OFF CARD	UICC	Card reader x
+PROFILE DOWNLOAD	Terminal	UICC
+PROVIDE LOCAL INFORMATION	UICC	Terminal
+REFRESH	UICC	Terminal
+RUN AT COMMAND	UICC	Terminal
+SELECT ITEM	UICC	Terminal
+SEND DTMF	UICC	Network
+SEND SHORT MESSAGE	UICC	Network
+SET UP CALL	UICC	Network
+SET UP EVENT LIST	UICC	Terminal
+SET UP IDLE MODE TEXT	UICC	Terminal
+SET UP MENU	UICC	Terminal
+TIMER MANAGEMENT	UICC	Terminal
+ENVELOPE(TIMER EXPIRATION)	Terminal	UICC
+OPEN CHANNEL	UICC	Terminal
+CLOSE CHANNEL	UICC	Channel x
+RECEIVE DATA	UICC	Channel x
+SEND DATA	UICC	Channel x
+GET CHANNEL STATUS	UICC	Terminal
+SERVICE SEARCH	UICC	Terminal
+GET SERVICE INFORMATION	UICC	Terminal
+DECLARE SERVICE	UICC	Terminal
+SET FRAMES	UICC	Terminal
+GET FRAMES STATUS	UICC	Terminal
+RETRIEVE MULTIMEDIA MESSAGE	UICC	Network
+SUBMIT MULTIMEDIA MESSAGE	UICC	Network
+MMS Transfer Status	Network	UICC
+DISPLAY MULTIMEDIA MESSAGE	UICC	Terminal
+MMS notification download	Network	UICC
+ENVELOPE(TERMINAL APPLICATIONS)	Terminal	UICC
+ACTIVATE	UICC	Terminal
+ENVELOPE (ENVELOPE CONTAINER)	eCAT client x	UICC
+COMMAND CONTAINER	UICC	eCAT client x
+ENCAPSULATED SESSION CONTROL	UICC	eCAT client x
+ENVELOPE (SERVICE LIST)	Terminal	UICC
+LSI COMMAND	UICC	Terminal

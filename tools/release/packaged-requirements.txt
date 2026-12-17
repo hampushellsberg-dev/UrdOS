@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# -----------------------------------------------------------------------------
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program. If not, see <https://www.gnu.org/licenses/>.
+#
+# Copyright (c) 2026 1oT OÜ. Authored by Hampus Hellsberg.
+# -----------------------------------------------------------------------------
+# What the packaged urdos-build is made with and carries (tools/release/urdos-build.spec).
+pyinstaller==6.22.2
+cryptography==46.0.4
+# asn1tools from PyPI takes minutes and gigabytes for the modules read here; this copy takes a fraction of a second.
+asn1tools @ git+https://github.com/hampushellsberg-dev/asn1tools-loop-fix.git@2a06a6dc92856d5bc0757acd5f0701cf050099dc
+pySim @ git+https://github.com/osmocom/pysim@aa5048dd4e9370f1524099bf750d372ac9b601b5

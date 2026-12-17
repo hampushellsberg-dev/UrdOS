@@ -1,0 +1,54 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# -----------------------------------------------------------------------------
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program. If not, see <https://www.gnu.org/licenses/>.
+#
+# Copyright (c) 2026 1oT OÜ. Authored by Hampus Hellsberg.
+# -----------------------------------------------------------------------------
+
+# Build outputs and caches.
+/build*/
+/site/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+node_modules/
+
+# Keys, certificates, profile packages, captures and firmware images: never in the repository. UrdOS's own test keys are
+# in the source, marked as test keys and named in tools/release/own-test-keys.txt.
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.p8
+*.der
+*.crt
+*.cer
+*.csr
+*.pcap
+*.pcapng
+*.upp
+*.uf2
+*.elf
+
+# Local settings.
+.env
+.env.*
+*.local.toml
+*.local.json
+.idea/
+.vscode/
+.DS_Store

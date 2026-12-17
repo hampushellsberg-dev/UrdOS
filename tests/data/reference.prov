@@ -1,0 +1,35 @@
+urdos-provision 1
+# A small card for the tests: the files of the MF, a USIM and an ISIM application, DF.TELECOM with a link.
+# Identifiers, names and values are test values only.
+# Access rules: at the MF record 1 and 3 READ always, 2 adds UPDATE with ADM1, 4 UPDATE with PIN 1;
+# in the applications record 1 READ always, 2 READ and UPDATE with PIN 1, 3 READ with PIN 1 and UPDATE with PIN 2.
+mf   arr=2F06:01 lcs=05 pins=010A0B shareable=1
+ef   2FE2 in=3F00 type=tr size=10 sfi=2 arr=2F06:03 lcs=05 special=40 shareable=1 data=988802214365870921F3
+ef   2F00 in=3F00 type=lf reclen=24 records=2 sfi=30 arr=2F06:02 lcs=05 special=40 shareable=1 data=61124F0CA0000000871002FF49FF058950045553494DFFFF61124F0CA0000000871004FF49FF058950044953494DFFFF
+ef   2F06 in=3F00 type=lf reclen=16 records=4 sfi=fid arr=2F06:02 lcs=05 special=40 shareable=1 data=8001019000FFFFFFFFFFFFFFFFFFFFFF8001019000800102A40683010A9501088001019000FFFFFFFFFFFFFFFFFFFFFF8001019000800102A406830101950108
+ef   2F05 in=3F00 type=tr size=6 sfi=fid arr=2F06:04 lcs=05 special=40 shareable=1 data=656EFFFFFFFF
+ef   2F08 in=3F00 type=tr size=5 sfi=8 arr=2F06:02 lcs=05 special=40 shareable=1 data=3C3C000000
+puk  01 in=3F00 max=10 left=10 value=3131313131313131
+pin  01 in=3F00 enabled=0 change=1 statechange=1 max=3 left=3 puk=01 value=30303030FFFFFFFF
+pin  0A in=3F00 enabled=1 change=1 statechange=0 max=10 left=10 puk=none value=3535353535353535
+pin  0B in=3F00 enabled=1 change=1 statechange=0 max=10 left=10 puk=none value=3636363636363636
+adf  7FD0 name=A0000000871002FF49FF0589 arr=2F06:01 lcs=05 pins=81010A0B shareable=1
+ef   6F06 in=3F00/7FD0 type=lf reclen=22 records=3 sfi=fid arr=6F06:01 lcs=05 special=00 shareable=1 data=8001019000FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF800101A406830101950108800102A406830101950108800101A406830101950108800102A406830181950108
+ef   6F07 in=3F00/7FD0 type=tr size=9 sfi=7 arr=6F06:02 lcs=05 special=00 shareable=1 data=080910101032547698
+ef   6F3B in=3F00/7FD0 type=lf reclen=5 records=2 sfi=fid arr=6F06:03 lcs=05 special=00 shareable=1 data=11111111112222222222
+ef   6F0C in=3F00/7FD0 type=cy reclen=4 records=3 sfi=none arr=6F06:02 lcs=05 special=80 shareable=1 data=010101010202020203030303
+df   5F3B in=3F00/7FD0 arr=6F06:01 lcs=05 pins=81010A0B shareable=1
+ef   4F20 in=3F00/7FD0/5F3B type=tr size=9 sfi=1 arr=6F06:02 lcs=05 special=00 shareable=1 data=FFFFFFFFFFFFFFFF07
+puk  81 in=3F00/7FD0 max=10 left=10 value=3232323232323232
+pin  81 in=3F00/7FD0 enabled=1 change=1 statechange=0 max=3 left=3 puk=81 value=39393939FFFFFFFF
+adf  7FB0 name=A0000000871004FF49FF0589 arr=2F06:01 lcs=05 pins=81010A0B shareable=1
+ef   6F06 in=3F00/7FB0 type=lf reclen=22 records=2 sfi=fid arr=6F06:01 lcs=05 special=00 shareable=1 data=8001019000FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF800101A406830101950108800102A406830101950108
+ef   6F02 in=3F00/7FB0 type=tr size=4 sfi=fid arr=6F06:02 lcs=05 special=00 shareable=1 data=49534D31
+pin  81 in=3F00/7FB0 enabled=0 change=1 statechange=0 max=3 left=3 puk=none value=38383838FFFFFFFF
+aka  in=3F00/7FD0 algorithm=3 options=02 key=101112131415161718191A1B1C1D1E1F
+aka  in=3F00/7FB0 algorithm=3 options=01 key=A0A1A2A3A4A5A6A7A8A9AAABACADAEAF
+df   7F10 in=3F00 arr=2F06:01 lcs=05 pins=010A0B shareable=1
+ef   6F06 in=3F00/7F10 type=lf reclen=22 records=2 sfi=fid arr=2F06:02 lcs=05 special=40 shareable=1 data=8001019000FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF800101A406830101950108800102A406830181950108
+link 6F3B in=3F00/7F10 to=3F00/7FD0/6F3B sfi=none arr=6F06:02 lcs=05
+seed value=98108A397E350A261FA303EB9ECF14C129ACD2564B9DA486D678CC0B39F2798F
+end

@@ -1,0 +1,39 @@
+# GP Card Specification v2.4 Table 11-16, read by tools/ota_tables.py: first value, last value, meaning.
+00	7F	Reserved for private use
+80	80	DES - mode (ECB/CBC) implicitly known (DEPRECATED)
+81	81	Reserved for historical reasons
+82	82	Reserved for historical reasons
+83	83	Reserved for historical reasons
+84	84	Reserved for historical reasons
+85	85	Pre-Shared Key for Transport Layer Security
+86	87	RFU (symmetric algorithms)
+88	88	AES (16, 24, or 32-byte keys)
+89	89	SM4 (16 byte key)
+8A	8F	RFU (symmetric algorithms)
+90	90	Reserved for historical reasons
+91	91	Reserved for historical reasons
+92	9F	RFU (symmetric algorithms)
+A0	A0	RSA Public Key - public exponent e component (clear text)
+A1	A1	RSA Public Key - modulus N component (clear text)
+A2	A2	RSA Private Key - modulus N component
+A3	A3	RSA Private Key - private exponent d component
+A4	A4	RSA Private Key - Chinese Remainder P component
+A5	A5	RSA Private Key - Chinese Remainder Q component
+A6	A6	RSA Private Key - Chinese Remainder PQ component ( q-1 mod p )
+A7	A7	RSA Private Key - Chinese Remainder DP1 component ( d mod (p-1) )
+A8	A8	RSA Private Key - Chinese Remainder DQ1 component ( d mod (q-1) )
+A9	AF	RFU (asymmetric algorithms)
+B0	B0	ECC public key
+B1	B1	ECC private key
+B2	B2	ECC field parameter P (field specification)
+B3	B3	ECC field parameter A (first coefficient)
+B4	B4	ECC field parameter B (second coefficient)
+B5	B5	ECC field parameter G (generator)
+B6	B6	ECC field parameter N (order of generator)
+B7	B7	ECC field parameter k (cofactor of order of generator)
+B8	B8	SM2 public key
+B9	B9	SM2 private key
+BA	EF	RFU (asymmetric algorithms)
+F0	F0	ECC key parameters reference
+F1	FE	RFU (asymmetric algorithms)
+FF	FF	Extended format (usage defined for specific APDU commands; e.g. PUT KEY)

@@ -1,0 +1,10 @@
+# TS 102 223 v18.3 clause 8.7, read by tools/cat_tables.py: first value, last value, device.
+01	01	Keypad
+02	02	Display
+03	03	Earpiece
+10	17	Additional Card Reader x (0 to 7). Value assigned by terminal
+21	27	Channel with Channel identifier x (1 to 7). Value assigned by terminal in the Channel status Comprehension TLV of the TERMINAL RESPONSE following an OPEN CHANNEL command
+31	3F	eCAT client identifier (1 to F)
+81	81	UICC
+82	82	terminal
+83	83	network

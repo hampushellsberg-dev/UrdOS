@@ -1,0 +1,44 @@
+# TS 102 223 v18.3 clause 8.12.0, read by tools/cat_tables.py: general result, meaning.
+00	Command performed successfully
+01	Command performed with partial comprehension
+02	Command performed, with missing information
+03	REFRESH performed with additional EFs read
+04	Command performed successfully, but requested icon could not be displayed
+05	Command performed, but modified by call control by NAA
+06	Command performed successfully, limited service
+07	Command performed with modification
+08	REFRESH performed but indicated NAA was not active
+09	Command performed successfully, tone not played
+10	Proactive UICC session terminated by the user
+11	Backward move in the proactive UICC session requested by the user
+12	No response from user
+13	Help information required by the user
+14	Reserved for GSM/3G
+15	Reserved for 3GPP (for future usage)
+16	Reserved for 3GPP (for future usage)
+20	Terminal currently unable to process command
+21	Network currently unable to process command
+22	User did not accept the proactive command
+23	User cleared down call before connection or network release
+24	Action in contradiction with the current timer state
+25	Interaction with call control by NAA, temporary problem
+26	Launch browser generic error
+27	MMS temporary problem
+28	Reserved for 3GPP (Bearer Independent Protocol temporary error, channel cannot be established temporarily until a T timer value indicated as part of the Additional information, see clause 8.12.11)
+29	Reserved for 3GPP (for future usage)
+30	Command beyond terminal's capabilities
+31	Command type not understood by terminal
+32	Command data not understood by terminal
+33	Command number not known by terminal
+34	Reserved for GSM/3G
+35	Reserved for GSM/3G
+36	Error, required values are missing
+37	Reserved for GSM/3G
+38	MultipleCard commands error
+39	Interaction with call control by NAA, permanent problem
+3A	Bearer Independent Protocol permanent error
+3B	Access Technology unable to process command
+3C	Frames error
+3D	MMS Error
+3E	Reserved for 3GPP (for future usage)
+3F	Reserved for 3GPP (for future usage)

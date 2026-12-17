@@ -1,0 +1,9 @@
+# GSMA SGP.32 v1.3 clause 3.6 Error handling within an RSP session. Page 96 (SGP.22 v2.7
+# clause 3.1.5's rules for the eUICC are in design/procedures/sgp22_v2.7_3.1.3_download.tsv).
+step	actor	receives	checks	produces	results	page	verdict	code	test
+-	IPA (IPAe)	-	-	"The IPA SHOULD indicate such failures to external entities": the IPAe reports a failed download to the eIM by its ProfileDownloadTriggerResult	profileDownloadError=undefinedError(127)	p096	others	-	-
+-	ISD-R	GetEuiccChallengeRequest while an RSP session is active	-	"the eUICC SHALL discard its session state" (its unused one-time key pair kept for a retry with the same SM-DP+, which SGP.22 v2.7 clause 5.7.7 allows)	-	p096	card	core/src/rsp_session.c:231-234 (urdos_rsp_end)	sgp33 4.2.11.2.4 #02
+-	ISD-R	-	-	"unused one-time keys MAY be stored for future retries"	-	p096	card	core/src/rsp_session.c:231-234 (keep_unused_pair)	tests/test_rsp_v3.c:test_sessions
+-	ISD-R	eUICCMemoryReset or eUICC Test Memory Reset processed during an RSP session	-	"the eUICC SHALL discard its session state"	-	p096	card	core/src/isdr.c:1762-1767 (urdos_rsp_end)	tests/test_isdr_claims.c:test_reset_ends_session
+-	IPAe	a communications failure with the RSP Server or the eIM	-	the IPA MAY retry; "The IPA SHALL reset its own session state when all retry attempts have failed": a session that fails ends, the next starts afresh	-	p096	card	core/src/esipa.c:2135 (session_clear); core/src/esipa.c:2700 (esipa_ended)	tests/test_esipa_e2e.c:test_g85_lost; tests/test_esipa_e2e.c:test_kept_over_a_lost_connection
+-	ISD-R	a power loss during an ES10 function	-	the command's transaction undone; an ISD-P being installed dropped by the next start's recovery	-	p096	card	core/src/rsp_session.c:146-151 (urdos_platform_profile_drop)	sgp33 4.2.7.2.1 #06; tests/test_eim_package.c:test_power_cut

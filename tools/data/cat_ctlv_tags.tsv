@@ -1,0 +1,117 @@
+# TS 101 220 v19 Table 7.23, read by tools/cat_tables.py: first and last tag value (bits 1 to 7), the tag bytes with and without CR, data objects, reassign.
+01	01	01|81	Command details tag	No
+02	02	02|82	Device identity tag	No
+03	03	03|83	Result tag	No
+04	04	04|84	Duration tag	No
+05	05	05|85	Alpha identifier tag	No
+06	06	06|86	Address tag	Yes
+07	07	07|87	Capability configuration parameters tag	Yes
+08	08	08|88	Subaddress tag	Yes
+09	09	09|89	Reserved for 3GPP (SS string tag) | Reserved for 3GPP (BSSID tag) | Reserved for 3GPP (PLMN ID tag) | Reserved for 3GPP (E-UTRAN/Satellite E-UTRAN Timing Advance tag)	Yes
+0A	0A	0A|8A	Reserved for 3GPP/3GPP2 (USSD string tag) | Reserved for 3GPP (HESSID tag)	Yes
+0B	0B	0B|8B	Reserved for 3GPP (SMS TPDU tag) | Reserved for 3GPP (PDP/PDN/PDU type tag)	Yes
+0C	0C	0C|8C	Reserved for 3GPP (Cell Broadcast page tag) | Reserved for 3GPP (PDU session establishment parameters tag)	Yes
+0D	0D	0D|8D	Text string tag	NR
+0E	0E	0E|8E	Tone tag | eCAT client profile tag	Yes
+0F	0F	0F|8F	Item tag | eCAT client identity tag	Yes
+10	10	10|90	Item identifier tag | Encapsulated envelope type tag	Yes
+11	11	11|91	Response length tag | Call control result tag	Yes
+12	12	12|92	File List tag | CAT service list tag | LSI numbers tag	Yes
+13	13	13|93	Location Information tag	Yes
+14	14	14|94	IMEI tag	Yes
+15	15	15|95	Help request tag	Yes
+16	16	16|96	Network Measurement Results tag	Yes
+17	17	17|97	Default Text tag	Yes
+18	18	18	Items Next Action Indicator tag	Yes
+19	19	19|99	Event list tag	Yes
+1A	1A	1A|9A	Reserved for 3GPP (Cause tag)	Yes
+1B	1B	1B|9B	Location status tag	Yes
+1C	1C	1C|9C	Transaction identifier tag	Yes
+1D	1D	1D|9D	Reserved for 3GPP (BCCH channel list tag) | Reserved for 3GPP (Data connection status tag)	Yes
+1E	1E	1E|9E	Icon identifier tag	No
+1F	1F	1F|9F	Item Icon identifier list tag	Yes
+20	20	20|A0	Card reader status tag	Yes
+21	21	21|A1	Card ATR tag | eCAT sequence number tag	Yes
+22	22	22|A2	C-APDU tag | Encrypted TLV list tag	Yes
+23	23	23|A3	R-APDU tag | SA template tag	Yes
+24	24	24|A4	Timer identifier tag	Yes
+25	25	25|A5	Timer value tag	Yes
+26	26	26|A6	Date-Time and Time zone tag	Yes
+27	27	27|A7	Call control requested action tag	Yes
+28	28	28|A8	AT Command tag	Yes
+29	29	29|A9	AT Response tag	Yes
+2A	2A	2A|AA	Reserved for 3GPP (BC Repeat Indicator tag) | Reserved for 3GPP (Data connection type tag)	Yes
+2B	2B	2B|AB	Immediate response tag	Yes
+2C	2C	2C|AC	DTMF string tag	Yes
+2D	2D	2D|AD	Language tag	Yes
+2E	2E	2E|AE	Reserved for 3GPP (Timing Advance tag) | Reserved for 3GPP ((E/5G)SM cause tag)	Yes
+2F	2F	2F|AF	AID tag	Yes
+30	30	30|B0	Browser Identity tag	Yes
+31	31	31|B1	URL tag | Reserved for 3GPP (IMS URI tag) | Reserved for 3GPP (NG-RAN/Satellite NG-RAN Primary Timing Advance Information tag) | Reserved for 3GPP (Rejected slices information tag)	Yes
+32	32	32|B2	Bearer tag	Yes
+33	33	33|B3	Provisioning Reference File tag	Yes
+34	34	34|B4	Browser Termination Cause tag | Supported Radio Access Technologies tag	Yes
+35	35	35|B5	Bearer description tag	Yes
+36	36	36|B6	Channel data tag	Yes
+37	37	37|B7	Channel data length tag	Yes
+38	38	38|B8	Channel status tag	Yes
+39	39	39|B9	Buffer size tag	Yes
+3A	3A	3A|BA	Card reader identifier tag | REFRESH Enforcement Policy tag	Yes
+3B	3B	3B|BB	File Update Information tag | Application specific refresh data tag	Yes
+3C	3C	3C|BC	UICC/terminal interface transport level tag	Yes
+3D	3D	3D|BD	Not used	
+3E	3E	3E|BE	Other address (data destination address) tag	Yes
+3F	3F	3F|BF	Access Technology tag	Yes
+40	40	40|C0	Display parameters tag | DNS server address tag	Yes
+41	41	41|C1	Service Record tag	Yes
+42	42	42|C2	Device Filter tag	Yes
+43	43	43|C3	Service Search tag	Yes
+44	44	44|C4	Attribute information tag	Yes
+45	45	45|C5	Service Availability tag	Yes
+46	46	46|C6	Reserved for 3GPP2 (3GPP2 tag 1)	
+47	47	47|C7	Network Access Name tag	Yes
+48	48	48|C8	Reserved for 3GPP2 (3GPP2 tag 2)	
+49	49	49|C9	Remote Entity Address tag	Yes
+4A	4A	4A|CA	Reserved for 3GPP (I-WLAN Identifier tag) | Reserved for 3GPP (SSID tag)	Yes
+4B	4B	4B|CB	Reserved for 3GPP ((I-)WLAN Access Status tag) | Reserved for 3GPP (More Data tag)	Yes
+4C	4F		RFU (only to be assigned if context specific re-use of other values is not possible)	
+50	50	50|D0	Text attribute tag	No
+51	51	51|D1	Item text attribute list tag	Yes
+52	52	52|D2	Reserved for 3GPP (PDP context Activation parameters tag) | Reserved for 3GPP (Surrounding macrocells tag)	Yes
+53	53	53|D3	Contactless state request tag	Yes
+54	54	54|D4	Contactless functionality state tag	Yes
+55	55	55|D5	Reserved for 3GPP (CSG cell selection status tag) | Reserved for 3GPP (IMS call disconnection cause tag) | Reserved for 3GPP (CAG cell selection status tag) | Reserved for 3GPP (Slice status tag)	Yes
+56	56	56|D6	Reserved for 3GPP (CSG ID tag) | Reserved for 3GPP (Slice information tag) | Reserved for 3GPP (CAG information list tag) | Reserved for 3GPP (E-UTRAN Tracking Area Identification (TAI) list Identifier tag)	Yes
+57	57	57|D7	Reserved for 3GPP (HNB name tag) | Reserved for 3GPP (Extended rejection cause code tag) | Reserved for 3GPP (CAG Human-readable network name list tag) | Reserved for 3GPP (NG-RAN Tracking Area Identification (TAI) list Identifier tag) | Reserved for 3GPP (Rejected slices information with S-NSSAI mapping tag)	Yes
+58	5F		RFU (only to be assigned if context specific re-use of other values is not possible)	
+60	60	60|E0	MAC tag	No
+61	61	61|E1	Reserved for 3GPP2 (3GPP2 Tag 3)	
+62	62	62|E2	IMEISV tag	Yes
+63	63	63|E3	Battery state tag	Yes
+64	64	64|E4	Browsing status tag	Yes
+65	65	65|E5	Network Search Mode tag	Yes
+66	66	66|E6	Frame Layout tag	Yes
+67	67	67|E7	Frames Information tag | Profile ID tag	Yes
+68	68	68|E8	Frame identifier tag	No
+69	69	69|E9	Reserved for 3GPP (UTRAN/E-UTRAN/NG-RAN/Satellite NG-RAN Measurement Qualifier tag) | Reserved for 3GPP (IP address list tag)	Yes
+6A	6A	6A|EA	Multimedia Message Reference tag	Yes
+6B	6B	6B|EB	Multimedia Message Identifier tag	Yes
+6C	6C	6C|EC	Multimedia Message Transfer Status tag	Yes
+6D	6D	6D|ED	Reserved for 3GPP2 (3GPP2 tag 4)	
+6E	6E	6E|EE	Multimedia Message Content Identifier tag	Yes
+6F	6F	6F|EF	Multimedia Message Notification tag	Yes
+70	70	70|F0	Last Envelope tag	NR
+71	71	71|F1	Registry application data tag | Reserved for 3GPP (5G ProSe Report Data tag)	Yes
+72	72	72|F2	Reserved for 3GPP (PLMNwAcT List tag) | Reserved for 3GPP (Extended information tag)	Yes
+73	73	73|F3	Reserved for 3GPP (Routing Area Information tag) | Reserved for 3GPP (URI truncated tag) | Reserved for 3GPP (SoR-CMCI tag)	Yes
+74	74	74|F4	Reserved for 3GPP (Update/Attach Type tag) | Reserved for 3GPP (ProSe Report Data tag)	Yes
+75	75	75|F5	Reserved for 3GPP (Rejection Cause Code tag)	Yes
+76	76	76|F6	Reserved for 3GPP (Geographical Location Parameters tag) | Reserved for 3GPP (IARI tag)	Yes
+77	77	77|F7	Reserved for 3GPP (GAD shapes tag) | Reserved for 3GPP (IMPU list tag) | Reserved for 3GPP (Allowed Slices Information with S-NSSAI mapping tag)	Yes
+78	78	78|F8	Reserved for 3GPP (NMEA sentence tag) | Reserved for 3GPP (IMS Status-Code tag) | Reserved for 3GPP (Allowed Slices information tag)	Yes
+79	79	79|F9	Reserved for 3GPP (PLMN List tag) | Reserved for 3GPP (E-UTRAN/Satellite E-UTRAN Inter-frequency Network Measurement Results tag) | Reserved for 3GPP (Partial NSSAI tag)	Yes
+7A	7A	7A|FA	Broadcast Network Information tag | Extended registry application data tag	Yes
+7B	7B	7B|FB	ACTIVATE descriptor tag	Yes
+7C	7C	7C|FC	Reserved for 3GPP (EPS PDN connection activation parameters tag) | Reserved for 3GPP (DNN list tag)	Yes
+7D	7D	7D|FD	Reserved for 3GPP (Tracking Area Identification tag)	Yes
+7E	7E	7E|FE	Reserved for 3GPP (CSG ID list tag) | Reserved for 3GPP (Media type tag)	Yes

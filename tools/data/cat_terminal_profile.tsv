@@ -1,0 +1,233 @@
+# TS 102 223 v18.3 clause 5.2, from YggdraSIM's transcription and held to the pages of that clause by tools/cat_tables.py: byte, lowest bit, width, kind, facility (a bit the clause reserves for 3GPP is named by its parenthesis).
+1	1	1	facility	Profile download
+1	2	1	facility	SMS-PP data download
+1	3	1	facility	Cell Broadcast data download
+1	4	1	facility	Menu selection
+1	5	1	facility	SMS-PP data download
+1	6	1	facility	Timer expiration
+1	7	1	facility	USSD string data object support in Call Control by USIM
+1	8	1	facility	Call Control by NAA
+2	1	1	facility	Command result
+2	2	1	facility	Call Control by NAA
+2	3	1	facility	Call Control by NAA
+2	4	1	facility	MO short message control support
+2	5	1	facility	Call Control by NAA
+2	6	1	facility	UCS2 Entry supported
+2	7	1	facility	UCS2 Display supported
+2	8	1	facility	Display Text
+3	1	1	facility	Proactive UICC: DISPLAY TEXT
+3	2	1	facility	Proactive UICC: GET INKEY
+3	3	1	facility	Proactive UICC: GET INPUT
+3	4	1	facility	Proactive UICC: MORE TIME
+3	5	1	facility	Proactive UICC: PLAY TONE
+3	6	1	facility	Proactive UICC: POLL INTERVAL
+3	7	1	facility	Proactive UICC: POLLING OFF
+3	8	1	facility	Proactive UICC: REFRESH
+4	1	1	facility	Proactive UICC: SELECT ITEM
+4	2	1	facility	Proactive UICC: SEND SHORT MESSAGE with 3GPP-SMS-TPDU
+4	3	1	facility	Proactive UICC: SEND SS
+4	4	1	facility	Proactive UICC: SEND USSD
+4	5	1	facility	Proactive UICC: SET UP CALL
+4	6	1	facility	Proactive UICC: SET UP MENU
+4	7	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (MCC, MNC, LAC, Cell ID & IMEI)
+4	8	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (NMR)
+5	1	1	facility	Proactive UICC: SET UP EVENT LIST
+5	2	1	facility	Event: MT call
+5	3	1	facility	Event: Call connected
+5	4	1	facility	Event: Call disconnected
+5	5	1	facility	Event: Location status
+5	6	1	facility	Event: User activity
+5	7	1	facility	Event: Idle screen available
+5	8	1	facility	Event: Card reader status
+6	1	1	facility	Event: Language selection
+6	2	1	facility	Event: Browser Termination (i.e. class "ac" is supported)
+6	3	1	facility	Event: Data available
+6	4	1	facility	Event: Channel status
+6	5	1	facility	Event: Access Technology Change
+6	6	1	facility	Event: Display parameters changed
+6	7	1	facility	Event: Local Connection
+6	8	1	facility	Event: Network Search Mode Change
+7	1	1	facility	Proactive UICC: POWER ON CARD
+7	2	1	facility	Proactive UICC: POWER OFF CARD
+7	3	1	facility	Proactive UICC: PERFORM CARD APDU
+7	4	1	facility	Proactive UICC: GET READER STATUS (Card reader status)
+7	5	1	facility	Proactive UICC: GET READER STATUS (Card reader identifier)
+7	6	3	rfu	RFU, bit = 0
+8	1	1	facility	Proactive UICC: TIMER MANAGEMENT (start, stop)
+8	2	1	facility	Proactive UICC: TIMER MANAGEMENT (get current value)
+8	3	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (date, time and time zone)
+8	4	1	facility	GET INKEY
+8	5	1	facility	SET UP IDLE MODE TEXT
+8	6	1	facility	RUN AT COMMAND (i.e. class "b" is supported)
+8	7	1	facility	SETUP CALL
+8	8	1	facility	Call Control by NAA
+9	1	1	facility	DISPLAY TEXT
+9	2	1	facility	SEND DTMF command
+9	3	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (NMR)
+9	4	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (language)
+9	5	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION, Timing Advance
+9	6	1	facility	Proactive UICC: LANGUAGE NOTIFICATION
+9	7	1	facility	Proactive UICC: LAUNCH BROWSER (i.e. class "ab" is supported)
+9	8	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (Access Technology)
+10	1	1	facility	Soft keys support for SELECT ITEM
+10	2	1	facility	Soft Keys support for SET UP MENU
+10	3	6	rfu	RFU, bit = 0
+11	1	8	count	Maximum number of soft keys available ('FF' is reserved)
+12	1	1	facility	Proactive UICC: OPEN CHANNEL
+12	2	1	facility	Proactive UICC: CLOSE CHANNEL
+12	3	1	facility	Proactive UICC: RECEIVE DATA
+12	4	1	facility	Proactive UICC: SEND DATA
+12	5	1	facility	Proactive UICC: GET CHANNEL STATUS
+12	6	1	facility	Proactive UICC: SERVICE SEARCH
+12	7	1	facility	Proactive UICC: GET SERVICE INFORMATION
+12	8	1	facility	Proactive UICC: DECLARE SERVICE
+13	1	1	facility	CSD
+13	2	1	facility	GPRS
+13	3	1	facility	Bluetooth
+13	4	1	facility	IrDA
+13	5	1	facility	RS232
+13	6	3	count	Number of channels supported by terminal
+14	1	5	count	Number of characters supported down the terminal display (clause 5.3.1)
+14	6	1	negative	No display capability (i.e. class "ND" is indicated)
+14	7	1	negative	No keypad available (i.e. class "NK" is indicated)
+14	8	1	facility	Screen Sizing Parameters supported as defined in clause 5.3
+15	1	7	count	Number of characters supported across the terminal display (clause 5.3.2)
+15	8	1	facility	Variable size fonts
+16	1	1	facility	Display can be resized as defined in clause 5.3.3
+16	2	1	facility	Text Wrapping supported as defined in clause 5.3.4
+16	3	1	facility	Text Scrolling supported as defined in clause 5.3.5
+16	4	1	facility	Text Attributes supported as defined in clause 5.3.7
+16	5	1	rfu	RFU
+16	6	3	count	Width reduction when in a menu as defined in clause 5.3.6
+17	1	1	facility	TCP, UICC in client mode, remote connection
+17	2	1	facility	UDP, UICC in client mode, remote connection
+17	3	1	facility	TCP, UICC in server mode
+17	4	1	facility	TCP, UICC in client mode, local connection (i.e. class "k" is supported)
+17	5	1	facility	UDP, UICC in client mode, local connection (i.e. class "k" is supported)
+17	6	1	facility	Direct communication channel (i.e. class "k" is supported)
+17	7	1	facility	E-UTRAN
+17	8	1	facility	HSDPA
+18	1	1	facility	Proactive UICC: DISPLAY TEXT (Variable Time out)
+18	2	1	facility	Proactive UICC: GET INKEY (help is supported while waiting for immediate response or variable timeout)
+18	3	1	facility	USB (Bearer Independent protocol supported bearers, class "e")
+18	4	1	facility	Proactive UICC: GET INKEY (Variable Timeout)
+18	5	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (ESN)
+18	6	1	facility	Call control on GPRS
+18	7	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (IMEISV)
+18	8	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (Search Mode change)
+19	1	4	foreign	Protocol Version support
+19	5	4	rfu	RFU, bit = 0
+20	1	8	foreign	Reserved by CCAT
+21	1	1	facility	WML
+21	2	1	facility	XHTML
+21	3	1	facility	HTML
+21	4	1	facility	CHTML
+21	5	4	rfu	RFU, bit = 0
+22	1	1	facility	Support of UTRAN PS with extended parameters
+22	2	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (battery state), (i.e. class "g" is supported)
+22	3	1	facility	Proactive UICC: PLAY TONE (Melody tones and Themed tones supported)
+22	4	1	facility	Multi-media Calls in SET UP CALL (if class h supported)
+22	5	1	facility	Toolkit-initiated GBA
+22	6	1	facility	Proactive UICC: RETRIEVE MULTIMEDIA MESSAGE (if class "j" is supported)
+22	7	1	facility	Proactive UICC: SUBMIT MULTIMEDIA MESSAGE (if class "j" is supported)
+22	8	1	facility	Proactive UICC: DISPLAY MULTIMEDIA MESSAGE (if class "j" is supported)
+23	1	1	facility	Proactive UICC: SET FRAMES (i.e. class "i" is supported)
+23	2	1	facility	Proactive UICC: GET FRAMES STATUS (i.e. class "i" is supported)
+23	3	1	facility	MMS notification download (if class "j" is supported)
+23	4	1	facility	Alpha Identifier in REFRESH command supported by terminal
+23	5	1	facility	Geographical Location Reporting
+23	6	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (MEID)
+23	7	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (NMR(UTRAN/E-UTRAN/Satellite E-UTRAN/NG-RAN/Satellite NG-RAN))
+23	8	1	facility	USSD Data download and application mode
+24	1	4	count	Maximum number of frames supported (including frames created in existing frames)
+24	5	4	rfu	RFU, bit = 0
+25	1	1	facility	Event: Browsing status (i.e. class "ac" is supported)
+25	2	1	facility	Event: MMS Transfer status (if class "j" is supported)
+25	3	1	facility	Event: Frame Information changed (i.e. class "i" is supported)
+25	4	1	facility	Event: I-WLAN Access status
+25	5	1	facility	Event Network Rejection
+25	6	1	facility	Event: HCI connectivity event (i.e. class "m" is supported)
+25	7	1	facility	E-UTRAN support in Event Network Rejection
+25	8	1	facility	Multiple access technologies supported in Event Access Technology Change and PROVIDE LOCAL INFORMATION
+26	1	1	facility	Event: CSG Cell Selection
+26	2	1	facility	Event: Contactless state request (if class "r" is supported)
+26	3	6	rfu	RFU, bit = 0 (for future event indication)
+27	1	8	rfu	RFU, bit = 0 (for future event indication)
+28	1	1	facility	Alignment left supported by Terminal
+28	2	1	facility	Alignment centre supported by Terminal
+28	3	1	facility	Alignment right supported by Terminal
+28	4	1	facility	Font size normal supported by Terminal
+28	5	1	facility	Font size large supported by Terminal
+28	6	1	facility	Font size small supported by Terminal
+28	7	2	rfu	RFU, bit = 0
+29	1	1	facility	Style normal supported by Terminal
+29	2	1	facility	Style bold supported by Terminal
+29	3	1	facility	Style italic supported by Terminal
+29	4	1	facility	Style underlined supported by Terminal
+29	5	1	facility	Style strikethrough supported by Terminal
+29	6	1	facility	Style text foreground colour supported by Terminal
+29	7	1	facility	Style text background colour supported by Terminal
+29	8	1	rfu	RFU, bit = 0
+30	1	1	facility	I-WLAN bearer support
+30	2	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (WSID of the current I-WLAN connection)
+30	3	1	facility	TERMINAL APPLICATIONS (i.e. class "k" is supported)
+30	4	1	facility	Steering of Roaming REFRESH support
+30	5	1	facility	Proactive UICC: ACTIVATE
+30	6	1	facility	Proactive UICC: GEOGRAPHICAL LOCATION REQUEST
+30	7	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (Broadcast Network Information) (i.e. class "o" is supported)
+30	8	1	facility	Steering of Roaming for I-WLAN REFRESH support
+31	1	1	facility	Proactive UICC: Contactless State Changed (if class "r" is supported)
+31	2	1	facility	Support of CSG cell discovery
+31	3	1	facility	Confirmation parameters supported for OPEN CHANNEL in Terminal Server Mode (if classes "e" and "k" are supported)
+31	4	1	facility	Communication Control for IMS
+31	5	1	facility	Support of CAT over the modem interface (if class "s" is supported)
+31	6	1	facility	Support for Incoming IMS Data event
+31	7	1	facility	Support for IMS Registration event
+31	8	1	facility	Proactive UICC: Profile Container, Envelope Container, COMMAND CONTAINER and ENCAPSULATED SESSION CONTROL (if class "u" is supported)
+32	1	1	facility	Support of IMS as a bearer for BIP
+32	2	1	facility	Support of PROVIDE LOCAL INFORMATION, H(e)NB IP address
+32	3	1	facility	Support of PROVIDE LOCAL INFORMATION, H(e)NB surrounding macrocells
+32	4	1	facility	Launch parameters supported for OPEN CHANNEL in Terminal Server Mode
+32	5	1	facility	Direct communication channel supported for OPEN CHANNEL in Terminal Server Mode
+32	6	1	facility	Proactive UICC: Security for Profile Container, Envelope Container, COMMAND CONTAINER and ENCAPSULATED SESSION CONTROL (if classes "u" and "x" are supported)
+32	7	1	ecat-only	CAT service list for eCAT client
+32	8	1	facility	Support of refresh enforcement policy
+33	1	1	facility	Support of DNS server address request for OPEN CHANNEL related to packet data service bearer (if classes "e" and "aa" are supported)
+33	2	1	facility	Support of Network Access Name reuse indication for CLOSE CHANNEL related to packet data service bearer (if classes "e" and "z" are supported)
+33	3	1	facility	Event: Poll Interval Negotiation (i.e. class "ad" is supported)
+33	4	1	facility	ProSe usage information reporting
+33	5	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (Supported Radio Access Technologies)
+33	6	1	facility	Event: WLAN Access status
+33	7	1	facility	WLAN bearer support
+33	8	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (WLAN identifier of the current WLAN connection)
+34	1	1	facility	URI support for SEND SHORT MESSAGE
+34	2	1	facility	IMS URI supported for SET UP CALL
+34	3	1	facility	Media Type "Voice" supported for SET UP CALL and Call Control by USIM
+34	4	1	facility	Media Type "Video" supported for SET UP CALL and Call Control by USIM
+34	5	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (E-UTRAN Timing Advance Information)
+34	6	1	facility	REFRESH with "eUICC Profile State Change" mode
+34	7	1	facility	Extended Rejection Cause Code in Event: Network Rejection for E-UTRAN
+34	8	1	deprecated	Deprecated, bit = 0
+35	1	1	facility	Proactive UICC: GET INPUT (Variable Time out)
+35	2	1	facility	Data Connection Status Change Event support - PDP Connection
+35	3	1	facility	Data Connection Status Change Event support - PDN Connection
+35	4	1	facility	REFRESH with "Application Update" mode (i.e. class "af" is supported)
+35	5	1	facility	Proactive UICC: LSI COMMAND with "Proactive session request" (i.e. class "al" is supported)
+35	6	1	facility	Proactive UICC: LSI COMMAND with "UICC Platform Reset" (i.e. class "am" is supported)
+35	7	2	rfu	RFU, bit = 0
+36	1	1	facility	Data Connection Status Change Event support - PDU Connection
+36	2	1	facility	Event: Network Rejection for NG-RAN
+36	3	1	facility	Non-IP Data Delivery support (if class "e" and class "ai" are supported)
+36	4	1	facility	Support of PROVIDE LOCAL INFORMATION, Slice(s) information
+36	5	1	facility	REFRESH "Steering of Roaming" SOR-CMCI parameter support
+36	6	1	facility	Event: Network Rejection for Satellite NG-RAN
+36	7	1	facility	Support of CAG feature (if class "ag" is supported)
+36	8	1	facility	Event: Slices Status Change (if class "ah" is supported)
+37	1	1	facility	Support of PROVIDE LOCAL INFORMATION, Rejected Slice(s) Information
+37	2	1	facility	Support of Extended information for PLI (Location Information), Event: Location Status, Event: Network Rejection
+37	3	1	facility	Support of chaining of PLI/Envelope commands
+37	4	1	facility	5G ProSe usage information reporting (used only if class "e" is supported)
+37	5	4	future	Reserved by 3GPP (for future usage)
+38	1	8	future	Reserved by 3GPP (for future usage)
+39	1	1	facility	Proactive UICC: PROVIDE LOCAL INFORMATION (NG-RAN/Satellite NG-RAN Timing Advance Information)
+39	2	7	future	Reserved by 3GPP (for future usage)

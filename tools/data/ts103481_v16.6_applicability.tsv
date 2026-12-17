@@ -1,0 +1,101 @@
+# TS 103 481 v16.6 Table 4.2 a) (pages 18 to 23): clause, release, status (the same in the six columns Rel-11 to Rel-16), title. Read by tools/ts103481_spec.py; not edited by hand.
+6.2.2.1	Rel-11	M	Test case 1: A command session with C-APDU TLV Structure with definite length coding
+6.2.2.2	Rel-11	M	Test case 2: A command session containing multiple commands with C-APDU TLV Structure with definite length coding - Bad Format
+6.2.2.3	Rel-11	M	Test case 3: A command session with C-APDU TLV Structure with indefinite length coding
+6.2.2.4	Rel-11	M	Test case 4: A command session with C-APDU TLV Structure with indefinite length coding - Bad Format
+6.2.2.5	Rel-11	M	Test case 5: A command session with Immediate Action TLV Structure with definite length coding - Normal Format
+6.2.2.6	Rel-11	M	Test case 6: A command session with Immediate Action TLV Structure with definite length coding - Referenced Format
+6.2.2.7	Rel-11	C011	Test case 7: A command session with Immediate Action TLV Structure with definite length coding - Immediate Action Error
+6.2.2.8	Rel-11	M	Test case 8: A command session with Immediate Action TLV Structure with indefinite length coding - Normal Format
+6.2.2.9	Rel-11	M	Test case 9: A command session with Immediate Action TLV Structure with indefinite length coding - Referenced Format
+6.2.2.10	Rel-11	C011	Test case 10: A command session with Immediate Action TLV Structure with indefinite length coding - Immediate Action Error
+6.2.2.11	Rel-11	M	Test case 11: A command session with Error Action TLV Structure with definite length coding - normal format
+6.2.2.12	Rel-11	M	Test case 12: A command session with Error Action TLV Structure with definite length coding - Referenced format
+6.2.2.13	Rel-11	M	Test case 13: A command session with Error Action TLV Structure with indefinite length coding - Normal format
+6.2.2.14	Rel-11	M	Test case 14: A command session with Error Action TLV Structure with indefinite length coding - Referenced format
+6.2.2.15	Rel-11	C021	Test case 15: A command session with Script Chaining TLV Structure with definite length coding
+6.2.2.16	Rel-11	C021	Test case 16: A command session with Script Chaining TLV Structure with definite length coding (Script Chaining Error)
+6.2.2.17	Rel-11	C021	Test case 17: A command session with Script Chaining TLV Structure with indefinite length coding
+6.2.2.18	Rel-11	C021	Test case 18: A command session with Script Chaining TLV Structure with indefinite length coding (Script Chaining Error)
+6.4.1.1	Rel-11	C012	Test case 1: A command session with a single SELECT command. Check access to the file tree
+6.4.1.2	Rel-11	C012	Test case 2: A command session with multiple commands (SELECT, UPDATE BINARY, READ BINARY)
+6.4.1.3	Rel-11	C012	Test case 3: A command session with multiple commands (SEARCH RECORD, UPDATE RECORD, INCREASE, READ RECORD)
+6.4.1.4	Rel-11	C023	Test case 4: A command session with multiple commands (SET DATA, RETRIEVE DATA)
+6.4.1.5	Rel-11	C012	Test case 5: A command session with multiple commands (ACTIVATE FILE, DEACTIVATE FILE)
+6.4.1.6	Rel-11	C012	Test case 6: A command session with multiple commands (VERIFY PIN, CHANGE PIN)
+6.4.1.7	Rel-11	C012	Test case 7: A command session with multiple commands (DISABLE PIN, ENABLE PIN)
+6.4.1.8	Rel-11	C012	Test case 8: A command session with multiple commands (UNBLOCK PIN)
+6.4.1.9	Rel-11	C012	Test case 5: A command session with multiple commands (CREATE FILE, RESIZE FILE, DELETE FILE)
+6.4.2.1	Rel-11	M	Test case 1: A command session with a single SELECT command. Check access to the file tree
+6.4.2.2	Rel-11	M	Test case 2: A command session with multiple commands (SELECT, UPDATE BINARY, READ BINARY)
+6.4.2.3	Rel-11	M	Test case 3: A command session with multiple commands (SEARCH RECORD, UPDATE RECORD, INCREASE, READ RECORD)
+6.4.2.4	Rel-11	C022	Test case 4: A command session with multiple commands (SET DATA, RETRIEVE DATA)
+6.4.2.5	Rel-11	M	Test case 5: A command session with multiple commands (ACTIVATE FILE, DEACTIVATE FILE)
+6.4.2.6	Rel-11	M	Test case 6: A command session with multiple commands (VERIFY PIN, CHANGE PIN)
+6.4.2.7	Rel-11	M	Test case 7: A command session with multiple commands (DISABLE PIN, ENABLE PIN)
+6.4.2.8	Rel-11	M	Test case 8: A command session with multiple commands (UNBLOCK PIN)
+6.4.2.9	Rel-11	M	Test case 9: A command session with multiple commands (CREATE FILE, RESIZE FILE, DELETE FILE)
+6.5.1.1	Rel-11	M	Test case 1: DELETE command
+6.5.2.1	Rel-11	M	Test case 1: SET STATUS command within a command session
+6.5.3.1.1	Rel-11	M	Test case 1: INSTALL [for load] as a single command in the session
+6.5.3.1.2	Rel-11	M	Test case 2: INSTALL[for load] with memory management parameters
+6.5.3.2.1	Rel-11	C017	Test case 1: INSTALL[for install] with SIM File Access and Toolkit Application Specific Parameters
+6.5.3.2.2	Rel-11	C017	Test case 2: INSTALL[for install] with UICC System Specific Parameters and SIM File Access and Toolkit Application Specific Parameters
+6.5.3.2.3	Rel-11	M	Test case 3: INSTALL[for install] with UICC System Specific Parameter "UICC Toolkit Application specific parameters field"
+6.5.3.2.4	Rel-11	M	Test case 4: INSTALL[for install] with UICC System Specific Parameter "UICC Access Application specific parameters field"
+6.5.3.2.5	Rel-11	M	Test case 5: INSTALL[for install] with UICC System Specific Parameter "UICC Administrative Access Application specific parameters field"
+6.5.3.2.6	Rel-11	M	Test case 6: INSTALL[for install] with UICC System Specific Parameter "UICC Access Application specific parameters field" and "UICC Administrative Access Application specific parameters field" for the same ADF
+6.5.3.2.7	Rel-11	M	Test case 7: INSTALL[for install] with UICC System Specific Parameter "UICC Access Application specific parameters field" and "UICC Administrative Access Application specific parameters field" for the same UICC file system
+6.5.3.2.8	Rel-11	C017	Test case 8: INSTALL[for install] with the maximum number of timers required for SIM Toolkit Application Specific Parameters set too high ('09')
+6.5.3.2.9	Rel-11	M	Test case 9: INSTALL[for install] with the maximum number of timers required for UICC Toolkit Application Specific Parameters set too high ('09')
+6.5.3.2.10	Rel-11	C017	Test case 10: INSTALL[for install] with the maximum number of channels required for SIM Toolkit Application Specific Parameters set too high ('08')
+6.5.3.2.11	Rel-11	M	Test case 11: INSTALL[for install] with the maximum number of channels required for UICC Toolkit Application Specific Parameters set too high ('08')
+6.5.3.2.12	Rel-11	M	Test case 12: INSTALL[for install] with the maximum number of services required for UICC Toolkit Application Specific Parameters set too high ('09')
+6.5.3.2.13	Rel-11	C017	Test case 13: INSTALL[for install] with requested item identifier for SIM Toolkit Application Specific Parameters set to '128' (invalid value)
+6.5.3.2.14	Rel-11	M	Test case 14: INSTALL[for install] with requested item identifier for UICC Toolkit Application Specific Parameters set to '128' (invalid value)
+6.5.3.2.15	Rel-11	C018	Test case 15: INSTALL[for install] with Minimum Security Level field of SIM Toolkit Application different from zero
+6.5.3.2.16	Rel-11	C001	Test case 16: INSTALL[for install] with Minimum Security Level field of UICC Toolkit Application different from zero
+6.5.3.2.17	Rel-11	C018	Test case 17: INSTALL[for install] with SPI1 insufficient for Minimum Security Level field of SIM Toolkit Application
+6.5.3.2.18	Rel-11	C001	Test case 18: INSTALL[for install] with SPI1 insufficient for Minimum Security Level field of UICC Toolkit Application
+6.5.3.2.19	Rel-11	C017	Test case 19: INSTALL[for install] SIM Toolkit Applications with Access Domain Parameter equal to '00' and 'FF'
+6.5.3.2.20	Rel-11	M	Test case 20: INSTALL[for install] UICC Toolkit Applications with Access Domain Parameter equal to '00' and 'FF'
+6.5.3.2.21	Rel-11	C017	Test case 21: INSTALL[for install] SIM Toolkit Application with Access Domain Parameter equal to '00' and access condition set to 'NEVER'
+6.5.3.2.22	Rel-11	M	Test case 22: INSTALL[for install] UICC Toolkit Application with Access Domain Parameter equal to '00' and access condition set to 'NEVER'
+6.5.3.2.23	Rel-11	C017	Test case 23: INSTALL[for install] SIM Toolkit Application with Access Domain Parameter not supported
+6.5.3.2.24	Rel-11	M	Test case 24: INSTALL[for install] UICC Toolkit Application with Access Domain Parameter not supported
+6.5.3.2.25	Rel-11	M	Test case 25: INSTALL[for install] UICC Toolkit Application with Access Domain Parameter equal to '02'
+6.5.3.2.26	Rel-11	C017	Test case 26: INSTALL[for install] SIM Toolkit Applications with Access Domain Parameter equal to '00' - independency from the CHV status at UICC-Terminal interface
+6.5.3.2.27	Rel-11	M	Test case 27: INSTALL[for install] UICC Toolkit Applications with Access Domain Parameter equal to '00' - independency from the PIN status at UICC-Terminal interface
+6.5.3.2.28	Rel-11	C017	Test case 28: INSTALL[for install] of SIM Toolkit Applications with different Priority levels
+6.5.3.2.29	Rel-11	M	Test case 29: INSTALL[for install] of UICC Toolkit Applications with different Priority levels
+6.5.3.2.30	Rel-11	C017	Test case 30: INSTALL[for install] SIM Toolkit Applets with same Priority levels
+6.5.3.2.31	Rel-11	M	Test case 31: INSTALL[for install] UICC Toolkit Applets with same Priority levels
+6.5.3.2.32	Rel-11	C018	Test case 32: INSTALL[for install] two SIM Toolkit Applications with identical TAR value
+6.5.3.2.33	Rel-11	C001	Test case 33: INSTALL[for install] two UICC Toolkit Applications with identical TAR value
+6.5.3.2.34	Rel-11	C018	Test case 34: INSTALL[for install] SIM Toolkit Application with multiple TAR values
+6.5.3.2.35	Rel-11	C001	Test case 35: INSTALL[for install] UICC Toolkit Application with multiple TAR values
+6.5.3.2.36	Rel-11	C019	Test case 36: INSTALL[for install] SIM Toolkit Application without TAR value in the Install parameters, the AID contains TAR value
+6.5.3.2.37	Rel-11	C002	Test case 37: INSTALL[for install] UICC Toolkit Application without TAR value in the Install parameters, the AID contains TAR value
+6.5.3.2.38	Rel-11	C003	Test case 38: INSTALL[for install] for contactless application with Reader mode protocol data type A
+6.5.3.2.39	Rel-11	C004	Test case 39: INSTALL[for install] for contactless application with Reader mode protocol data type B
+6.5.3.2.40	Rel-11	C020	Test case 40: INSTALL[for install] for contactless application with Card Emulation mode
+6.5.3.2.41	Rel-11	C013	Test case 41: INSTALL[for install] with UICC System Specific Parameter "UICC Toolkit Application specific parameters field" and "UICC Toolkit parameters DAP" - DAP is calculated with DES
+6.5.3.2.42	Rel-11	C014	Test case 42: INSTALL[for install] with UICC System Specific Parameter "UICC Toolkit Application specific parameters field" and "UICC Toolkit parameters DAP" - DAP is calculated with AES
+6.5.3.2.43	Rel-11	C015	Test case 43: INSTALL[for install] UICC Toolkit Applications with Access Domain DAP using DES algorithm
+6.5.3.2.44	Rel-11	C016	Test case 44: INSTALL[for install] UICC Toolkit Applications with Access Domain DAP using AES algorithm
+6.5.4.1	Rel-11	C009	Test case 1: LOAD with DES for DAP verification
+6.5.5.1	Rel-11	M	Test case 1: PUT KEY - create new 3DES 2 keys
+6.5.5.2	Rel-11	M	Test case 2: PUT KEY - create new 3DES 3 keys
+6.5.5.4	Rel-11	M	Test case 4: PUT KEY - create new 16 bytes AES keys
+6.5.5.5	Rel-11	M	Test case 5: PUT KEY - create new 24 bytes AES keys
+6.5.5.6	Rel-11	M	Test case 6: PUT KEY - create new 32 bytes AES keys
+6.5.6.1	Rel-11	M	Test case 1: GET STATUS with different P1 values
+6.5.6.2	Rel-11	C008	Test case 2: GET STATUS with optional P1 values
+6.5.6.3	Rel-11	M	Test case 3: GET STATUS returns Menu Entries in the LOCKED state
+6.5.7.1	Rel-11	M	Test case 1: GET DATA for ISD
+6.5.7.2	Rel-11	M	Test case 2: GET DATA for APSD
+6.5.8.1	Rel-11	FFS	Test case 1: STORE DATA
+6.5.8.2	Rel-11	FFS	Test case 2: STORE DATA with a Forbidden Load File List
+6.6.2.1	Rel-11	C005	Test case 1: Send Secured Data (READ BINARY) using Expanded and Compact format with the same TAR value
+6.6.2.2	Rel-11	C005	Test case 2: Send Secured Data (READ BINARY) using Expanded and Compact format with the same TAR value
+6.6.2.3	Rel-11	C005	Test case 3: PUSH Command, PoR required - No Error

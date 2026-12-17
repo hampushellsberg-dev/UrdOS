@@ -1,0 +1,47 @@
+# The rows of design/coverage.tsv that the sheet holds built or in part by functions this release has (SEMS and its keys,
+# the domains' INSTALL and GET STATUS, the ELF Upgrade's session), whose only tests are suites that run only in a build
+# with an applet runtime: they load a runtime's test load files (tests/rt_fixture.h). Not tested for this release: the
+# applet runtime is off by default and the workstation gate builds without it (URDOS_GATE_APPLET_RUNTIME=true gives the
+# runtime's form, a report); the card path behind them (an applet loaded, installed and selected) is shown with VefrRT 1.0.0.
+# tools/gen_docs.py reads it when the default of the meson option applet_runtime is false and marks each row on the
+# implementation status page as not tested for this release; the sheet's status words stay.
+# suites: the suites of tests/ the row's text names, space-separated. Rows in sheet order; none is also in
+# tools/data/applet_runtime_rows.tsv.
+id	suites
+A34	tests/test_sd_install.c
+A61	tests/test_sd_install.c
+A163	tests/test_sd_install.c
+A264	tests/test_sd_load.c
+A277	tests/test_sd_load.c tests/test_sd_install.c
+A278	tests/test_sems_k47.c
+A284	tests/test_sd_install.c
+A445	tests/test_sems_ccm.c
+A452	tests/test_sems_k47.c
+A453	tests/test_sems_k47.c
+A457	tests/test_sems_k47.c
+A458	tests/test_sems_k47.c
+A460	tests/test_sems_ccm.c
+A462	tests/test_sems_ccm.c
+A463	tests/test_sems_ccm.c
+A464	tests/test_sems_ccm.c
+A466	tests/test_sems_ccm.c
+A467	tests/test_sems_ccm.c
+A468	tests/test_sems_ccm.c
+A469	tests/test_sems_ccm.c
+A472	tests/test_sems_ccm.c
+A474	tests/test_sems_k47.c
+A475	tests/test_sems_k47.c
+A477	tests/test_sems_k47.c
+A480	tests/test_sems_k47.c
+A495	tests/test_sd_install.c
+A514	tests/test_sd_install.c
+A577	tests/test_sems_k47.c
+A578	tests/test_sems_k47.c
+A687	tests/test_sems_k47.c
+A688	tests/test_sems_k47.c
+A689	tests/test_sems_k47.c
+A690	tests/test_sems_k47.c
+A691	tests/test_sems_k47.c
+A692	tests/test_sems_k47.c
+A693	tests/test_sems_k47.c
+A694	tests/test_sems_k47.c

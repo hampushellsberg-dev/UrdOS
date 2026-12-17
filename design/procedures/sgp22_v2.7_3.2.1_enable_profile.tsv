@@ -1,0 +1,14 @@
+# GSMA SGP.22 v2.7 clause 3.2.1 Enable Profile (Figure 15), the Local Profile
+# Management the IoT procedures of SGP.32 v1.3 clauses 3.4.1 and 5.13.1 refer to,
+# with ES10c.EnableProfile (clause 5.7.16) for an SGP.22 LUId. Pages 93 to 97.
+step	actor	receives	checks	produces	results	page	verdict	code	test
+0, 1	LPAd, Device	-	-	the End User's choice; the application sessions terminated, the logical channels closed	-	p094	others	-	-
+2	LPAd	-	-	ES10c.EnableProfile with the refreshFlag	-	p094	others	-	-
+2 card	ISD-R	EnableProfileRequest 'BF31' (iccid or isdpAid, refreshFlag)	ES10c is enabled only for a Device that declared a LUId (clause 3.4.2); a proactive session ongoing without refreshFlag: catBusy	-	enableResult=catBusy(5)	p094	card	core/src/isdr.c:1273 (enable_profile); core/src/isdr.c:1287-1288 (URDOS_ES10_ENABLE_CAT_BUSY)	tests/test_es10c.c:test_refusals
+3	ISD-R	the target Profile	found, and in Disabled state	-	enableResult=iccidOrAidNotFound(1); enableResult=profileNotInDisabledState(2)	p094	card	core/src/isdr.c:1308-1312 (URDOS_ES10_ENABLE_PROFILE_NOT_IN_DISABLED_STATE)	tests/test_es10c.c:test_refusals
+4	ISD-R	the enabled Profile's PPR1, the target not a Test Profile nor a Provisioning Profile	"Disabling not allowed"	-	enableResult=disallowedByPolicy(3)	p094	card	core/src/isdr.c:1329-1332 (URDOS_ES10_ENABLE_DISALLOWED_BY_POLICY)	tests/test_es10c.c:test_refusals
+5	ISD-R	a Test Profile enabled	the target another Test Profile or the Operational Profile enabled before	-	enableResult=wrongProfileReenabling(4)	p094	card	core/src/isdr.c:1343-1347 (URDOS_ES10_ENABLE_WRONG_PROFILE_REENABLING)	tests/test_es10c.c:test_test_profiles
+6-8	ISD-R	refreshFlag set	-	OK returned; REFRESH; on the Terminal Response or after the RESET the enabled Profile disabled and the target enabled	enableResult=ok(0)	p094	card	core/src/isdr.c:1157 (switch_to); core/src/isdr.c:1176 (urdos_isdr_issue_refresh)	tests/test_es10c.c:test_refresh_profile_state_change; tests/test_es10c.c:test_refresh_at_the_reset
+9, 10	ISD-R	refreshFlag not set	-	the enabled Profile disabled and the target enabled now; OK returned	enableResult=ok(0); enableResult=undefinedError(127) when the switch fails	p094	card	core/src/isdr.c:1381-1382 (switch_to)	tests/test_es10c.c:test_switch_on_a_channel; tests/test_es10c.c:test_switch_on_the_basic_channel
+-	ISD-R	-	-	the Notifications of the disable and of the enable, as configured (clause 3.5)	OtherSignedNotification notificationDisable, notificationEnable	p114	card	core/src/isdr.c:1136 (urdos_isdr_notify_switch)	tests/test_es10c.c:test_notifications
+11, 12	Device, baseband	-	-	caches discarded, the UICC activation with TERMINAL PROFILE; the network attach; no fall-back to the previous Profile	-	p094	others	-	-

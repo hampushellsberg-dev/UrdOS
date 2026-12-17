@@ -1,0 +1,29 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# -----------------------------------------------------------------------------
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program. If not, see <https://www.gnu.org/licenses/>.
+#
+# Copyright (c) 2026 1oT OÜ. Authored by Hampus Hellsberg.
+# -----------------------------------------------------------------------------
+
+# The applet runtime that lets the card take applets in CAP form: VefrRT, its own repository under Apache-2.0, built as
+# the meson subproject urdos-rt when the meson option applet_runtime is on. It is off by default in UrdOS 1.0.0, whose
+# card installs no applet. meson.build calls the subproject only while subprojects/urdos-rt holds a meson.build, so a
+# setup never fetches it; "meson subprojects download urdos-rt" fetches it into that folder. No VefrRT release is
+# pinned yet: revision head is meson's form for the repository's default branch. The release of UrdOS that takes
+# VefrRT 1.0.0 pins its tag v1.0.0 here and turns the option on.
+[wrap-git]
+url = https://github.com/hampushellsberg-dev/VefrRT.git
+revision = head
+depth = 1
+directory = urdos-rt

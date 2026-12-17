@@ -1,0 +1,61 @@
+urdos-provision 1
+# The card of the frozen images of store format 3 (tests/test_store_v3.c, tools/store_v3_images.py): a profile in the
+# shape of a TS.48 test profile (an MF with its EFs, DF.TELECOM with a link, a USIM with its subscription EFs, a cyclic
+# counter file and a BER-TLV EF, DF.5GS, an ISIM), written here line by line with test identities only: ICCID 8988...,
+# IMSI 001 01 ..., names under example.test. No profile package went into it.
+# Frozen with the images: a change to this file is a change of the images, and tools/store_v3_images.py refuses it.
+# PIN state: PIN 1 enabled with one of its three tries used, PUK 81 with one of ten used.
+# Counters: EF.ACM a cyclic file of three records; Milenage's sequence numbers and the limit on AUTHENTICATE; an SCP80
+# key set's replay counter.
+mf   arr=2F06:01 lcs=05 pins=010A0B shareable=1
+ef   2FE2 in=3F00 type=tr size=10 sfi=2 arr=2F06:03 lcs=05 special=40 shareable=1 data=98880203000000003015
+ef   2F00 in=3F00 type=lf reclen=24 records=2 sfi=30 arr=2F06:02 lcs=05 special=40 shareable=1 data=61124F0CA0000000871002FF49FF058950045553494DFFFF61124F0CA0000000871004FF49FF058950044953494DFFFF
+ef   2F06 in=3F00 type=lf reclen=16 records=4 sfi=fid arr=2F06:02 lcs=05 special=40 shareable=1 data=8001019000FFFFFFFFFFFFFFFFFFFFFF8001019000800102A40683010A9501088001019000FFFFFFFFFFFFFFFFFFFFFF8001019000800102A406830101950108
+ef   2F05 in=3F00 type=tr size=6 sfi=fid arr=2F06:04 lcs=05 special=40 shareable=1 data=656EFFFFFFFF
+ef   2F08 in=3F00 type=tr size=5 sfi=8 arr=2F06:02 lcs=05 special=40 shareable=1 data=3C3C000000
+puk  01 in=3F00 max=10 left=10 value=3131313131313131
+pin  01 in=3F00 enabled=1 change=1 statechange=1 max=3 left=2 puk=01 value=31323334FFFFFFFF
+pin  0A in=3F00 enabled=1 change=1 statechange=0 max=10 left=10 puk=none value=3535353535353535
+pin  0B in=3F00 enabled=1 change=1 statechange=0 max=10 left=10 puk=none value=3636363636363636
+adf  7FD0 name=A0000000871002FF49FF0589 arr=2F06:01 lcs=05 pins=81010A0B shareable=1
+ef   6F06 in=3F00/7FD0 type=lf reclen=22 records=3 sfi=fid arr=6F06:01 lcs=05 special=00 shareable=1 data=8001019000FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF800101A406830101950108800102A406830101950108800101A406830101950108800102A406830181950108
+ef   6F07 in=3F00/7FD0 type=tr size=9 sfi=7 arr=6F06:02 lcs=05 special=00 shareable=1 data=080910100000001032
+ef   6FAD in=3F00/7FD0 type=tr size=4 sfi=3 arr=6F06:01 lcs=05 special=00 shareable=1 data=00000002
+ef   6F38 in=3F00/7FD0 type=tr size=8 sfi=4 arr=6F06:01 lcs=05 special=00 shareable=1 data=9E6B1C2300000000
+ef   6F46 in=3F00/7FD0 type=tr size=17 sfi=none arr=6F06:01 lcs=05 special=00 shareable=1 data=015572644F532074657374FFFFFFFFFFFF
+ef   6F78 in=3F00/7FD0 type=tr size=2 sfi=none arr=6F06:01 lcs=05 special=00 shareable=1 data=0200
+ef   6F7E in=3F00/7FD0 type=tr size=11 sfi=11 arr=6F06:02 lcs=05 special=00 shareable=1 data=FFFFFFFF00F1100000FF01
+ef   6F08 in=3F00/7FD0 type=tr size=33 sfi=8 arr=6F06:02 lcs=05 special=00 shareable=1 data=07FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+ef   6F3B in=3F00/7FD0 type=lf reclen=5 records=2 sfi=fid arr=6F06:03 lcs=05 special=00 shareable=1 data=11111111112222222222
+ef   6F39 in=3F00/7FD0 type=cy reclen=3 records=3 sfi=none arr=6F06:02 lcs=05 special=80 shareable=1 data=000105000100000042
+ef   6F42 in=3F00/7FD0 type=lf reclen=28 records=1 sfi=fid arr=6F06:02 lcs=05 special=00 shareable=1 data=FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+ef   6FF0 in=3F00/7FD0 type=bt size=64 max=128 sfi=none arr=6F06:02 lcs=05 special=00 shareable=1 data=8104123456789F2103AABBCC
+df   5FC0 in=3F00/7FD0 arr=6F06:01 lcs=05 pins=81010A0B shareable=1
+ef   4F0A in=3F00/7FD0/5FC0 type=tr size=4 sfi=10 arr=6F06:01 lcs=05 special=00 shareable=1 data=F0FFFFFF
+puk  81 in=3F00/7FD0 max=10 left=9 value=3232323232323232
+pin  81 in=3F00/7FD0 enabled=1 change=1 statechange=0 max=3 left=3 puk=81 value=39393939FFFFFFFF
+adf  7FB0 name=A0000000871004FF49FF0589 arr=2F06:01 lcs=05 pins=81010A0B shareable=1
+ef   6F06 in=3F00/7FB0 type=lf reclen=22 records=2 sfi=fid arr=6F06:01 lcs=05 special=00 shareable=1 data=8001019000FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF800101A406830101950108800102A406830101950108
+ef   6F02 in=3F00/7FB0 type=tr size=23 sfi=2 arr=6F06:02 lcs=05 special=00 shareable=1 data=80157573657240696D732E6578616D706C652E74657374
+ef   6F03 in=3F00/7FB0 type=tr size=18 sfi=5 arr=6F06:02 lcs=05 special=00 shareable=1 data=8010696D732E6578616D706C652E74657374
+ef   6F04 in=3F00/7FB0 type=lf reclen=32 records=1 sfi=4 arr=6F06:02 lcs=05 special=00 shareable=1 data=80197369703A7573657240696D732E6578616D706C652E74657374FFFFFFFFFF
+ef   6FAD in=3F00/7FB0 type=tr size=3 sfi=3 arr=6F06:01 lcs=05 special=00 shareable=1 data=000000
+pin  81 in=3F00/7FB0 enabled=0 change=1 statechange=0 max=3 left=3 puk=none value=38383838FFFFFFFF
+aka  in=3F00/7FD0 algorithm=1 options=00 key=465B5CE8B199B49FAA5F0A2EE238A6BC opc=CD63CB71954A9F4E48A5994E37A02BAF sqn_init=000000000400000000000821000000000C42000000001063000000001484000000001805000000001C26000000002047000000002468000000002889000000002C0A00000000302B00000000344C00000000386D000000003C8E00000000400F000000004430000000004851000000004C72000000005093000000005414000000005835000000005C56000000006077000000006498000000006819000000006C3A00000000705B00000000747C00000000789D000000007C1E00000000803F
+aka  in=3F00/7FB0 map=3F00/7FD0 options=06
+authmax max=000100
+df   7F10 in=3F00 arr=2F06:01 lcs=05 pins=010A0B shareable=1
+ef   6F06 in=3F00/7F10 type=lf reclen=22 records=2 sfi=fid arr=2F06:02 lcs=05 special=40 shareable=1 data=8001019000FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF800101A406830101950108800102A406830181950108
+link 6F3B in=3F00/7F10 to=3F00/7FD0/6F3B sfi=none arr=6F06:02 lcs=05
+sd   index=0 aid=A000000151000000 privileges=82DC00 lcs=0F
+key  sd=0 version=01 id=01 type=88 mac=08 data=000102030405060708090A0B0C0D0E0F counter=0000000102
+key  sd=0 version=01 id=02 type=88 mac=08 data=101112131415161718191A1B1C1D1E1F
+key  sd=0 version=30 id=01 type=88 mac=08 data=404142434445464748494A4B4C4D4E4F
+key  sd=0 version=30 id=02 type=88 mac=08 data=505152535455565758595A5B5C5D5E5F
+key  sd=0 version=30 id=03 type=88 mac=08 data=606162636465666768696A6B6C6D6E6F
+rfm  index=0 aid=A00000055910100002 sd=0 tars=B00140 msl=02 uicc=00 admin=00 adf=A0000000871002FF49FF0589 adfaccess=00 adfadmin=00
+key  owner=isdr sd=0 version=30 id=01 type=88 mac=08 data=707172737475767778797A7B7C7D7E7F access=00
+key  owner=isdr sd=0 version=30 id=02 type=88 mac=08 data=808182838485868788898A8B8C8D8E8F access=00
+key  owner=isdr sd=0 version=30 id=03 type=88 mac=08 data=909192939495969798999A9B9C9D9E9F access=00
+seed value=5C7A0E31D2894B6F10A3E8C7952D46B0F81C3E6A0B9D2457C83F11E09A6D2B74
+end

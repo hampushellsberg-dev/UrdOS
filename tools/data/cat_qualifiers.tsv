@@ -1,0 +1,67 @@
+# TS 102 223 v18.3 clause 8.6, read by tools/cat_tables.py: the Command Qualifier of each command the card issues (SGP.32 v1.3 Annex A.2 Table 30): command, field ('value', the bits, or 'all'), coding, meaning.
+REFRESH	value	00	NAA Initialization and Full File Change Notification
+REFRESH	value	01	File Change Notification
+REFRESH	value	02	NAA Initialization and File Change Notification
+REFRESH	value	03	NAA Initialization
+REFRESH	value	04	UICC Reset
+REFRESH	value	05	NAA Application Reset, only applicable for a 3G platform
+REFRESH	value	06	NAA Session Reset, only applicable for a 3G platform
+REFRESH	value	07	Reserved by 3GPP ("Steering of Roaming" REFRESH support)
+REFRESH	value	08	Reserved by 3GPP (Steering of Roaming for I-WLAN)
+REFRESH	value	09	eUICC Profile State Change
+REFRESH	value	0A	Application Update
+REFRESH	value	0B-FF	reserved values
+SET UP EVENT LIST	all	-	RFU
+SEND SHORT MESSAGE	bits 1	0	packing not required
+SEND SHORT MESSAGE	bits 1	1	SMS packing by the terminal required
+SEND SHORT MESSAGE	bits 2-8	-	RFU
+PROVIDE LOCAL INFORMATION	value	00	Location Information according to current NAA
+PROVIDE LOCAL INFORMATION	value	01	IMEI of the terminal
+PROVIDE LOCAL INFORMATION	value	02	Network Measurement results according to current NAA
+PROVIDE LOCAL INFORMATION	value	03	Date, time and time zone
+PROVIDE LOCAL INFORMATION	value	04	Language setting
+PROVIDE LOCAL INFORMATION	value	05	Reserved for GSM
+PROVIDE LOCAL INFORMATION	value	06	Access Technology (single access technology)
+PROVIDE LOCAL INFORMATION	value	07	ESN of the terminal
+PROVIDE LOCAL INFORMATION	value	08	IMEISV of the terminal
+PROVIDE LOCAL INFORMATION	value	09	Search Mode
+PROVIDE LOCAL INFORMATION	value	0A	Charge State of the Battery (if class "g" is supported)
+PROVIDE LOCAL INFORMATION	value	0B	MEID of the terminal
+PROVIDE LOCAL INFORMATION	value	0C	reserved for 3GPP (current WSID)
+PROVIDE LOCAL INFORMATION	value	0D	Broadcast Network information according to current Broadcast Network Technology used
+PROVIDE LOCAL INFORMATION	value	0E	Multiple Access Technologies
+PROVIDE LOCAL INFORMATION	value	0F	Location Information for multiple access technologies
+PROVIDE LOCAL INFORMATION	value	10	Network Measurement results for multiple access technologies
+PROVIDE LOCAL INFORMATION	value	11	reserved for 3GPP (CSG ID list and corresponding HNB name)
+PROVIDE LOCAL INFORMATION	value	12	reserved for 3GPP (H(e)NB IP address)
+PROVIDE LOCAL INFORMATION	value	13	reserved for 3GPP (H(e)NB surrounding macrocells)
+PROVIDE LOCAL INFORMATION	value	14	reserved for 3GPP (current WLAN identifier)
+PROVIDE LOCAL INFORMATION	value	15	reserved for 3GPP (slices information)
+PROVIDE LOCAL INFORMATION	value	16	reserved for 3GPP (CAG information list and the corresponding human-readable network name per CAG ID)
+PROVIDE LOCAL INFORMATION	value	17	reserved for 3GPP (rejected slices information)
+PROVIDE LOCAL INFORMATION	value	18	reserved for 3GPP (for future usage)
+PROVIDE LOCAL INFORMATION	value	19	reserved for 3GPP (for future usage)
+PROVIDE LOCAL INFORMATION	value	1A	Supported Radio Access Technologies
+PROVIDE LOCAL INFORMATION	value	1B-FF	Reserved
+TIMER MANAGEMENT	bits 1-2	00	start
+TIMER MANAGEMENT	bits 1-2	01	deactivate
+TIMER MANAGEMENT	bits 1-2	10	get current value
+TIMER MANAGEMENT	bits 1-2	11	RFU
+TIMER MANAGEMENT	bits 3-8	-	RFU
+OPEN CHANNEL	bits 1	0	on demand link establishment
+OPEN CHANNEL	bits 1	1	immediate link establishment
+OPEN CHANNEL	bits 2	0	no automatic reconnection
+OPEN CHANNEL	bits 2	1	automatic reconnection
+OPEN CHANNEL	bits 3	0	no background mode
+OPEN CHANNEL	bits 3	1	immediate link establishment in background mode (bit 1 is ignored)
+OPEN CHANNEL	bits 4	0	no DNS server address(es) requested
+OPEN CHANNEL	bits 4	1	DNS server address(es) requested (for packet data service only)
+OPEN CHANNEL	bits 5-8	-	RFU
+CLOSE CHANNEL	bits 1	0	no indication
+CLOSE CHANNEL	bits 1	1	indication to terminal that next CAT command will be OPEN CHANNEL using same Network Access Name and Bearer Description as channel to be closed
+CLOSE CHANNEL	bits 2-8	-	RFU
+RECEIVE DATA	all	-	RFU
+SEND DATA	bits 1	0	store data in Tx buffer
+SEND DATA	bits 1	1	send data immediately
+SEND DATA	bits 2-8	-	RFU
+GET CHANNEL STATUS	all	-	RFU

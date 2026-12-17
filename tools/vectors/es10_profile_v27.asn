@@ -1,0 +1,265 @@
+-- The types of SGP.22 v2.7 that core/src/es10_profile.c decodes and encodes, transcribed from Annex H of the document
+-- (pages 271 to 283; the same text stands in clauses 2.4a.1, 2.5.6, 5.5.2, 5.5.3, 5.7.9 to 5.7.11, 5.7.15 to 5.7.18 and
+-- 5.7.21). tools/vectors/es10_profile.py holds every type here to the page's text and compiles this beside pySim's
+-- module, which is the document's version 2 with other members in places (the script prints where).
+--
+-- Not the page's text, in one place: asn1tools has no information object classes, so OPENTYPE.&typeId is written
+-- OBJECT IDENTIFIER and OPENTYPE.&Type is written ANY in VendorSpecificExtension, as pySim writes them.
+RSPDefinitionsV27 {joint-iso-itu-t(2) international-organizations(23) gsma(146) rsp(1) asn1modules(1) sgp22v2(2)}
+DEFINITIONS
+AUTOMATIC TAGS
+EXTENSIBILITY IMPLIED ::=
+BEGIN
+
+IMPORTS Certificate FROM PKIX1Explicit88 {iso(1) identified-organization(3) dod(6) internet(1) security(5) mechanisms(5) pkix(7) id-mod(0) id-pkix1-explicit(18)};
+
+Octet1 ::= OCTET STRING(SIZE(1))
+Octet16 ::= OCTET STRING (SIZE(16))
+OctetTo16 ::= OCTET STRING (SIZE(1..16))
+Iccid ::= [APPLICATION 26] OCTET STRING (SIZE(10))
+TransactionId ::= OCTET STRING (SIZE(1..16))
+
+PprIds ::= BIT STRING {
+   pprUpdateControl(0),
+   ppr1(1),
+   ppr2(2)
+}
+
+OperatorId ::= SEQUENCE {
+   mccMnc OCTET STRING (SIZE(3)),
+   gid1 OCTET STRING OPTIONAL,
+   gid2 OCTET STRING OPTIONAL
+}
+
+ProfileInstallationResult ::= [55] SEQUENCE {
+   profileInstallationResultData [39] ProfileInstallationResultData,
+   euiccSignPIR EuiccSignPIR
+}
+
+ProfileInstallationResultData ::= [39] SEQUENCE {
+   transactionId[0] TransactionId,
+   notificationMetadata[47] NotificationMetadata,
+   smdpOid OBJECT IDENTIFIER,
+   finalResult [2] CHOICE {
+      successResult SuccessResult,
+      errorResult ErrorResult
+   }
+}
+
+EuiccSignPIR ::= [APPLICATION 55] OCTET STRING
+
+SuccessResult ::= SEQUENCE {
+   aid [APPLICATION 15] OCTET STRING (SIZE (5..16)),
+   simaResponse OCTET STRING
+}
+
+ErrorResult ::= SEQUENCE {
+   bppCommandId BppCommandId,
+   errorReason ErrorReason,
+   simaResponse OCTET STRING OPTIONAL
+}
+
+BppCommandId ::= INTEGER {initialiseSecureChannel(0), configureISDP(1),
+storeMetadata(2), storeMetadata2(3), replaceSessionKeys(4), loadProfileElements(5)}
+
+ErrorReason ::= INTEGER {
+   incorrectInputValues(1),
+   invalidSignature(2),
+   invalidTransactionId(3),
+   unsupportedCrtValues(4),
+   unsupportedRemoteOperationType(5),
+   unsupportedProfileClass(6),
+   scp03tStructureError(7),
+   scp03tSecurityError(8),
+   installFailedDueToIccidAlreadyExistsOnEuicc(9),
+   installFailedDueToInsufficientMemoryForProfile(10),
+   installFailedDueToInterruption(11),
+   installFailedDueToPEProcessingError(12),
+   installFailedDueToDataMismatch(13),
+   testProfileInstallFailedDueToInvalidNaaKey(14),
+   pprNotAllowed(15),
+   installFailedDueToInsufficientMinimumSecurityLevel(31),
+   installFailedDueToServerAddressAbsentInEuiccAllowList(32),
+   installFailedDueToUnknownError(127)
+}
+
+DpProprietaryData ::= SEQUENCE {
+   dpOid OBJECT IDENTIFIER
+}
+
+StoreMetadataRequest ::= [37] SEQUENCE {
+   iccid Iccid,
+   serviceProviderName [17] UTF8String (SIZE(0..32)),
+   profileName [18] UTF8String (SIZE(0..64)),
+   iconType [19] IconType OPTIONAL,
+   icon [20] OCTET STRING (SIZE(0..1024)) OPTIONAL,
+   profileClass [21] ProfileClass DEFAULT operational,
+   notificationConfigurationInfo [22] SEQUENCE OF
+NotificationConfigurationInformation OPTIONAL,
+   profileOwner [23] OperatorId OPTIONAL,
+   profilePolicyRules [25] PprIds OPTIONAL,
+   serviceSpecificDataStoredInEuicc [34] VendorSpecificExtension OPTIONAL,
+   serviceSpecificDataNotStoredInEuicc [35] VendorSpecificExtension OPTIONAL,
+   ecallIndication [123] BOOLEAN OPTIONAL,
+   fallbackAllowed [103] BOOLEAN OPTIONAL,
+   iotSpecificMetadata [100] SEQUENCE {
+   } OPTIONAL
+}
+
+NotificationEvent ::= BIT STRING {
+   notificationInstall(0),
+   notificationEnable(1),
+   notificationDisable(2),
+   notificationDelete(3)
+}
+
+NotificationConfigurationInformation ::= SEQUENCE {
+   profileManagementOperation NotificationEvent,
+   notificationAddress UTF8String
+}
+
+VendorSpecificExtension ::= SEQUENCE OF SEQUENCE {
+   vendorOid [0] OBJECT IDENTIFIER,
+   vendorSpecificData [1] ANY
+}
+
+ListNotificationRequest ::= [40] SEQUENCE {
+   profileManagementOperation [1] NotificationEvent OPTIONAL
+}
+
+ListNotificationResponse ::= [40] CHOICE {
+   notificationMetadataList SEQUENCE OF NotificationMetadata,
+   listNotificationsResultError INTEGER {undefinedError(127)}
+}
+
+NotificationMetadata ::= [47] SEQUENCE {
+   seqNumber [0] INTEGER,
+   profileManagementOperation [1] NotificationEvent,
+   notificationAddress UTF8String,
+   iccid Iccid OPTIONAL
+}
+
+RetrieveNotificationsListRequest ::= [43] SEQUENCE {
+   searchCriteria CHOICE {
+      seqNumber [0] INTEGER,
+      profileManagementOperation [1] NotificationEvent
+   } OPTIONAL
+}
+
+RetrieveNotificationsListResponse ::= [43] CHOICE {
+   notificationList SEQUENCE OF PendingNotification,
+   notificationsListResultError INTEGER { undefinedError(127)}
+}
+
+PendingNotification ::= CHOICE {
+   profileInstallationResult [55] ProfileInstallationResult,
+   otherSignedNotification OtherSignedNotification
+}
+
+OtherSignedNotification ::= SEQUENCE {
+   tbsOtherNotification NotificationMetadata,
+   euiccNotificationSignature [APPLICATION 55] OCTET STRING,
+   euiccCertificate Certificate,
+   eumCertificate Certificate
+}
+
+NotificationSentRequest ::= [48] SEQUENCE {
+   seqNumber [0] INTEGER
+}
+
+NotificationSentResponse ::= [48] SEQUENCE {
+   deleteNotificationStatus INTEGER {ok(0), nothingToDelete(1),
+undefinedError(127)}
+}
+
+ProfileInfoListRequest ::= [45] SEQUENCE {
+   searchCriteria [0] CHOICE {
+      isdpAid [APPLICATION 15] OctetTo16,
+      iccid Iccid,
+      profileClass [21] ProfileClass
+   } OPTIONAL,
+   tagList [APPLICATION 28] OCTET STRING OPTIONAL,
+   iotSpecificTagList [APPLICATION 29] OCTET STRING OPTIONAL
+}
+
+ProfileInfoListResponse ::= [45] CHOICE {
+   profileInfoListOk SEQUENCE OF ProfileInfo,
+   profileInfoListError ProfileInfoListError
+}
+
+ProfileInfo ::= [PRIVATE 3] SEQUENCE {
+   iccid Iccid OPTIONAL,
+   isdpAid [APPLICATION 15] OctetTo16 OPTIONAL,
+   profileState [112] ProfileState OPTIONAL,
+   profileNickname [16] UTF8String (SIZE(0..64)) OPTIONAL,
+   serviceProviderName [17] UTF8String (SIZE(0..32)) OPTIONAL,
+   profileName [18] UTF8String (SIZE(0..64)) OPTIONAL,
+   iconType [19] IconType OPTIONAL,
+   icon [20] OCTET STRING (SIZE(0..1024)) OPTIONAL,
+   profileClass [21] ProfileClass OPTIONAL,
+   notificationConfigurationInfo [22] SEQUENCE OF
+NotificationConfigurationInformation OPTIONAL,
+   profileOwner [23] OperatorId OPTIONAL,
+   dpProprietaryData [24] DpProprietaryData OPTIONAL,
+   profilePolicyRules [25] PprIds OPTIONAL,
+   serviceSpecificDataStoredInEuicc [34] VendorSpecificExtension OPTIONAL,
+   ecallIndication [123] BOOLEAN OPTIONAL,
+   fallbackAttribute [38] BOOLEAN DEFAULT FALSE,
+   fallbackAllowed [103] BOOLEAN OPTIONAL,
+   iotSpecificProfileInfo [100] SEQUENCE {
+   } OPTIONAL
+}
+
+IconType ::= INTEGER {jpg(0), png(1)}
+ProfileState ::= INTEGER {disabled(0), enabled(1)}
+ProfileClass ::= INTEGER {test(0), provisioning(1), operational(2)}
+ProfileInfoListError ::= INTEGER {incorrectInputValues(1), undefinedError(127)}
+
+EnableProfileRequest ::= [49] SEQUENCE {
+   profileIdentifier CHOICE {
+      isdpAid [APPLICATION 15] OctetTo16,
+      iccid Iccid
+   },
+   refreshFlag BOOLEAN
+}
+
+EnableProfileResponse ::= [49] SEQUENCE {
+   enableResult INTEGER {ok(0), iccidOrAidNotFound (1),
+profileNotInDisabledState(2), disallowedByPolicy(3), wrongProfileReenabling(4),
+catBusy(5), undefinedError(127)}
+}
+
+DisableProfileRequest ::= [50] SEQUENCE {
+   profileIdentifier CHOICE {
+      isdpAid [APPLICATION 15] OctetTo16,
+      iccid Iccid
+   },
+   refreshFlag BOOLEAN
+}
+
+DisableProfileResponse ::= [50] SEQUENCE {
+   disableResult INTEGER {ok(0), iccidOrAidNotFound (1),
+profileNotInEnabledState(2), disallowedByPolicy(3), catBusy(5),
+undefinedError(127)}
+}
+
+DeleteProfileRequest ::= [51] CHOICE {
+   isdpAid [APPLICATION 15] OctetTo16,
+   iccid Iccid
+}
+
+DeleteProfileResponse ::= [51] SEQUENCE {
+   deleteResult INTEGER {ok(0), iccidOrAidNotFound (1),
+profileNotInDisabledState(2), disallowedByPolicy(3), undefinedError(127)}
+}
+
+SetNicknameRequest ::= [41] SEQUENCE {
+   iccid Iccid,
+   profileNickname [16] UTF8String (SIZE(0..64))
+}
+
+SetNicknameResponse ::= [41] SEQUENCE {
+   setNicknameResult INTEGER {ok(0), iccidNotFound (1), undefinedError(127)}
+}
+
+END

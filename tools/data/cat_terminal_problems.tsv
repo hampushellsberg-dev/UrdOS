@@ -1,0 +1,12 @@
+# TS 102 223 v18.3 clause 8.12.2, read by tools/cat_tables.py: the additional information of the general result '20' (any other value the UICC reads as '00'), its meaning.
+00	No specific cause can be given
+01	Screen is busy
+02	Terminal currently busy on call
+03	Reserved for GSM/3G
+04	No service
+05	Access control class bar
+06	Radio resource not granted
+07	Not in speech call
+08	Reserved for GSM/3G
+09	Terminal currently busy on SEND DTMF command
+0A	No NAA active

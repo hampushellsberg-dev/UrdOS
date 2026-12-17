@@ -1,0 +1,824 @@
+urdos-bringup-skeleton 1
+# instruction, parameters, the file named, and the class of the recorded card's status.
+# No data field of the capture is in this file.
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+SELECT path=2F05 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=16 -> ok
+TERMINAL_PROFILE len=30 -> ok
+SELECT path=2F00 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+READ_RECORD current rec=1 mode=4 len=26 -> ok
+SELECT path=2F00 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+FETCH len=11 -> ok
+SELECT aid=usim p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+TERMINAL_RESPONSE len=22 -> ok
+FETCH len=19 -> ok
+SELECT path=7FFF/6FB7 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+TERMINAL_RESPONSE len=15 -> ok
+FETCH len=78 -> ok
+READ_RECORD current rec=1 mode=4 len=16 -> ok
+TERMINAL_RESPONSE len=13 -> ok
+FETCH len=17 -> ok
+READ_RECORD current rec=2 mode=4 len=16 -> ok
+TERMINAL_RESPONSE len=12 -> ok
+FETCH len=15 -> ok
+READ_RECORD current rec=3 mode=4 len=16 -> ok
+READ_RECORD current rec=4 mode=4 len=16 -> ok
+TERMINAL_RESPONSE len=16 -> ok
+READ_RECORD current rec=5 mode=4 len=16 -> ok
+SELECT path=7FFF/6F05 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+READ_BINARY current offset=0 len=16 -> ok
+UNBLOCK_PIN ref=01 len=0 -> 63Cx
+VERIFY_PIN ref=01 len=0 -> 63Cx
+UNBLOCK_PIN ref=81 len=0 -> 63Cx
+VERIFY_PIN ref=81 len=0 -> 63Cx
+READ_BINARY sfi=3 offset=0 len=4 -> ok
+READ_BINARY sfi=7 offset=0 len=9 -> ok
+READ_BINARY sfi=6 offset=0 len=2 -> ok
+READ_BINARY sfi=11 offset=0 len=11 -> ok
+READ_BINARY sfi=12 offset=0 len=14 -> ok
+SELECT path=7FFF/6F38 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+READ_BINARY current offset=0 len=13 -> ok
+READ_BINARY sfi=30 offset=0 len=18 -> ok
+READ_BINARY sfi=8 offset=0 len=33 -> ok
+READ_BINARY sfi=9 offset=0 len=33 -> ok
+SELECT path=7FFF/6FE4 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+READ_RECORD current rec=1 mode=4 len=100 -> ok
+READ_BINARY sfi=15 offset=0 len=6 -> ok
+READ_BINARY sfi=16 offset=0 len=3 -> ok
+SELECT path=7FFF/5F3B/4F20 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+READ_BINARY current offset=0 len=9 -> ok
+READ_BINARY sfi=2 offset=0 len=9 -> ok
+reset
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 template=80 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+TERMINAL_PROFILE len=30 -> ok
+SELECT aid=usim p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+SELECT path=7FFF/6F3E p2=04 fcp -> ok
+GET_RESPONSE len=33 -> ok
+FETCH len=11 -> ok
+READ_BINARY current offset=0 len=8 -> ok
+TERMINAL_RESPONSE len=22 -> ok
+FETCH len=19 -> ok
+SELECT path=7FFF/6F3F p2=04 fcp -> ok
+GET_RESPONSE len=33 -> ok
+reset
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+TERMINAL_PROFILE len=30 -> ok
+SELECT aid=usim p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+SELECT path=7FFF/6F3F p2=04 fcp -> ok
+GET_RESPONSE len=33 -> ok
+FETCH len=11 -> ok
+READ_BINARY current offset=0 len=8 -> ok
+TERMINAL_RESPONSE len=22 -> ok
+FETCH len=19 -> ok
+SELECT path=7FFF/6F16 p2=04 fcp -> 6A82
+SELECT path=7FFF/6F3F p2=04 fcp -> ok
+GET_RESPONSE len=33 -> ok
+TERMINAL_RESPONSE len=15 -> ok
+FETCH len=78 -> ok
+SELECT path=7FFF/6F14 p2=04 fcp -> 6A82
+SELECT path=7FFF/6F3F p2=04 fcp -> ok
+GET_RESPONSE len=33 -> ok
+TERMINAL_RESPONSE len=13 -> ok
+FETCH len=17 -> ok
+SELECT path=7FFF/6F56 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+TERMINAL_RESPONSE len=12 -> ok
+FETCH len=15 -> ok
+READ_BINARY current offset=0 len=1 -> ok
+SELECT path=7FFF/6FC4 p2=04 fcp -> ok
+GET_RESPONSE len=33 -> ok
+reset
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+TERMINAL_PROFILE len=30 -> ok
+SELECT aid=usim p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+SELECT path=7FFF/6FC4 p2=04 fcp -> ok
+GET_RESPONSE len=33 -> ok
+FETCH len=11 -> ok
+READ_BINARY current offset=0 len=64 -> ok
+TERMINAL_RESPONSE len=22 -> ok
+FETCH len=19 -> ok
+SELECT path=7FFF/6F65 p2=04 fcp -> 6A82
+SELECT path=7FFF/6FC4 p2=04 fcp -> ok
+GET_RESPONSE len=33 -> ok
+reset
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+TERMINAL_PROFILE len=30 -> ok
+SELECT aid=usim p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+READ_BINARY sfi=18 offset=0 len=1 -> ok
+FETCH len=11 -> ok
+SELECT path=7FFF/6F62 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+TERMINAL_RESPONSE len=22 -> ok
+FETCH len=19 -> ok
+READ_BINARY current offset=0 len=25 -> ok
+TERMINAL_RESPONSE len=15 -> ok
+FETCH len=78 -> ok
+SELECT path=7FFF/6F60 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+TERMINAL_RESPONSE len=13 -> ok
+FETCH len=17 -> ok
+READ_BINARY current offset=0 len=255 -> ok
+READ_BINARY current offset=255 len=245 -> ok
+TERMINAL_RESPONSE len=12 -> ok
+FETCH len=15 -> ok
+SELECT path=7FFF/6F61 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+READ_BINARY current offset=0 len=255 -> ok
+READ_BINARY current offset=255 len=245 -> ok
+TERMINAL_RESPONSE len=16 -> ok
+SELECT path=7FFF/6F7B p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+READ_BINARY current offset=0 len=12 -> ok
+SELECT path=7FFF/6F48 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+READ_BINARY current offset=0 len=20 -> ok
+READ_RECORD sfi=28 rec=1 mode=4 len=3 -> ok
+SELECT path=7FFF/6F37 p2=04 fcp -> ok
+GET_RESPONSE len=33 -> ok
+READ_BINARY current offset=0 len=3 -> ok
+SELECT path=7FFF/6FC3 p2=04 fcp -> 6A82
+SELECT path=7FFF/6F37 p2=04 fcp -> ok
+GET_RESPONSE len=33 -> ok
+SELECT path=7FFF/6F46 p2=04 fcp -> ok
+GET_RESPONSE len=33 -> ok
+READ_BINARY current offset=0 len=17 -> ok
+SELECT path=7FFF/6FC5 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+SEARCH_RECORD current rec=1 mode=4 len=34 fill=FF -> ok
+GET_RESPONSE len=2 -> ok
+SELECT path=7FFF/6FC6 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+SEARCH_RECORD current rec=1 mode=4 len=8 fill=FF -> ok
+GET_RESPONSE len=20 -> ok
+STATUS p1=01 p2=01 len=18 -> ok
+SELECT path=7FFF/6F60 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+SELECT path=7F6F/6F45 p2=04 fcp -> 6A82
+SELECT path=7FFF/6F60 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+UPDATE_BINARY sfi=13 offset=0 len=12 -> ok
+SELECT path=7FFF/6F15 p2=04 fcp -> 6A82
+SELECT path=7FFF/6F7B p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+SELECT path=7FFF/6F40 p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+SELECT path=7FFF/6F06 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+READ_RECORD current rec=8 mode=4 len=64 -> ok
+UPDATE_BINARY sfi=8 offset=0 len=1 -> ok
+UPDATE_BINARY sfi=9 offset=0 len=1 -> ok
+reset
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+TERMINAL_PROFILE len=30 -> ok
+SELECT aid=usim p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+STATUS p1=01 p2=01 len=18 -> ok
+UPDATE_BINARY sfi=30 offset=0 len=18 -> ok
+FETCH len=11 -> ok
+UPDATE_RECORD sfi=24 rec=1 mode=4 len=100 -> ok
+TERMINAL_RESPONSE len=22 -> ok
+FETCH len=19 -> ok
+SELECT path=7FFF/6FC6 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+TERMINAL_RESPONSE len=15 -> ok
+FETCH len=78 -> ok
+SELECT path=7FFF/6F40 p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+READ_RECORD current rec=1 mode=4 len=26 -> ok
+reset
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+TERMINAL_PROFILE len=30 -> ok
+SELECT aid=usim p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+STATUS p1=01 p2=01 len=18 -> ok
+SELECT path=7FFF/6F43 p2=04 fcp -> ok
+GET_RESPONSE len=33 -> ok
+FETCH len=11 -> ok
+READ_BINARY current offset=0 len=2 -> ok
+TERMINAL_RESPONSE len=22 -> ok
+FETCH len=19 -> ok
+SELECT path=7FFF/6F42 p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+TERMINAL_RESPONSE len=15 -> ok
+FETCH len=78 -> ok
+SEARCH_RECORD current rec=1 mode=4 len=40 fill=FF -> ok
+GET_RESPONSE len=1 -> ok
+TERMINAL_RESPONSE len=13 -> ok
+FETCH len=17 -> ok
+READ_RECORD current rec=1 mode=4 len=40 -> ok
+TERMINAL_RESPONSE len=12 -> ok
+FETCH len=15 -> ok
+SELECT path=7FFF/6F3C p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+SEARCH_RECORD current rec=1 mode=4 len=176 fill=00FF -> ok
+GET_RESPONSE len=20 -> ok
+TERMINAL_RESPONSE len=16 -> ok
+reset
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 template=80 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+TERMINAL_PROFILE len=30 -> ok
+SELECT aid=usim p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+STATUS p1=01 p2=01 len=18 -> ok
+SELECT path=7FFF/6F47 p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+FETCH len=11 -> ok
+SEARCH_RECORD current rec=1 mode=4 len=30 fill=00FF -> ok
+GET_RESPONSE len=10 -> ok
+TERMINAL_RESPONSE len=22 -> ok
+FETCH len=19 -> ok
+reset
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+TERMINAL_PROFILE len=30 -> ok
+SELECT aid=usim p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+STATUS p1=01 p2=01 len=18 -> ok
+SELECT path=7FFF/6F3B p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+FETCH len=11 -> ok
+READ_RECORD sfi=23 rec=12 mode=4 len=64 -> ok
+TERMINAL_RESPONSE len=22 -> ok
+FETCH len=19 -> ok
+SELECT path=7FFF/6F49 p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+TERMINAL_RESPONSE len=15 -> ok
+FETCH len=78 -> ok
+READ_RECORD sfi=23 rec=10 mode=4 len=64 -> ok
+TERMINAL_RESPONSE len=13 -> ok
+FETCH len=17 -> ok
+SELECT path=7FFF/6F40 p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+TERMINAL_RESPONSE len=12 -> ok
+FETCH len=15 -> ok
+SELECT path=7FFF/6F17 p2=04 fcp -> 6A82
+SELECT path=7FFF/6F40 p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+SELECT path=7FFF/6F4B p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+TERMINAL_RESPONSE len=16 -> ok
+SELECT path=7FFF/6F4C p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+SELECT path=7FFF/6F4E p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+SELECT path=7FFF/6F3B p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+SEARCH_RECORD current rec=1 mode=4 len=28 fill=FF -> ok
+GET_RESPONSE len=5 -> ok
+SELECT path=7FFF/6FC5 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+SELECT path=7FFF/6F3B p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+READ_RECORD current rec=1 mode=4 len=28 -> ok
+SELECT path=7FFF/6F49 p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+SEARCH_RECORD current rec=1 mode=4 len=28 fill=FF -> ok
+GET_RESPONSE len=10 -> ok
+READ_RECORD current rec=1 mode=4 len=28 -> ok
+SELECT path=7FFF/6F14 p2=04 fcp -> 6A82
+SELECT path=7FFF/6F49 p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+SELECT path=7F6F/6F40 p2=04 fcp -> 6A82
+SELECT path=7FFF/6F49 p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+SELECT path=7FFF/6F15 p2=04 fcp -> 6A82
+SELECT path=7FFF/6F49 p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+SELECT path=7FFF/6F40 p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+READ_RECORD current rec=1 mode=4 len=26 -> ok
+READ_RECORD current rec=2 mode=4 len=26 -> ok
+SELECT path=7F10/5F3A/4F30 p2=04 fcp -> ok
+GET_RESPONSE len=36 -> ok
+READ_RECORD current rec=1 mode=4 len=80 -> ok
+READ_RECORD current rec=2 mode=4 len=80 -> ok
+SELECT path=7F10/5F3A/4F3A p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+SELECT path=7F10/6F06 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+READ_RECORD current rec=11 mode=4 len=64 -> ok
+SELECT path=7F10/5F3A/4F4A p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+SELECT path=7F10/5F3A/4F22 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+SELECT path=7F10/5F3A/4F24 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+SELECT path=7F10/5F3A/4F23 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+SELECT path=7F10/5F3A/4F11 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+SELECT path=7F10/5F3A/4F20 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+SELECT path=7F10/5F3A/4F09 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+SELECT path=7F10/5F3A/4F4B p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+STATUS p1=00 p2=0C len=0 -> ok
+SELECT path=7F10/6F06 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+READ_RECORD current rec=8 mode=4 len=64 -> ok
+SELECT path=7F10/5F3A/4F4B p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+SEARCH_RECORD current rec=1 mode=4 len=28 fill=FF -> ok
+GET_RESPONSE len=5 -> ok
+READ_RECORD current rec=1 mode=4 len=28 -> ok
+READ_BINARY sfi=22 offset=0 len=4 -> ok
+READ_BINARY sfi=24 offset=0 len=2 -> ok
+READ_BINARY sfi=23 offset=0 len=2 -> ok
+SELECT path=7F10/5F3A/4F09 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+SEARCH_RECORD current rec=1 mode=4 len=2 fill=00 -> ok
+GET_RESPONSE len=250 -> ok
+READ_RECORD current rec=1 mode=4 len=2 -> ok
+SELECT path=7F10/5F3A/4F20 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+SEARCH_RECORD current rec=1 mode=4 len=2 fill=00 -> ok
+READ_RECORD current rec=1 mode=4 len=2 -> ok
+READ_RECORD current rec=2 mode=4 len=2 -> ok
+READ_RECORD current rec=3 mode=4 len=2 -> ok
+READ_RECORD current rec=4 mode=4 len=2 -> ok
+READ_RECORD current rec=5 mode=4 len=2 -> ok
+READ_RECORD current rec=6 mode=4 len=2 -> ok
+READ_RECORD current rec=7 mode=4 len=2 -> ok
+READ_RECORD current rec=8 mode=4 len=2 -> ok
+READ_RECORD current rec=9 mode=4 len=2 -> ok
+READ_RECORD current rec=10 mode=4 len=2 -> ok
+READ_RECORD current rec=11 mode=4 len=2 -> ok
+READ_RECORD current rec=12 mode=4 len=2 -> ok
+READ_RECORD current rec=13 mode=4 len=2 -> ok
+READ_RECORD current rec=14 mode=4 len=2 -> ok
+READ_RECORD current rec=15 mode=4 len=2 -> ok
+READ_RECORD current rec=16 mode=4 len=2 -> ok
+READ_RECORD current rec=17 mode=4 len=2 -> ok
+READ_RECORD current rec=18 mode=4 len=2 -> ok
+READ_RECORD current rec=19 mode=4 len=2 -> ok
+READ_RECORD current rec=20 mode=4 len=2 -> ok
+READ_RECORD current rec=21 mode=4 len=2 -> ok
+READ_RECORD current rec=22 mode=4 len=2 -> ok
+READ_RECORD current rec=23 mode=4 len=2 -> ok
+READ_RECORD current rec=24 mode=4 len=2 -> ok
+READ_RECORD current rec=25 mode=4 len=2 -> ok
+READ_RECORD current rec=26 mode=4 len=2 -> ok
+READ_RECORD current rec=27 mode=4 len=2 -> ok
+READ_RECORD current rec=28 mode=4 len=2 -> ok
+READ_RECORD current rec=29 mode=4 len=2 -> ok
+READ_RECORD current rec=30 mode=4 len=2 -> ok
+READ_RECORD current rec=31 mode=4 len=2 -> ok
+READ_RECORD current rec=32 mode=4 len=2 -> ok
+READ_RECORD current rec=33 mode=4 len=2 -> ok
+READ_RECORD current rec=34 mode=4 len=2 -> ok
+READ_RECORD current rec=35 mode=4 len=2 -> ok
+READ_RECORD current rec=36 mode=4 len=2 -> ok
+READ_RECORD current rec=37 mode=4 len=2 -> ok
+READ_RECORD current rec=38 mode=4 len=2 -> ok
+READ_RECORD current rec=39 mode=4 len=2 -> ok
+READ_RECORD current rec=40 mode=4 len=2 -> ok
+READ_RECORD current rec=41 mode=4 len=2 -> ok
+READ_RECORD current rec=42 mode=4 len=2 -> ok
+READ_RECORD current rec=43 mode=4 len=2 -> ok
+READ_RECORD current rec=44 mode=4 len=2 -> ok
+READ_RECORD current rec=45 mode=4 len=2 -> ok
+READ_RECORD current rec=46 mode=4 len=2 -> ok
+READ_RECORD current rec=47 mode=4 len=2 -> ok
+READ_RECORD current rec=48 mode=4 len=2 -> ok
+READ_RECORD current rec=49 mode=4 len=2 -> ok
+READ_RECORD current rec=50 mode=4 len=2 -> ok
+READ_RECORD current rec=51 mode=4 len=2 -> ok
+READ_RECORD current rec=52 mode=4 len=2 -> ok
+READ_RECORD current rec=53 mode=4 len=2 -> ok
+READ_RECORD current rec=54 mode=4 len=2 -> ok
+READ_RECORD current rec=55 mode=4 len=2 -> ok
+READ_RECORD current rec=56 mode=4 len=2 -> ok
+READ_RECORD current rec=57 mode=4 len=2 -> ok
+READ_RECORD current rec=58 mode=4 len=2 -> ok
+READ_RECORD current rec=59 mode=4 len=2 -> ok
+READ_RECORD current rec=60 mode=4 len=2 -> ok
+READ_RECORD current rec=61 mode=4 len=2 -> ok
+READ_RECORD current rec=62 mode=4 len=2 -> ok
+READ_RECORD current rec=63 mode=4 len=2 -> ok
+READ_RECORD current rec=64 mode=4 len=2 -> ok
+READ_RECORD current rec=65 mode=4 len=2 -> ok
+READ_RECORD current rec=66 mode=4 len=2 -> ok
+READ_RECORD current rec=67 mode=4 len=2 -> ok
+READ_RECORD current rec=68 mode=4 len=2 -> ok
+READ_RECORD current rec=69 mode=4 len=2 -> ok
+READ_RECORD current rec=70 mode=4 len=2 -> ok
+READ_RECORD current rec=71 mode=4 len=2 -> ok
+READ_RECORD current rec=72 mode=4 len=2 -> ok
+READ_RECORD current rec=73 mode=4 len=2 -> ok
+READ_RECORD current rec=74 mode=4 len=2 -> ok
+READ_RECORD current rec=75 mode=4 len=2 -> ok
+READ_RECORD current rec=76 mode=4 len=2 -> ok
+READ_RECORD current rec=77 mode=4 len=2 -> ok
+READ_RECORD current rec=78 mode=4 len=2 -> ok
+READ_RECORD current rec=79 mode=4 len=2 -> ok
+READ_RECORD current rec=80 mode=4 len=2 -> ok
+READ_RECORD current rec=81 mode=4 len=2 -> ok
+READ_RECORD current rec=82 mode=4 len=2 -> ok
+READ_RECORD current rec=83 mode=4 len=2 -> ok
+READ_RECORD current rec=84 mode=4 len=2 -> ok
+READ_RECORD current rec=85 mode=4 len=2 -> ok
+READ_RECORD current rec=86 mode=4 len=2 -> ok
+READ_RECORD current rec=87 mode=4 len=2 -> ok
+READ_RECORD current rec=88 mode=4 len=2 -> ok
+READ_RECORD current rec=89 mode=4 len=2 -> ok
+READ_RECORD current rec=90 mode=4 len=2 -> ok
+READ_RECORD current rec=91 mode=4 len=2 -> ok
+READ_RECORD current rec=92 mode=4 len=2 -> ok
+READ_RECORD current rec=93 mode=4 len=2 -> ok
+READ_RECORD current rec=94 mode=4 len=2 -> ok
+READ_RECORD current rec=95 mode=4 len=2 -> ok
+READ_RECORD current rec=96 mode=4 len=2 -> ok
+READ_RECORD current rec=97 mode=4 len=2 -> ok
+READ_RECORD current rec=98 mode=4 len=2 -> ok
+READ_RECORD current rec=99 mode=4 len=2 -> ok
+READ_RECORD current rec=100 mode=4 len=2 -> ok
+READ_RECORD current rec=101 mode=4 len=2 -> ok
+READ_RECORD current rec=102 mode=4 len=2 -> ok
+READ_RECORD current rec=103 mode=4 len=2 -> ok
+READ_RECORD current rec=104 mode=4 len=2 -> ok
+READ_RECORD current rec=105 mode=4 len=2 -> ok
+READ_RECORD current rec=106 mode=4 len=2 -> ok
+READ_RECORD current rec=107 mode=4 len=2 -> ok
+READ_RECORD current rec=108 mode=4 len=2 -> ok
+READ_RECORD current rec=109 mode=4 len=2 -> ok
+READ_RECORD current rec=110 mode=4 len=2 -> ok
+READ_RECORD current rec=111 mode=4 len=2 -> ok
+READ_RECORD current rec=112 mode=4 len=2 -> ok
+READ_RECORD current rec=113 mode=4 len=2 -> ok
+READ_RECORD current rec=114 mode=4 len=2 -> ok
+READ_RECORD current rec=115 mode=4 len=2 -> ok
+READ_RECORD current rec=116 mode=4 len=2 -> ok
+READ_RECORD current rec=117 mode=4 len=2 -> ok
+READ_RECORD current rec=118 mode=4 len=2 -> ok
+READ_RECORD current rec=119 mode=4 len=2 -> ok
+READ_RECORD current rec=120 mode=4 len=2 -> ok
+READ_RECORD current rec=121 mode=4 len=2 -> ok
+READ_RECORD current rec=122 mode=4 len=2 -> ok
+READ_RECORD current rec=123 mode=4 len=2 -> ok
+READ_RECORD current rec=124 mode=4 len=2 -> ok
+READ_RECORD current rec=125 mode=4 len=2 -> ok
+READ_RECORD current rec=126 mode=4 len=2 -> ok
+READ_RECORD current rec=127 mode=4 len=2 -> ok
+READ_RECORD current rec=128 mode=4 len=2 -> ok
+READ_RECORD current rec=129 mode=4 len=2 -> ok
+READ_RECORD current rec=130 mode=4 len=2 -> ok
+READ_RECORD current rec=131 mode=4 len=2 -> ok
+READ_RECORD current rec=132 mode=4 len=2 -> ok
+READ_RECORD current rec=133 mode=4 len=2 -> ok
+READ_RECORD current rec=134 mode=4 len=2 -> ok
+READ_RECORD current rec=135 mode=4 len=2 -> ok
+READ_RECORD current rec=136 mode=4 len=2 -> ok
+READ_RECORD current rec=137 mode=4 len=2 -> ok
+READ_RECORD current rec=138 mode=4 len=2 -> ok
+READ_RECORD current rec=139 mode=4 len=2 -> ok
+READ_RECORD current rec=140 mode=4 len=2 -> ok
+READ_RECORD current rec=141 mode=4 len=2 -> ok
+READ_RECORD current rec=142 mode=4 len=2 -> ok
+READ_RECORD current rec=143 mode=4 len=2 -> ok
+READ_RECORD current rec=144 mode=4 len=2 -> ok
+READ_RECORD current rec=145 mode=4 len=2 -> ok
+READ_RECORD current rec=146 mode=4 len=2 -> ok
+READ_RECORD current rec=147 mode=4 len=2 -> ok
+READ_RECORD current rec=148 mode=4 len=2 -> ok
+READ_RECORD current rec=149 mode=4 len=2 -> ok
+READ_RECORD current rec=150 mode=4 len=2 -> ok
+READ_RECORD current rec=151 mode=4 len=2 -> ok
+READ_RECORD current rec=152 mode=4 len=2 -> ok
+READ_RECORD current rec=153 mode=4 len=2 -> ok
+READ_RECORD current rec=154 mode=4 len=2 -> ok
+READ_RECORD current rec=155 mode=4 len=2 -> ok
+READ_RECORD current rec=156 mode=4 len=2 -> ok
+READ_RECORD current rec=157 mode=4 len=2 -> ok
+READ_RECORD current rec=158 mode=4 len=2 -> ok
+READ_RECORD current rec=159 mode=4 len=2 -> ok
+READ_RECORD current rec=160 mode=4 len=2 -> ok
+READ_RECORD current rec=161 mode=4 len=2 -> ok
+READ_RECORD current rec=162 mode=4 len=2 -> ok
+READ_RECORD current rec=163 mode=4 len=2 -> ok
+READ_RECORD current rec=164 mode=4 len=2 -> ok
+READ_RECORD current rec=165 mode=4 len=2 -> ok
+READ_RECORD current rec=166 mode=4 len=2 -> ok
+READ_RECORD current rec=167 mode=4 len=2 -> ok
+READ_RECORD current rec=168 mode=4 len=2 -> ok
+READ_RECORD current rec=169 mode=4 len=2 -> ok
+READ_RECORD current rec=170 mode=4 len=2 -> ok
+READ_RECORD current rec=171 mode=4 len=2 -> ok
+READ_RECORD current rec=172 mode=4 len=2 -> ok
+READ_RECORD current rec=173 mode=4 len=2 -> ok
+READ_RECORD current rec=174 mode=4 len=2 -> ok
+READ_RECORD current rec=175 mode=4 len=2 -> ok
+READ_RECORD current rec=176 mode=4 len=2 -> ok
+READ_RECORD current rec=177 mode=4 len=2 -> ok
+READ_RECORD current rec=178 mode=4 len=2 -> ok
+READ_RECORD current rec=179 mode=4 len=2 -> ok
+READ_RECORD current rec=180 mode=4 len=2 -> ok
+READ_RECORD current rec=181 mode=4 len=2 -> ok
+READ_RECORD current rec=182 mode=4 len=2 -> ok
+READ_RECORD current rec=183 mode=4 len=2 -> ok
+READ_RECORD current rec=184 mode=4 len=2 -> ok
+READ_RECORD current rec=185 mode=4 len=2 -> ok
+READ_RECORD current rec=186 mode=4 len=2 -> ok
+READ_RECORD current rec=187 mode=4 len=2 -> ok
+READ_RECORD current rec=188 mode=4 len=2 -> ok
+READ_RECORD current rec=189 mode=4 len=2 -> ok
+READ_RECORD current rec=190 mode=4 len=2 -> ok
+READ_RECORD current rec=191 mode=4 len=2 -> ok
+READ_RECORD current rec=192 mode=4 len=2 -> ok
+READ_RECORD current rec=193 mode=4 len=2 -> ok
+READ_RECORD current rec=194 mode=4 len=2 -> ok
+READ_RECORD current rec=195 mode=4 len=2 -> ok
+READ_RECORD current rec=196 mode=4 len=2 -> ok
+READ_RECORD current rec=197 mode=4 len=2 -> ok
+READ_RECORD current rec=198 mode=4 len=2 -> ok
+READ_RECORD current rec=199 mode=4 len=2 -> ok
+READ_RECORD current rec=200 mode=4 len=2 -> ok
+READ_RECORD current rec=201 mode=4 len=2 -> ok
+READ_RECORD current rec=202 mode=4 len=2 -> ok
+READ_RECORD current rec=203 mode=4 len=2 -> ok
+READ_RECORD current rec=204 mode=4 len=2 -> ok
+READ_RECORD current rec=205 mode=4 len=2 -> ok
+READ_RECORD current rec=206 mode=4 len=2 -> ok
+READ_RECORD current rec=207 mode=4 len=2 -> ok
+READ_RECORD current rec=208 mode=4 len=2 -> ok
+READ_RECORD current rec=209 mode=4 len=2 -> ok
+READ_RECORD current rec=210 mode=4 len=2 -> ok
+READ_RECORD current rec=211 mode=4 len=2 -> ok
+READ_RECORD current rec=212 mode=4 len=2 -> ok
+READ_RECORD current rec=213 mode=4 len=2 -> ok
+READ_RECORD current rec=214 mode=4 len=2 -> ok
+READ_RECORD current rec=215 mode=4 len=2 -> ok
+READ_RECORD current rec=216 mode=4 len=2 -> ok
+READ_RECORD current rec=217 mode=4 len=2 -> ok
+READ_RECORD current rec=218 mode=4 len=2 -> ok
+READ_RECORD current rec=219 mode=4 len=2 -> ok
+READ_RECORD current rec=220 mode=4 len=2 -> ok
+READ_RECORD current rec=221 mode=4 len=2 -> ok
+READ_RECORD current rec=222 mode=4 len=2 -> ok
+READ_RECORD current rec=223 mode=4 len=2 -> ok
+READ_RECORD current rec=224 mode=4 len=2 -> ok
+READ_RECORD current rec=225 mode=4 len=2 -> ok
+READ_RECORD current rec=226 mode=4 len=2 -> ok
+READ_RECORD current rec=227 mode=4 len=2 -> ok
+READ_RECORD current rec=228 mode=4 len=2 -> ok
+READ_RECORD current rec=229 mode=4 len=2 -> ok
+READ_RECORD current rec=230 mode=4 len=2 -> ok
+READ_RECORD current rec=231 mode=4 len=2 -> ok
+READ_RECORD current rec=232 mode=4 len=2 -> ok
+READ_RECORD current rec=233 mode=4 len=2 -> ok
+READ_RECORD current rec=234 mode=4 len=2 -> ok
+READ_RECORD current rec=235 mode=4 len=2 -> ok
+READ_RECORD current rec=236 mode=4 len=2 -> ok
+READ_RECORD current rec=237 mode=4 len=2 -> ok
+READ_RECORD current rec=238 mode=4 len=2 -> ok
+READ_RECORD current rec=239 mode=4 len=2 -> ok
+READ_RECORD current rec=240 mode=4 len=2 -> ok
+READ_RECORD current rec=241 mode=4 len=2 -> ok
+READ_RECORD current rec=242 mode=4 len=2 -> ok
+READ_RECORD current rec=243 mode=4 len=2 -> ok
+READ_RECORD current rec=244 mode=4 len=2 -> ok
+READ_RECORD current rec=245 mode=4 len=2 -> ok
+READ_RECORD current rec=246 mode=4 len=2 -> ok
+READ_RECORD current rec=247 mode=4 len=2 -> ok
+READ_RECORD current rec=248 mode=4 len=2 -> ok
+READ_RECORD current rec=249 mode=4 len=2 -> ok
+READ_RECORD current rec=250 mode=4 len=2 -> ok
+SELECT path=7F10/5F3A/4F11 p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+SEARCH_RECORD current rec=1 mode=4 len=15 fill=FF -> ok
+GET_RESPONSE len=250 -> ok
+READ_RECORD current rec=1 mode=4 len=15 -> ok
+SELECT path=7F10/5F3A/4F3A p2=04 fcp -> ok
+GET_RESPONSE len=37 -> ok
+SEARCH_RECORD current rec=1 mode=4 len=28 fill=FF -> ok
+GET_RESPONSE len=250 -> ok
+READ_RECORD current rec=1 mode=4 len=28 -> ok
+STATUS p1=00 p2=0C len=0 -> ok
+SELECT path=7FFF p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+AUTHENTICATE p2=81 len=34 -> ok
+GET_RESPONSE len=53 -> ok
+reset
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+TERMINAL_PROFILE len=30 -> ok
+SELECT aid=usim p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+STATUS p1=01 p2=01 len=18 -> ok
+UPDATE_RECORD sfi=24 rec=1 mode=4 len=100 -> ok
+FETCH len=11 -> ok
+ENVELOPE tag=D6 len=12 -> ok
+SELECT path=7FFF p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+AUTHENTICATE p2=81 len=34 -> ok
+GET_RESPONSE len=53 -> ok
+TERMINAL_RESPONSE len=22 -> ok
+FETCH len=78 -> ok
+SELECT path=7FFF/5F3B/4F52 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+UPDATE_BINARY current offset=0 len=9 -> ok
+TERMINAL_RESPONSE len=13 -> ok
+FETCH len=17 -> ok
+SELECT path=7FFF/6F09 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+UPDATE_BINARY current offset=0 len=1 -> ok
+TERMINAL_RESPONSE len=12 -> ok
+FETCH len=15 -> ok
+ENVELOPE tag=D6 len=12 -> ok
+reset
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+TERMINAL_PROFILE len=30 -> ok
+SELECT aid=usim p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+STATUS p1=01 p2=01 len=18 -> ok
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+FETCH len=11 -> ok
+SELECT path=7FFF/6F73 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+UPDATE_BINARY current offset=0 len=14 -> ok
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_RESPONSE len=22 -> ok
+FETCH len=19 -> ok
+SELECT path=7FFF/6F7E p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+UPDATE_BINARY current offset=0 len=11 -> ok
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_RESPONSE len=15 -> ok
+FETCH len=78 -> ok
+SELECT path=7FFF/5F3B/4F20 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+UPDATE_BINARY current offset=0 len=9 -> ok
+reset
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+reset
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+reset
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+TERMINAL_PROFILE len=30 -> ok
+SELECT aid=usim p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+STATUS p1=01 p2=01 len=18 -> ok
+UPDATE_BINARY sfi=8 offset=0 len=1 -> ok
+FETCH len=11 -> ok
+SELECT path=7FFF p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+AUTHENTICATE p2=81 len=34 -> ok
+GET_RESPONSE len=53 -> ok
+TERMINAL_RESPONSE len=22 -> ok
+FETCH len=19 -> ok
+SELECT path=7FFF p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+AUTHENTICATE p2=81 len=34 -> ok
+GET_RESPONSE len=53 -> ok
+TERMINAL_RESPONSE len=15 -> ok
+FETCH len=78 -> ok
+UPDATE_BINARY sfi=13 offset=0 len=12 -> ok
+TERMINAL_RESPONSE len=13 -> ok
+FETCH len=17 -> ok
+UPDATE_BINARY sfi=30 offset=0 len=18 -> ok
+TERMINAL_RESPONSE len=12 -> ok
+FETCH len=15 -> ok
+ENVELOPE tag=D6 len=21 -> ok
+UPDATE_RECORD sfi=24 rec=1 mode=4 len=100 -> ok
+UPDATE_BINARY sfi=8 offset=0 len=33 -> ok
+TERMINAL_RESPONSE len=16 -> ok
+reset
+reset
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_CAPABILITY len=12 objects=80:3,81:0,82:1 -> ok
+SELECT path=2FE2 p2=04 fcp -> ok
+GET_RESPONSE len=31 -> ok
+READ_BINARY current offset=0 len=10 -> ok
+TERMINAL_PROFILE len=30 -> ok
+SELECT aid=usim p2=04 fcp -> ok
+GET_RESPONSE len=69 -> ok
+STATUS p1=01 p2=01 len=18 -> ok
+SELECT path=7FFF/5F3B/4F20 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+FETCH len=11 -> ok
+UPDATE_BINARY current offset=0 len=9 -> ok
+TERMINAL_RESPONSE len=22 -> ok
+FETCH len=19 -> ok
+SELECT path=7F6F/6F7E p2=04 fcp -> 6A82
+SELECT path=7FFF/5F3B/4F20 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+TERMINAL_RESPONSE len=15 -> ok
+FETCH len=78 -> ok
+SELECT path=7FFF/6F7E p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+UPDATE_BINARY current offset=0 len=11 -> ok
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_RESPONSE len=13 -> ok
+FETCH len=17 -> ok
+SELECT path=7FFF/6FE3 p2=04 fcp -> ok
+GET_RESPONSE len=34 -> ok
+UPDATE_BINARY current offset=0 len=18 -> ok
+TERMINAL_RESPONSE len=12 -> ok
+FETCH len=15 -> ok
+ENVELOPE tag=D6 len=23 -> ok
+UPDATE_BINARY sfi=11 offset=0 len=11 -> ok
+SELECT fid=3F00 p2=04 fcp -> ok
+GET_RESPONSE len=50 -> ok
+TERMINAL_RESPONSE len=16 -> ok
+STATUS p1=00 p2=00 len=0 -> 6Cxx
+STATUS p1=00 p2=00 len=50 -> ok
+end

@@ -1,0 +1,773 @@
+# 3GPP TS 31.124 V18.7.0 clause 27.22: one row per expected sequence (<case>/<sequence>) and per case without one: clause, title, verdict, where. Derived by tests/test_cat_table.py from tools/data/ts31124_*.tsv (tools/cat_conformance.py) and tests/conformance/ts31124_v18.7_findings.tsv; tools/conformance.py holds it to the tests it names. 772 rows: 514 transcribed, 258 open.
+27.22.5.1/1.1	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.1/1.2	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.1/1.3	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.1/1.4	void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.1/1.5	void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.1/1.6	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.1/1.7	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.1/1.8	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.1/1.9	SMS-PP Data Download over CS/PS, UTRAN/GERAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.2/1.1	Cell Broadcast Data Download (GSM), ENVELOPE(CELL BROADCAST DOWNLOAD), ME does not display message	open: A111	not played: step 2: no coding of envelope - in the case
+27.22.5.2/1.2	void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.2/1.3	Cell Broadcast (GSM), ME may display the message	open: A111	not played: step 2b: "ME shall not download the CB message to the UICC using" is a step of the UICC's the replay does not play
+27.22.5.2/1.4	Cell Broadcast (UMTS), ENVELOPE (CELL BROADCAST DOWNLOAD), ME does not display message	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.2/1.5	Cell Broadcast (UMTS), ENVELOPE (CELL BROADCAST DOWNLOAD), FETCH, MORE TIME, ME does not display message	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.2/1.6	Cell Broadcast (UMTS), ME displays message	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.2/1.7	Cell Broadcast (GSM),, ENVELOPE (CELL BROADCAST DATA DOWNLOAD), FETCH, MORE TIME, ME does not display message, User Data Header Payload	open: A111	not played: step 2: no coding of envelope - in the case
+27.22.5.3/3.1	SMS-PP Data Download over IMS, E-UTRAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.3/3.2	SMS-PP Data Download over IMS, UTRAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.5.4/4.1	SMS-PP Data Download over SGs, E-UTRAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.6.1/1.1	CALL CONTROL BY USIM , set up call attempt by user, the USIM responds with '90 00'	open: A111	not played: step 2: no coding of envelope 1.1.1A in the case
+27.22.6.1/1.2	CALL CONTROL BY USIM , set up call attempt by user, allowed without modification	open: A111	not played: step 2: no coding of envelope 1.2.1 in the case
+27.22.6.1/1.3A	CALL CONTROL BY USIM , set up call attempt resulting from a set up call proactive command, allowed without modification	open: A111	not played: step 1: command 1.3.1 is not the one fetched
+27.22.6.1/1.4	CALL CONTROL BY USIM , set up call attempt by user, not allowed	open: A111	not played: step 2: no coding of envelope 1.4.1 in the case
+27.22.6.1/1.5A	CALL CONTROL BY USIM , set up call attempt resulting from a set up call proactive command, not allowed	open: A111	not played: step 1: command 1.5.1 is not the one fetched
+27.22.6.1/1.6	CALL CONTROL BY USIM , set up call attempt by user, allowed with modifications	open: A111	not played: step 2: no coding of envelope 1.6.1 in the case
+27.22.6.1/1.7A	CALL CONTROL BY USIM, set up call attempt resulting from a set up call proactive command, allowed with modifications	open: A111	not played: step 1: command 1.7.1 is not the one fetched
+27.22.6.1/1.8	CALL CONTROL BY USIM , set up call attempt by user, allowed with modifications: emergency call	open: A111	not played: step 2: no coding of envelope 1.8.1A in the case
+27.22.6.1/1.9	CALL CONTROL BY USIM , set up call attempt by user, allowed with modifications: number in EFECC	open: A111	not played: step 2: no coding of envelope 1.9.1A in the case
+27.22.6.1/1.10	CALL CONTROL BY USIM , set up call attempt by user to an emergency call	open: A111	not played: step 2: "The ME does not send any" is a step of the UICC's the replay does not play
+27.22.6.1/1.11	CALL CONTROL BY USIM , set up call through call register, the USIM responds with '90 00'	open: A111	not played: step 2: no coding of envelope 1.1.1A in the case
+27.22.6.1/1.12	CALL CONTROL BY USIM , set up call through call register, allowed without modification	open: A111	not played: step 2: no coding of envelope 1.2.1A in the case
+27.22.6.1/1.13	CALL CONTROL BY USIM , set up call through call register, not allowed	open: A111	not played: step 2: no coding of envelope 1.4.1A in the case
+27.22.6.1/1.14	CALL CONTROL BY USIM , set up call through call register, allowed with modifications	open: A111	not played: step 2: no coding of envelope 1.6.1A in the case
+27.22.6.1/2.1	CALL CONTROL BY USIM , send SS, the USIM responds with '90 00'	open: A111	not played: step 2: no coding of envelope 2.1.1A in the case
+27.22.6.1/2.2	CALL CONTROL BY USIM , send SS, allowed without modifications	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.6.1/2.3	CALL CONTROL BY USIM , send SS, not allowed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.6.1/2.4	CALL CONTROL BY USIM , send SS, allowed with modifications	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.6.3/3.1	CALL CONTROL BY USIM , set up a call not in EFFDN	open: A111	not played: step 2: "The ME does not send the" is a step of the UICC's the replay does not play
+27.22.6.3/3.2	CALL CONTROL BY USIM , set up a call in EFFDN , the USIM responds with '90 00'	open: A111	not played: step 2: no coding of envelope 3.2.1A in the case
+27.22.6.3/3.3	CALL CONTROL BY USIM , set up a call in EFFDN, Allowed without modifications	open: A111	not played: step 2: no coding of envelope 3.3.1A in the case
+27.22.6.3/3.4	CALL CONTROL BY USIM , set up a call in EFFDN , Not Allowed	open: A111	not played: step 2: no coding of envelope 3.4.1A in the case
+27.22.6.3/3.5	CALL CONTROL BY USIM , set up a call in EFFDN , Allowed with modifications	open: A111	not played: step 2: no coding of envelope 3.5.1A in the case
+27.22.6.4/4.1	CALL CONTROL BY USIM, BDN service enabled	open: A111	not played: step 2: no coding of envelope 4.1.1A in the case
+27.22.6.4/4.2A	CALL CONTROL BY USIM, BDN service enabled, interaction with emergency call codes, R99 only	open: A111	not played: step 2a: "No Envelope call control is sent" is a step of the UICC's the replay does not play
+27.22.6.4/4.2B	CALL CONTROL BY USIM, BDN service enabled, interaction with emergency call codes, Rel-4+	open: A111	not played: step 2a: "No Envelope call control is sent" is a step of the UICC's the replay does not play
+27.22.6.4/4.3	CALL CONTROL BY USIM , FDN and BDN enabled, set up a call in EFFDN, Allowed with modifications	open: A111	not played: step 2: no coding of envelope 4.3.1A in the case
+27.22.6.5/5.1	CALL CONTROL BY USIM, BDN service enabled, ME not supporting BDN	open: A111	not played: step 2a: "No ENVELOPE CALL CONTROL is sent" is a step of the UICC's the replay does not play
+27.22.7.1.1/1.1	EVENT DOWNLOAD -MT Call event	open: A111	not played: step 6: no coding of envelope 1.1.1 in the case
+27.22.7.2.1/1.1	EVENT DOWNLOAD -CALL CONNECTED	open: A111	not played: step 8: no coding of envelope 1.1.1 in the case
+27.22.7.2.1/1.2	EVENT DOWNLOAD -CALL CONNECTED, simultaneous calls, MT call followed by MO call	open: A111	not played: step 8: no coding of envelope 1.2.1 in the case
+27.22.7.2.1/1.3	EVENT DOWNLOAD -CALL CONNECTED, simultaneous calls, MO call followed by MO call	open: A111	not played: step 8: no coding of envelope 1.3.1 in the case
+27.22.7.2.1/1.4	EVENT DOWNLOAD -CALL CONNECTED, simultaneous calls, MO call followed by MT call	open: A111	not played: step 8: no coding of envelope 1.4.1 in the case
+27.22.7.2.2/2.1	EVENT DOWNLOAD -CALL CONNECTED, ME supporting SET UP CALL	open: A111	not played: step 1: the case prints two codings of command 2.1.1
+27.22.7.3.1/1.1	EVENT DOWNLOAD -CALL DISCONNECTED	open: A111	not played: step 8: no coding of envelope 1.1.1 in the case
+27.22.7.4.1/1.1	EVENT DOWNLOAD -LOCATION STATUS	open: A111	not played: step 4b: no coding of envelope 1.1.1A in the case
+27.22.7.4.1/1.2	EVENT DOWNLOAD -LOCATION STATUS, E-UTRAN	open: A111	not played: step 5b: no coding of envelope 1.2.1A in the case
+27.22.7.4.1/1.3	EVENT DOWNLOAD -LOCATION STATUS, NG-RAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.7.5.1/1.1	EVENT DOWNLOAD -USER ACTIVITY	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.7.6.1/1.1	EVENT DOWNLOAD - IDLE SCREEN AVAILABLE	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.7.7.1/1.1	EVENT DOWNLOAD, Card reader status, Card reader 1, card reader attached, no card inserted	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.7.7.2/2.1	EVENT DOWNLOAD, Detachable reader, Card reader 1, detachable card reader not attached, no card inserted	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.7.8.1/1.1	EVENT DOWNLOAD - LANGUAGE SELECTION	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.7.9.1/1.1	EVENT DOWNLOAD - Browser termination	open: A111	not played: step 1: command 1.1.1 is not the one fetched
+27.22.7.11/1.1	EVENT DOWNLOAD - Access Technology Change, single access technology	open: A111	not played: step 1: the case prints two codings of command 1.1.1
+27.22.7.11/1.2	EVENT DOWNLOAD - Access Technology Change, multiple access technologies	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.7.11/1.3	EVENT DOWNLOAD - Access Technology Change, single access technology - WB-S1 (Cat M1)/NB-S1	open: A111	not played: step 1: the case prints two codings of command 1.1.1
+27.22.7.11/1.4	EVENT DOWNLOAD - Access Technology Change, single access technology, NG-RAN	open: A111	not played: step 3: the case prints two codings of command 1.1.1
+27.22.7.15/1.1	EVENT DOWNLOAD - Network Rejection, ATTACH REJECT	open: A111	not played: step 3: the case prints two codings of command 1.1.1
+27.22.7.15/1.2	EVENT DOWNLOAD - Network Rejection, TRACKING AREA UPDATE REJECT	open: A111	not played: step 3: the case prints two codings of command 1.1.1
+27.22.7.15/1.3	EVENT DOWNLOAD - Network Rejection, REGISTRATION REJECT - Initial Registration	open: A111	not played: step 3: the case prints two codings of command 1.1.1
+27.22.7.15/1.4	EVENT DOWNLOAD - Network Rejection, REGISTRATION REJECT - Mobility Registration updating	open: A111	not played: step 2: the case prints two codings of command 1.1.1
+27.22.7.15/1.5	EVENT DOWNLOAD - Network Rejection, ATTACH REJECT, Satellite E- UTRAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.7.15/1.6	EVENT DOWNLOAD - Network Rejection, TRACKING AREA UPDATE REJECT, Satellite E-UTRAN	open: A111	not played: step 9: no coding of envelope 1.6.1 in the case
+27.22.7.18.1/1.1	EVENT DOWNLOAD - CSG Cell Selection event	open: A111	not played: step 11: no coding of envelope 1.1.1A in the case
+27.22.7.20.1/1.1	EVENT DOWNLOAD - Incoming IMS data, IMS Registration and Data available event, IARI list stored on the ISIM	open: A111	not played: step 1: the case prints two codings of command 1.1.1
+27.22.7.21/1.1	EVENT DOWNLOAD - Data Connection Status Change event, E-UTRAN, Activate PDN and Deactivate PDN	open: A111	not played: step 6: no coding of envelope 1.1.1 in the case
+27.22.7.21/1.2	EVENT DOWNLOAD - Data Connection Status Change event, NG-RAN, Activate PDU and Deactivate PDU	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.7.22.1/1.1	EVENT DOWNLOAD - CAG Cell Selection event	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.7.23.1/1.1	EVENT DOWNLOAD - Slices Status Change event) - no mapping case.	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.7.23.1/1.2	EVENT DOWNLOAD - Slices Status Change event) - with mapping (same).	open: A111	not played: step 13: no coding of envelope - in the case
+27.22.7.23.1/1.3	EVENT DOWNLOAD - Slices Status Change event) - with mapping	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.8/1.1	MO SM CONTROL BY USIM , with Proactive command, Allowed, no modification'	open: A111	not played: step 5: no coding of envelope 1.1.1A in the case
+27.22.8/1.2	MO SM CONTROL BY USIM , with user SMS, Allowed, no modification'	open: A111	not played: step 2: no coding of envelope 1.1.1A in the case
+27.22.8/1.3	MO SM CONTROL BY USIM , with Proactive command, Not allowed'	open: A111	not played: step 5: no coding of envelope 1.1.1A in the case
+27.22.8/1.4	MO SM CONTROL BY USIM , with user SMS, Not allowed '	open: A111	not played: step 2: no coding of envelope 1.1.1A in the case
+27.22.8/1.5	MO SM CONTROL BY USIM , with Proactive command, Allowed with modifications'	open: A111	not played: step 5: no coding of envelope 1.1.1A in the case
+27.22.8/1.6	MO SM CONTROL BY USIM , with user SMS, Allowed with modifications'	open: A111	not played: step 2: no coding of envelope 1.1.1A in the case
+27.22.8/1.7	MO SM CONTROL BY USIM , with Proactive command, the USIM responds with '90 00', Allowed, no modification	open: A111	not played: step 5: no coding of envelope 1.1.1A in the case
+27.22.8/1.8	MO SM CONTROL BY USIM , Send Short Message attempt by user, the USIM responds with '90 00', Allowed, no modification	open: A111	not played: step 2: no coding of envelope 1.1.1 in the case
+27.22.8/1.10	MO SM CONTROL BY USIM over SG in E-UTRAN, with Proactive command, Allowed, no modification	open: A111	not played: step 5: no coding of envelope 1.10.1 in the case
+27.22.8/1.11	MO SM CONTROL BY USIM over SG in E-UTRAN, with user SMS, Allowed, no modification	open: A111	not played: step 2: no coding of envelope 1.10.1 in the case
+27.22.8/1.12	MO SM CONTROL BY USIM over SG in E-UTRAN, with Proactive command, Not allowed	open: A111	not played: step 1: "" is a step of the UICC's the replay does not play
+27.22.8/1.13	MO SM CONTROL BY USIM over SG in E-UTRAN, with user SMS, Not allowed	open: A111	not played: step 2: no coding of envelope 1.10.1 in the case
+27.22.8/1.14	MO SM CONTROL BY USIM over SG in E-UTRAN, with Proactive command, Allowed with modifications	open: A111	not played: step 1: "" is a step of the UICC's the replay does not play
+27.22.8/1.15	MO SM CONTROL BY USIM over SG in E-UTRAN, with user SMS, Allowed with modifications	open: A111	not played: step 2: no coding of envelope 1.10.1 in the case
+27.22.8/1.16	MO SM CONTROL BY USIM over SG in E-UTRAN, with Proactive command, the USIM responds with '90 00', Allowed, no modification	open: A111	not played: step 1: "" is a step of the UICC's the replay does not play
+27.22.8/1.17	MO SM CONTROL BY USIM over SG in E-UTRAN, Send Short Message attempt by user, the USIM responds with '90 00', Allowed, no modification	open: A111	not played: step 2: no coding of envelope 1.10.1 in the case
+27.22.9/1.1	DISPLAY TEXT normal priority, Unpacked 8 bit data for Text String, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.10.1/1.1	CALL CONTROL on EPS PDN for E-UTRAN - default PDN connection activation, allowed without modification	open: A111	not played: step 1: no coding of envelope 1.1.1 in the case
+27.22.10.1/1.2	CALL CONTROL on EPS PDN for E-UTRAN - default PDN connection activation, not allowed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.10.1/1.3	CALL CONTROL on EPS PDN for E-UTRAN - default PDN connection activation, allowed with modification	open: A111	not played: step 1: no coding of envelope 1.1.1 in the case
+27.22.10.1/1.4	CALL CONTROL on EPS PDN for E-UTRAN - PDN connection triggered by user, UICC sends 90 00	open: A111	not played: step 1: no coding of envelope 1.1.1 in the case
+27.22.10.1/1.5	CALL CONTROL on EPS PDN for E-UTRAN - PDN connection triggered by user, UICC sends 93 00	open: A111	not played: step 1: no coding of envelope 1.1.1 in the case
+27.22.10.1/1.6	CALL CONTROL on EPS PDN for E-UTRAN - PDN connection triggered by user, allowed with modification	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.10.1/1.7	CALL CONTROL on EPS PDN - PDN connection activation from OPEN CHANNEL command	open: A111	not played: step 1: no coding of envelope 1.1.1 in the case
+27.22.11.1/1.1	CALL CONTROL on PDP Context Activation - default PDP connection activation, allowed without modification	open: A111	not played: step 1: what was read as envelope 1.1.1 ('00 00') is not one
+27.22.11.1/1.2	CALL CONTROL on PDP Context Activation - default PDP connection activation, not allowed	open: A111	not played: step 1: what was read as envelope 1.1.1 ('00 00') is not one
+27.22.11.1/1.3	CALL CONTROL on PDP Context Activation - default PDP connection activation, allowed with modification	open: A111	not played: step 1: what was read as envelope 1.1.1 ('00 00') is not one
+27.22.11.1/1.4	CALL CONTROL on PDP Context Activation - PDP connection triggered by user, UICC sends 90 00	open: A111	not played: step 1: what was read as envelope 1.1.1 ('00 00') is not one
+27.22.11.1/1.5	CALL CONTROL on PDP Context Activation - PDP connection triggered by user, UICC sends 93 00	open: A111	not played: step 1: what was read as envelope 1.1.1 ('00 00') is not one
+27.22.11.1/1.6	CALL CONTROL on PDP Context Activation - PDP connection triggered by user, allowed with modification	open: A111	not played: step 1: what was read as envelope 1.1.1 ('00 00') is not one
+27.22.11.1/1.7	CALL CONTROL on PDP Context Activation - PDP connection activation from OPEN CHANNEL command	open: A111	not played: step 5: no coding of envelope 1.4.1 in the case
+27.22.12/1.1	REFRESH after change eCall mode, disable FDN in EFEST, E-UTRAN	open: A111	not played: step 7: "SMS-PP Data Download UICC [SW '90 00'] Acknowledgement" is a step of the UICC's the replay does not play
+27.22.12/1.2	REFRESH after change eCall mode, enable FDN in EFEST, E-UTRAN	open: A111	not played: step 8: "SMS-PP Data Download UICC Acknowledgement" is a step of the UICC's the replay does not play
+27.22.12/1.3	REFRESH after changing eCall mode, disable FDN in EFEST, IMS Emergency Services in E-UTRAN	open: A111	not played: step 7: "SMS-PP Data Download UICC [SW '90 00'] Acknowledgement" is a step of the UICC's the replay does not play
+27.22.12/1.4	REFRESH after changing eCall mode, disable FDN in EFEST, UTRAN/GERAN	open: A111	not played: step 7: "SMS-PP Data Download UICC Acknowledgement" is a step of the UICC's the replay does not play
+27.22.12/1.5	REFRESH after change eCall mode, enable FDN in EFEST, UTRAN/GERAN	open: A111	not played: step 8: "SMS-PP Data Download UICC Acknowledgement" is a step of the UICC's the replay does not play
+27.22.13.1/1.1	CALL CONTROL on PDU Session for NG-RAN, PDU Session Establishment, allowed without modification	open: A111	not played: step 1: no coding of envelope 1.1.1 in the case
+27.22.13.1/1.2	CALL CONTROL on PDU Session for NG-RAN, PDU Session Establishment, Not allowed	open: A111	not played: step 1: no coding of envelope 1.1.1 in the case
+27.22.13.1/1.3	CALL CONTROL on PDU Session for NG-RAN, PDU Session Establishment triggered by user, UICC sends 90 00	open: A111	not played: step 1: no coding of envelope 1.1.1 in the case
+27.22.13.1/1.4	CALL CONTROL on PDU Session for NG-RAN, PDU Session Establishment triggered by user, UICC sends 93 00	open: A111	not played: step 1: no coding of envelope 1.1.1 in the case
+27.22.13.1/1.5	CALL CONTROL on PDU Session for NG-RAN, PDU Session Establishment triggered by user, allowed with modification of SM PDU DN request container	open: A111	not played: step 1: no coding of envelope 1.1.1 in the case
+27.22.13.1/1.6	CALL CONTROL on PDU Session for NG-RAN, PDU Session Establishment triggered by user, allowed with modification of ePCO	open: A111	not played: step 1: no coding of envelope 1.1.1 in the case
+27.22.13.1/1.7	CALL CONTROL on PDU Session for NG-RAN, PDU Session Establishment triggered by OPEN CHANNEL, UICC sends 90 00	open: A111	not played: step 1: no coding of envelope 1.1.1 in the case
+27.22.14.1/1.1	SMS-PP Data Download after UE parameters update data (Routing Indicator Data) via DL NAS TRANSPORT message "acknowledgement not requested" and "re-registration not requested"	open: A111	not played: step 6: "EFRouting_Indicator contents updated New EFRouting_Indicator value "00" is a step of the UICC's the replay does not play
+27.22.14.1/1.2	SMS-PP Data Download after UE parameters update data (Routing Indicator Data) via DL NAS TRANSPORT message "acknowledgement not requested" and "re-registration requested"	open: A111	not played: step 6: "EFRouting_Indicator contents updated New EFRouting_Indicator value "00" is a step of the UICC's the replay does not play
+27.22.14.1/1.3	SMS-PP Data Download after UE parameters update data (Routing Indicator Data) via DL NAS TRANSPORT message "acknowledgement requested" and "re-registration requested"	open: A111	not played: step 7: "EFRouting_Indicator contents updated New EFRouting_Indicator value "00" is a step of the UICC's the replay does not play
+27.22.14.1/1.4	SMS-PP Data Download after UE parameters update data (Routing Indicator Data) via DL NAS TRANSPORT message "acknowledgement requested" and "re-registration not requested"	open: A111	not played: step 7: "EFRouting_Indicator contents updated New EFRouting_Indicator value "00" is a step of the UICC's the replay does not play
+27.22.14.2/2.1	SMS-PP Data Download after Steering of Roaming via DL NAS TRANSPORT message secured packet Triple DES with REFRESH command [Steering of Roaming]	open: A111	not played: step 6: a FETCH with no command pending
+27.22.14.2/2.4	SMS-PP Data Download in several ENVELOPE commands after Steering of Roaming via DL NAS TRANSPORT long message secured packet Triple DES with REFRESH command [Steering of Roaming]	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.14.2/2.5	SMS-PP Data Download after Steering of Roaming via DL NAS TRANSPORT message secured packet AES with REFRESH command [Steering of Roaming]	open: A111	not played: step 6: a FETCH with no command pending
+27.22.14.2/2.7	SMS-PP Data Download with IMMEDIATE ACTION in SoR payload after Steering of Roaming via DL NAS TRANSPORT message secured packet AES with REFRESH command [Steering of Roaming]	open: A111	not played: step 6: a FETCH with no command pending
+27.22.14.3/3.1	SMS-PP Data Download after Steering of Roaming via REGISTRATION ACCEPT message with REFRESH command [Steering of Roaming]	open: A111	not played: step 6: a FETCH with no command pending
+27.22.14.3/3.3	SMS-PP Data Download in several ENVELOPE commands after Steering of Roaming via REGISTRATION ACCEPT long message with REFRESH command [Steering of Roaming]	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.14.3/3.4	SMS-PP Data Download with IMMEDIATE ACTION after Steering of Roaming via REGISTRATION ACCEPT message with REFRESH command [Steering of Roaming]	open: A111	not played: step 6: a FETCH with no command pending
+27.22.14.3/3.5	SMS-PP Data Download with IMMEDIATE ACTION in several ENVELOPE commands after Steering of Roaming via REGISTRATION ACCEPT long message with REFRESH command [Steering of Roaming]	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.15/1.1	Geographical location discovery, Preferred GAD shapes is Ellipsoid point with altitude, NG-RAN	open: A111	not played: step 6: no coding of envelope 1.1.1 in the case
+27.22.15/1.2	Geographical location discovery, Ignore latest Geographical Location Request when processing a previous One, NG-RAN	open: A111	not played: step 2: no coding of command 1.2.1 in the case
+27.22.4.1.1/1.1	DISPLAY TEXT normal priority, Unpacked 8 bit data for Text String, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.1/1.2	DISPLAY TEXT normal priority, Unpacked 8 bit data for Text String, screen busy	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.1/1.3	DISPLAY TEXT, high priority, Unpacked 8 bit data for Text String, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.1/1.4	DISPLAY TEXT, Packed, SMS default alphabet, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.1/1.5	DISPLAY TEXT, Clear message after delay, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.1/1.6	DISPLAY TEXT, Text string with 160 bytes, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.1/1.7	DISPLAY TEXT, Backward move in UICC session, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.1/1.8	DISPLAY TEXT, session terminated by user	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.1/1.9	DISPLAY TEXT, icon and text to be displayed, no text string given, not understood by ME	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.2/2.1	DISPLAY TEXT, no response from user	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.3/3.1	DISPLAY TEXT, display of the extension text	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.4/4.1	DISPLAY TEXT, sustained text, unpacked data 8 bits, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.4/4.2	DISPLAY TEXT, sustained text, clear message after delay, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.4/4.3	DISPLAY TEXT, sustained text, wait for user MMI to clear, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.4/4.4	DISPLAY TEXT, sustained text, wait for high priority event to clear, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.5/5.1A	DISPLAY TEXT, display of basic icon, self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.5/5.1B	DISPLAY TEXT, display of basic icon, self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.5/5.2A	DISPLAY TEXT, display of colour icon, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.5/5.2B	DISPLAY TEXT, display of colour icon, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.5/5.3A	DISPLAY TEXT, display of basic icon, not self explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.5/5.3B	DISPLAY TEXT, display of basic icon, not self explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.6/6.1	DISPLAY TEXT, UCS2 coded in Cyrillic	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.7/7.1	DISPLAY TEXT, variable timeout of 10 seconds	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.8.1/8.1	DISPLAY TEXT, Text Attribute with Left Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.8.2/8.2	DISPLAY TEXT, Text Attribute with Center Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.8.3/8.3	DISPLAY TEXT, Text Attribute with Right Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.8.4/8.4	DISPLAY TEXT, Text Attribute with Large Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.8.5/8.5	DISPLAY TEXT, Text Attribute with Small Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.8.6/8.6	DISPLAY TEXT, Text Attribute with Bold On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.8.7/8.7	DISPLAY TEXT, Text Attribute with Italic On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.8.8/8.8	DISPLAY TEXT, Text Attribute with Underline On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.8.9/8.9	DISPLAY TEXT, Text Attribute with Strikethrough On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.8.10/8.10	DISPLAY TEXT, Text Attribute with Foreground and Background Colours	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.9/9.1	DISPLAY TEXT, UCS2 coded - Chinese characters	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.1.10/10.1	DISPLAY TEXT, UCS2 coded - Katakana characters	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.1/1.1	GET INKEY, digits only for character, Unpacked 8 bit data for Text String, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.1/1.2	GET INKEY, digits only for character set, SMS default Alphabet for Text String, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.1/1.3	GET INKEY, backward move	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.1/1.4	GET INKEY, abort	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.1/1.5	GET INKEY, SMS default alphabet for character set, Unpacked 8 bit data for Text String, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.1/1.6	GET INKEY, Max length for the Text String, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.2/2.1	GET INKEY, no response from the user	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.3/3.1	GET INKEY, Text String coding in UCS2 Alphabet in Cyrillic, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.3/3.2	GET INKEY, max length for the Text String coding in UCS2 Alphabet in Cyrillic, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.4/4.1	GET INKEY, characters from UCS2 alphabet in Cyrillic, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.5/5.1	GET INKEY, "Yes/No" Response for the input, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.6/6.1A	GET INKEY, Basic icon, self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.6/6.1B	GET INKEY, Basic icon, self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.6/6.2A	GET INKEY, Basic icon, non self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.6/6.2B	GET INKEY, Basic icon, non self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.6/6.3A	GET INKEY, Colour icon, self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.6/6.3B	GET INKEY, Colour icon, self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.6/6.4A	GET INKEY, Colour icon, non self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.6/6.4B	GET INKEY, Colour icon, non self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.7/7.1	GET INKEY, help information available	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.8/8.1	GET INKEY, variable time out of 10 seconds	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.9.1/9.1	GET INKEY, Text attribute with Left Alignment 	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.9.2/9.2	GET INKEY, Text attribute with Center Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.9.3/9.3	GET INKEY, Text attribute with Right Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.9.4/9.4	GET INKEY, Text attribute with Large Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.9.5/9.5	GET INKEY, Text attribute with Small Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.9.6/9.6	GET INKEY, Text attribute with Bold On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.9.7/9.7	GET INKEY, Text attribute with Italic On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.9.8/9.8	GET INKEY, Text attribute with Underline On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.9.9/9.9	GET INKEY, Text attribute with Strikethrough On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.9.10/9.10	GET INKEY, Text attribute with Foreground and Background Colour	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.10/10.1	GET INKEY, Text String coding in UCS2 Alphabet - Chinese characters, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.10/10.2	GET INKEY, max length for the Text String coding in UCS2 Alphabet - Chinese characters, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.11/11.1	GET INKEY, characters from UCS2 alphabet - Chinese characters, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.12/12.1	GET INKEY, Text String coding in UCS2 Alphabet - Katakana characters, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.12/12.2	GET INKEY, max length for the Text String coding in UCS2 Alphabet - Katakana characters, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.2.13/13.1	GET INKEY, characters from UCS2 alphabet - Katakana characters, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.1/1.1	GET INPUT, digits only, SMS default alphabet, ME to echo text, ME supporting 8 bit data Message	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.1/1.2	GET INPUT, digits only, SMS default alphabet, ME to echo text, packing SMS Point-to-point required by ME	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.1/1.3	GET INPUT, character set, SMS Default Alphabet, ME to echo text, ME supporting 8 bit data Message	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.1/1.4	GET INPUT, digits only, SMS default alphabet, ME to hide text, ME supporting 8 bit data Message	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.1/1.5	GET INPUT, digits only, SMS default alphabet, ME to echo text, ME supporting 8 bit data Message	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.1/1.6	GET INPUT, backwards move	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.1/1.7	GET INPUT, abort	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.1/1.8	GET INPUT, digits only, SMS default alphabet, ME to echo text, ME supporting 8 bit data Message	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.1/1.9	GET INPUT, digits only, SMS default alphabet, ME to echo text, ME supporting 8 bit data Message	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.1/1.10	GET INPUT, null length for the text string, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.2/2.1	GET INPUT, no response from the user	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.3/3.1	GET INPUT, text string coding in UCS2 in Cyrillic, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.3/3.2	GET INPUT, max length for the text string coding in UCS2 in Cyrillic, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.4/4.1	GET INPUT, character set from UCS2 alphabet in Cyrillic, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.4/4.2	GET INPUT, character set from UCS2 alphabet in Cyrillic, Max length for the input, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.5/5.1	GET INPUT, default text for the input, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.5/5.2	GET INPUT, default text for the input with max length, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.6/6.1A	GET INPUT, Basic icon, self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.6/6.1B	GET INPUT, Basic icon, self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.6/6.2A	GET INPUT, Basic icon, non self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.6/6.2B	GET INPUT, Basic icon, non self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.6/6.3A	GET INPUT, Colour icon, self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.6/6.3B	GET INPUT, Colour icon, self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.6/6.4A	GET INPUT, Colour icon, non self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.6/6.4B	GET INPUT, Colour icon, non self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.7/7.1	GET INPUT, digits only, ME to echo text, ME supporting 8 bit data Message, help information available	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.8.1/8.1	GET INPUT, Text attribute - Left Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.8.2/8.2	GET INPUT, Text attribute - Center Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.8.3/8.3	GET INPUT, Text attribute - Right Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.8.4/8.4	GET INPUT, Text attribute - Large Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.8.5/8.5	GET INPUT, Text attribute - Small Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.8.6/8.6	GET INPUT, Text attribute - Bold On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.8.7/8.7	GET INPUT, Text attribute - Italic On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.8.8/8.8	GET INPUT, Text attribute - Underline On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.8.9/8.9	GET INPUT, Text attribute - Strikethrough On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.8.10/8.10	GET INPUT, Text attribute - Foreground and Background Colour	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.9/9.1	GET INPUT, text string coding in UCS2 - Chinese characters, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.9/9.2	GET INPUT, max length for the text string coding in UCS2 - Chinese characters, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.10/10.1	GET INPUT, character set from UCS2 alphabet - Chinese characters, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.10/10.2	GET INPUT, character set from UCS2 alphabet - Chinese characters, Max length for the input, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.11/11.1	GET INPUT, text string coding in UCS2 in Katakana, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.11/11.2	GET INPUT, max length for the text string coding in UCS2 in Katakana, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.12/12.1	GET INPUT, character set from UCS2 alphabet in Katakana, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.3.12/12.2	GET INPUT, character set from UCS2 alphabet in Katakana, Max length for the input, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.4/1.1	MORE TIME	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.1/1.1	PLAY TONE	open: A111	not played: step 1: no coding of command 1.1.1 in the case
+27.22.4.5.1/1.2	PLAY TONE, NG-RAN	open: A111	not played: step 4: no coding of command 1.2.1 in the case
+27.22.4.5.2/2.1	PLAY TONE, character set from UCS2 alphabet in Russian, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.3/3.1A	PLAY TONE, Basic icon, self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.3/3.1B	PLAY TONE, Basic icon, self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.3/3.2A	PLAY TONE, Basic icon, non self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.3/3.2B	PLAY TONE, Basic icon, non self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.3/3.3A	PLAY TONE, Colour icon, self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.3/3.3B	PLAY TONE, Colour icon, self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.3/3.4A	PLAY TONE, Colour icon, non self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.3/3.4B	PLAY TONE, Colour icon, non self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.4.1/4.1	PLAY TONE, Text Attribute - Left Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.4.2/4.2	PLAY TONE, Text Attribute - Centre Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.4.3/4.3	PLAY TONE, Text Attribute - Right Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.4.4/4.4	PLAY TONE, Text Attribute - Large Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.4.5/4.5	PLAY TONE, Text Attribute - Small Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.4.6/4.6	PLAY TONE, Text Attribute - Bold On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.4.7/4.7	PLAY TONE, Text Attribute - Italic On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.4.8/4.8	PLAY TONE, Text Attribute - Underline On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.4.9/4.9	PLAY TONE, Text Attribute - Strikethrough On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.4.10/4.10	PLAY TONE, Text Attribute - Foreground and Background Colour	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.5/5.1	PLAY TONE, character set from UCS2 alphabet in Chinese, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.5.6/6.1	PLAY TONE, with UCS2 in Katakana, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.7.1/1.1	REFRESH, USIM Initialization	open: A111	not played: step 1: command 1.1.1 is not the one fetched
+27.22.4.7.1/1.2	REFRESH, File Change Notification	open: A111	not played: step 1: command 1.2.1 is not the one fetched
+27.22.4.7.1/1.3	REFRESH, USIM Initialization and File Change Notification	open: A111	not played: step 1: "PENDING: REFRESH 1.3.1" is a step of the UICC's the replay does not play
+27.22.4.7.1/1.4	REFRESH, USIM Initialization and Full File Change Notification	open: A111	not played: step 4: "EF EST contents states FDN [New EF EST value: 01] enabled" is a step of the UICC's the replay does not play
+27.22.4.7.1/1.5	REFRESH, UICC Reset	open: A111	not played: step 4: "STATUS[P1='02'] ME indicates to USIM that the termination procedure is" is a step of the UICC's the replay does not play
+27.22.4.7.1/1.6	REFRESH, USIM Initialization after SMS-PP data download	open: A111	not played: step 5: "SW1/SW2 of '90 00'" is a step of the UICC's the replay does not play
+27.22.4.7.1/1.7	REFRESH, USIM Application Reset	open: A111	not played: step 1: command 1.7.1 is not the one fetched
+27.22.4.7.2/2.1	REFRESH, UICC Reset for IMSI Changing procedure	open: A111	not played: step 1: command 2.1.1 is not the one fetched
+27.22.4.7.2/2.2	REFRESH, USIM Application Reset for IMSI Changing procedure 	open: A111	not played: step 1: command 2.2.1 is not the one fetched
+27.22.4.7.2/2.3	REFRESH, 3G Session Reset for IMSI Changing procedure	open: A111	not played: step 1: command 2.3.1 is not the one fetched
+27.22.4.7.2/2.4	REFRESH, reject 3G Session Reset for IMSI Changing procedure during CS call	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.7.2/2.5	REFRESH, reject UICC Reset for IMSI Changing procedure during CS call	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.7.2/2.6	REFRESH, UICC Reset for IMSI Changing procedure during active PDP BER-TLV:      81     03     01     01    04     82     02     82     81       83    02     20 01 context	open: A111	not played: step 3: no coding of command - in the case
+27.22.4.7.2/2.7	REFRESH, 3G Session Reset for IMSI Changing procedure during active PDP context	open: A111	not played: step 3: no coding of command - in the case
+27.22.4.7.3/3.1	REFRESH, Steering of roaming, UTRAN	open: A111	not played: step 6b: no coding of envelope 3.1.2 in the case
+27.22.4.7.3/3.2	REFRESH, Steering of roaming, InterRAT	open: A111	not played: step 10a: "Void" is a step of the UICC's the replay does not play
+27.22.4.7.3/3.3	REFRESH, Steering of roaming, E-UTRAN	open: A111	not played: step 10a: "Void" is a step of the UICC's the replay does not play
+27.22.4.7.3/3.4	REFRESH, Steering of roaming, NG-RAN	open: A111	not played: step 10a: "Update of EF FPLMN" is a step of the UICC's the replay does not play
+27.22.4.7.3/3.5	REFRESH, Steering of roaming with SOR-CMCI criterion 'DNN'	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.7.3/3.6	REFRESH, Steering of roaming with SOR-CMCI criterion 'S-NSSAI SST and SD'	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.7.3/3.7	REFRESH, Steering of roaming with SOR-CMCI criterions 'DNN' and 'S- NSSAI SST and SD' and 'match all'	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.7.3/3.8	REFRESH, Steering of roaming with SOR-CMCI criterion 'MMTEL voice call'	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.7.4/4.1	REFRESH with AID	open: A111	not played: step 3: command 4.1.1 is not the one fetched
+27.22.4.7.5/5.1	REFRESH, UICC Reset for IMSI Changing procedure, E-UTRAN	open: A111	not played: step 1: command 5.1.1 is not the one fetched
+27.22.4.7.5/5.2	REFRESH, 3G Session Reset for IMSI Changing procedure, E-UTRAN	open: A111	not played: step 1: command 5.2.1 is not the one fetched
+27.22.4.7.6/6.1	REFRESH, UICC Reset for IMSI Changing procedure, NG-RAN	open: A111	not played: step 2: command 6.1.1 is not the one fetched
+27.22.4.7.6/6.2	REFRESH, 3G Session Reset for IMSI Changing procedure, NG-RAN	open: A111	not played: step 2: command 6.2.1 is not the one fetched
+27.22.4.7.6/6.3	REFRESH, USIM Application Reset for IMSI Changing procedure, NG-RAN	open: A111	not played: step 2: command 6.3.1 is not the one fetched
+27.22.4.7.6/6.4	REFRESH, reject 3G Session Reset for IMSI Changing procedure during mobile originated call, NG-RAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.7.7/7.1	REFRESH, UICC Reset for SUPI_NAI Changing procedure, NG-RAN	open: A111	not played: step 2: "Update EF SUPI_NAI and EF 5GSN3GPPLOCI." is a step of the UICC's the replay does not play
+27.22.4.7.7/7.2	REFRESH, 3G Session Reset for SUPI_NAI Changing procedure, NG-RAN	open: A111	not played: step 2: "Update EF SUPI_NAI and EF The content of EF SUPI_NAI has been 5GSN3GPP" is a step of the UICC's the replay does not play
+27.22.4.7.7/7.3	REFRESH, USIM Application Reset for SUPI_NAI Changing procedure, NG- RAN	open: A111	not played: step 2: command 7.3.1 is not the one fetched
+27.22.4.7.7/7.4	REFRESH, reject 3G Session Reset for SUPI_NAI Changing procedure during mobile originated call, NG-RAN	open: A111	not played: step 3: command 7.4.1 is not the one fetched
+27.22.4.7.8/8.1	REFRESH, USIM File Change Notification for Generic Bootstrapping Procedure Request, NG-RAN	open: A111	not played: step 2: "Update EFGBABP The content of EFGBABP has been changed to "10012345678" is a step of the UICC's the replay does not play
+27.22.4.8.1/1.1	SET UP MENU and MENU SELECTION, without Help Request, Replace and Remove a Toolkit Menu	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.1/1.2	SET UP MENU, Large Menu with many items or with large items or with Large Alpha Identifier	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.2/2.1	SET UP MENU and MENU SELECTION, with Help Request, Replace and Remove a Toolkit Menu	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.3/3.1	SET UP MENU, next action indicator "Send SM", "Set Up Call", "Launch Browser", "Provide Local Information", successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.4/4.1A	SET UP MENU, BASIC ICON NOT SELF EXPLANATORY in ALPHA ID and ITEMS DATA OBJECTS, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.4/4.1B	SET UP MENU, BASIC ICON NOT SELF EXPLANATORY in ALPHA ID and ITEMS DATA OBJECTS, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.4/4.2A	SET UP MENU, BASIC ICON SELF EXPLANATORY in ALPHA ID and ITEMS DATA OBJECTS, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.4/4.2B	SET UP MENU, BASIC ICON SELF EXPLANATORY in ALPHA ID and ITEMS DATA OBJECTS, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.5/5.1	SET UP MENU, SOFT KEY PREFERRED, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.6.1/6.1	SET UP MENU, Text Attribute - Left Alignment, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.6.2/6.2	SET UP MENU, Text Attribute - Center Alignment, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.6.3/6.3	SET UP MENU, Text Attribute - Right Alignment, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.6.4/6.4	SET UP MENU, Text Attribute - Large Font Size, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.6.5/6.5	SET UP MENU, Text Attribute - Small Font Size, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.6.6/6.6	SET UP MENU, Text Attribute - Bold On, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.6.7/6.7	SET UP MENU, Text Attribute - Italic On, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.6.8/6.8	SET UP MENU, Text Attribute - Underline On, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.6.9/6.9	SET UP MENU, Text Attribute - Strikethrough On, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.6.10/6.10	SET UP MENU, Text Attribute - Foreground and Background Colour, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.7/7.1	SET UP MENU and MENU SELECTION, without Help Request, Replace and Remove a Toolkit Menu, with UCS2 in Cyrillic Characters	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.8/8.1	SET UP MENU and MENU SELECTION, without Help Request, Replace and Remove a Toolkit Menu, with UCS2 - Chinese characters	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.8.9/9.1	SET UP MENU and MENU SELECTION, without Help Request, Replace and Remove a Toolkit Menu, with UCS2 in Katakana Characters	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.1/1.1	SELECT ITEM, mandatory features, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.1/1.2	SELECT ITEM, large menu, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.1/1.3	SELECT ITEM, call options, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.1/1.4	SELECT ITEM, backward move by user, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.1/1.5	SELECT ITEM, "Y", successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.1/1.6	SELECT ITEM, Large menu, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.2/2.1	SELECT ITEM, next action indicator, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.3/3.1	SELECT ITEM, default item, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.4/4.1	SELECT ITEM, help request, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.5/5.1A	SELECT ITEM, BASIC ICON NOT SELF EXPLANATORY, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.5/5.1B	SELECT ITEM, BASIC ICON NOT SELF EXPLANATORY, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.5/5.2A	SELECT ITEM, BASIC ICON SELF EXPLANATORY, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.5/5.2B	SELECT ITEM, BASIC ICON SELF EXPLANATORY, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.6/6.1	SELECT ITEM, PRESENTATION AS A CHOICE OF NAVIGATION OPTIONS, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.6/6.2	SELECT ITEM, PRESENTATION AS A CHOICE OF DATA VALUES, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.7/7.1	SELECT ITEM, SELECTING USING SOFT KEYS PREFERRED, successful, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.8/8.1	SELECT ITEM, no response from user	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.9.1/9.1	SELECT ITEM, Text Attribute - Left Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.9.2/9.2	SELECT ITEM, Text Attribute - Center Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.9.3/9.3	SELECT ITEM, Text Attribute - Right Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.9.4/9.4	SELECT ITEM, Text Attribute - Large Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.9.5/9.5	SELECT ITEM, Text Attribute - Small Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.9.6/9.6	SELECT ITEM, Text Attribute - Bold On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.9.7/9.7	SELECT ITEM, Text Attribute - Italic On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.9.8/9.8	SELECT ITEM, Text Attribute - Underline On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.9.9/9.9	SELECT ITEM, Text Attribute - Strikethrough On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.9.10/9.10	SELECT ITEM, Text Attribute - Foreground and Background Colour	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.10/10.1	SELECT ITEM with UCS2 in Cyrillic characters, 0x80 UCS2 coding, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.10/10.2	SELECT ITEM with UCS2 in Cyrillic characters, 0x81 UCS2 coding, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.10/10.3	SELECT ITEM with UCS2 in Cyrillic characters, 0x82 UCS2 coding, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.11/11.1	SELECT ITEM with UCS2 in Chinese characters, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.12/12.1	SELECT ITEM with UCS2 in Katakana characters, 0x80 UCS2 coding, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.12/12.2	SELECT ITEM with UCS2 - Katakana characters, 0x81 UCS2 coding, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.9.12/12.3	SELECT ITEM with UCS2 - Katakana characters, 0x82 UCS2 coding, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.1/1.1	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.1/1.2	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.1/1.3	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.1/1.4	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.1/1.5	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.1/1.6	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.1/1.7	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.1/1.8	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.1/1.9	Send Short Message over CS/PS, UTRAN/GERAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.2/2.1	SEND SHORT MESSAGE, packing not required, UCS2 (16-bit data in Cyrillic)	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.3/3.1A	SEND SHORT MESSAGE, basic icon self-explanatory, packing not required, 8-bit data, successful	open: A111	not played: a command left pending at the end
+27.22.4.10.3/3.1B	SEND SHORT MESSAGE, basic icon self-explanatory, packing not required, 8-bit data, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.3/3.2A	SEND SHORT MESSAGE, basic icon non-self-explanatory, packing not required, 8-bit data, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.3/3.2B	SEND SHORT MESSAGE, basic icon non-self-explanatory, packing not required, 8-bit data, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.4.1/4.1	SEND SHORT MESSAGE, alpha identifier with Text attribute - Left Alignment, packing not required, SMS default alphabet, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.4.2/4.2	SEND SHORT MESSAGE, alpha identifier with Text attribute - Center Alignment, packing not required, SMS default alphabet, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.4.3/4.3	SEND SHORT MESSAGE, alpha identifier with Text attribute - Right Alignment, packing not required, SMS default alphabet, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.4.4/4.4	SEND SHORT MESSAGE, alpha identifier with Text attribute - Large Font Size, packing not required, SMS default alphabet, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.4.5/4.5	SEND SHORT MESSAGE, alpha identifier with Text attribute - Small Font Size, packing not required, SMS default alphabet, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.4.6/4.6	SEND SHORT MESSAGE, alpha identifier with Text attribute - Bold On, packing not required, SMS default alphabet, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.4.7/4.7	SEND SHORT MESSAGE, alpha identifier with Text attribute - Italic On, packing not required, SMS default alphabet, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.4.8/4.8	SEND SHORT MESSAGE, alpha identifier with Text attribute - Underline On, packing not required, SMS default alphabet, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.4.9/4.9	SEND SHORT MESSAGE, alpha identifier with Text attribute - Strikethrough On, packing not required, SMS default alphabet, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.4.10/4.10	SEND SHORT MESSAGE, alpha identifier with Text attribute - Foreground and Background Colour, packing not required, SMS default alphabet, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.5/5.1	SEND SHORT MESSAGE, packing not required, UCS2 (16-bit data in Chinese)	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.6/6.1	SEND SHORT MESSAGE, packing not required, UCS2 (16-bit data, in Katakana)	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.7/7.1	SEND SHORT MESSAGE, SMS-over-IP, E-UTRAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.7/7.2	SEND SHORT MESSAGE, SMS-over-IP, UTRAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.10.8/8.1	Send Short Message over SGs, E-UTRAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.11.1/1.1A	SEND SS, call forward unconditional, all bearers, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.11.1/1.1B	SEND SS, call forward unconditional, all bearers, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.11.1/1.2	SEND SS, call forward unconditional, all bearers, Return Error	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.11.1/1.3	SEND SS, call forward unconditional, all bearers, Reject	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.11.1/1.4A	SEND SS, call forward unconditional, all bearers, successful, SS request size limit	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.11.1/1.4B	SEND SS, call forward unconditional, all bearers, successful, SS request size limit	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.11.1/1.5	SEND SS, interrogate CLIR status, successful, alpha identifier limits	open: A111	not played: step 1: command 1.5.1: its length 253 is not that of its 9 octets
+27.22.4.11.1/1.6A	SEND SS, call forward unconditional, all bearers, successful, null data alpha identifier	open: A111	not played: step 1: "" is a step of the UICC's the replay does not play
+27.22.4.11.1/1.6B	SEND SS, call forward unconditional, all bearers, successful, null data alpha identifier	open: A111	not played: step 1: "" is a step of the UICC's the replay does not play
+27.22.4.11.2/2.1A	SEND SS, call forward unconditional, all bearers, successful, basic icon self explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.11.2/2.1B	SEND SS, call forward unconditional, all bearers, successful, basic icon self explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.11.2/2.2A	SEND SS, call forward unconditional, all bearers, successful, colour icon self explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.11.2/2.2B	SEND SS, call forward unconditional, all bearers, successful, colour icon self explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.11.2/2.3A	SEND SS, call forward unconditional, all bearers, successful, basic icon non self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.11.2/2.3B	SEND SS, call forward unconditional, all bearers, successful, basic icon non self-explanatory	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.11.2/2.4	SEND SS, call forward unconditional, all bearers, successful, basic icon non self-explanatory, no alpha identifier presented	open: A111	not played: step 1: "SEND SS 2.4.1" is a step of the UICC's the replay does not play
+27.22.4.11.3/3.1	SEND SS, call forward unconditional, all bearers, successful, UCS2 text in Cyrillic	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.11.4.1/4.1A	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Left Alignment	open: A111	not played: step 7: no coding of response 4.1.1A in the case
+27.22.4.11.4.1/4.1B	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Left Alignment	open: A111	not played: step 7: no coding of response 4.1.1B in the case
+27.22.4.11.4.2/4.2A	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Center Alignment	open: A111	not played: step 7: no coding of response 4.1.1A in the case
+27.22.4.11.4.2/4.2B	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Center Alignment	open: A111	not played: step 7: no coding of response 4.1.1B in the case
+27.22.4.11.4.3/4.3A	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Right Alignment	open: A111	not played: step 7: no coding of response 4.1.1A in the case
+27.22.4.11.4.3/4.3B	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Right Alignment	open: A111	not played: step 7: no coding of response 4.1.1B in the case
+27.22.4.11.4.4/4.4A	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Large Font Size	open: A111	not played: step 7: no coding of response 4.1.1A in the case
+27.22.4.11.4.4/4.4B	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Large Font Size	open: A111	not played: step 7: no coding of response 4.1.1B in the case
+27.22.4.11.4.5/4.5A	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Small Font Size	open: A111	not played: step 7: no coding of response 4.1.1A in the case
+27.22.4.11.4.5/4.5B	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Small Font Size	open: A111	not played: step 7: no coding of response 4.1.1B in the case
+27.22.4.11.4.6/4.6A	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Bold On	open: A111	not played: step 7: no coding of response 4.1.1A in the case
+27.22.4.11.4.6/4.6B	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Bold On	open: A111	not played: step 7: no coding of response 4.1.1B in the case
+27.22.4.11.4.7/4.7A	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Italic On	open: A111	not played: step 7: no coding of response 4.1.1A in the case
+27.22.4.11.4.7/4.7B	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Italic On	open: A111	not played: step 7: no coding of response 4.1.1B in the case
+27.22.4.11.4.8/4.8A	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Underline On	open: A111	not played: step 7: no coding of response 4.1.1A in the case
+27.22.4.11.4.8/4.8B	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Underline On	open: A111	not played: step 7: no coding of response 4.1.1B in the case
+27.22.4.11.4.9/4.9A	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Strikethrough On	open: A111	not played: step 7: no coding of response 4.1.1A in the case
+27.22.4.11.4.9/4.9B	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Strikethrough On	open: A111	not played: step 7: no coding of response 4.1.1B in the case
+27.22.4.11.4.10/4.10A	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Foreground and Background Colour	open: A111	not played: step 7: no coding of response 4.1.1A in the case
+27.22.4.11.4.10/4.10B	SEND SS, call forward unconditional, all bearers, successful, alpha identifier with Text attribute - Foreground and Background Colour	open: A111	not played: step 7: no coding of response 4.1.1B in the case
+27.22.4.11.5/5.1A	SEND SS, call forward unconditional, all bearers, successful, UCS2 text in Chinese	open: A111	not played: step 7: no coding of response 5.1.1A in the case
+27.22.4.11.5/5.1B	SEND SS, call forward unconditional, all bearers, successful, UCS2 text in Chinese	open: A111	not played: step 7: no coding of response 5.1.1B in the case
+27.22.4.11.6/6.1A	SEND SS, call forward unconditional, all bearers, successful, UCS2 text in Katakana	open: A111	not played: step 7: no coding of response 6.1.1A in the case
+27.22.4.11.6/6.1B	SEND SS, call forward unconditional, all bearers, successful, UCS2 text in Katakana	open: A111	not played: step 7: no coding of response 6.1.1B in the case
+27.22.4.12.1/1.1	SEND USSD, 7-bit data, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.1/1.2	SEND USSD, 8-bit data, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.1/1.3	SEND USSD, UCS2 data, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.1/1.4	SEND USSD, 7-bit data, unsuccessful (Return Error)	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.1/1.5	SEND USSD, 7-bit data, unsuccessful (Reject)	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.1/1.6	SEND USSD, 256 octets, 7-bit data, successful, long alpha identifier	open: A111	not played: step 1: command 1.6.1: 256 octets, more than '91 XX' announces
+27.22.4.12.1/1.7	SEND USSD, 7-bit data, successful, no alpha identifier	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.1/1.8	SEND USSD, 7-bit data, successful, null length alpha identifier	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.2/2.1A	SEND USSD, 7-bit data, successful, basic icon self explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.2/2.1B	SEND USSD, 7-bit data, successful, basic icon self explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.2/2.2	SEND USSD, 7-bit data, successful, colour icon self explanatory	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.2/2.3A	SEND USSD, 7-bit data, successful, basic icon non self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.2/2.3B	SEND USSD, 7-bit data, successful, basic icon non self-explanatory, requested icon could not be displayed	open: A111	not played: step 1: "PENDING: SEND USSD 2.3.1" is a step of the UICC's the replay does not play
+27.22.4.12.2/2.4	SEND USSD, 7-bit data, basic icon non self-explanatory, no alpha identifier presented	open: A111	not played: step 1: "PENDING: SEND USSD 2.4.1" is a step of the UICC's the replay does not play
+27.22.4.12.3/3.1	SEND USSD, 7-bit data, successful, UCS2 text in Cyrillic	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.4.1/4.1	SEND USSD, 7-bit data, successful, with Text Attribute - Left Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.4.2/4.2	SEND USSD, 7-bit data, successful, with Text Attribute - Center Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.4.3/4.3	SEND USSD, 7-bit data, successful, with Text Attribute - Right Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.4.4/4.4	SEND USSD, 7-bit data, successful, with Text Attribute - Large Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.4.5/4.5	SEND USSD, 7-bit data, successful, with Text Attribute - Small Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.4.6/4.6	SEND USSD, 7-bit data, successful, with Text Attribute - Bold On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.4.7/4.7	SEND USSD, 7-bit data, successful, with Text Attribute - Italic On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.4.8/4.8	SEND USSD, 7-bit data, successful, with Text Attribute - Underline On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.4.9/4.9	SEND USSD, 7-bit data, successful, with Text Attribute - Strikethrough On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.4.10/4.10	SEND USSD, 7-bit data, successful, with Text Attribute - Foreground and Background Colour	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.5/5.1	SEND USSD, 7-bit data, successful, UCS2 text in Chinese	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.12.6/6.1	SEND USSD, 7-bit data, successful, UCS2 text in Katakana	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.1/1.1	SET UP CALL, call confirmed by the user and connected	open: A111	not played: step 10: "The ME shall not have updated EF OCI or EF OCT with the call set-up de" is a step of the UICC's the replay does not play
+27.22.4.13.1/1.2	SET UP CALL, call rejected by the user	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.1/1.4	SET UP CALL, putting all other calls on hold, ME busy	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.1/1.5	SET UP CALL, disconnecting all other calls, ME busy	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.1/1.6	SET UP CALL, only if not currently busy on another call, ME busy	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.1/1.7	SET UP CALL, putting all other calls on hold, call hold is not allowed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.1/1.8	SET UP CALL, Capability configuration	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.1/1.9	SET UP CALL, max dialling number string, no alpha identifier	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.1/1.10	SET UP CALL,256 octets length, long first alpha identifier	open: A111	not played: step 1: command 1.10.1: 256 octets, more than '91 XX' announces
+27.22.4.13.1/1.11A	SET UP CALL, Called party subaddress, command performed successfully	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.1/1.11B	SET UP CALL, Called party subaddress, ME not supporting the called party subaddress	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.1/1.12	SET UP CALL, maximum duration for the redial mechanism	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.2/2.1	SET UP CALL, two alpha identifiers	open: A111	not played: step 1: "" is a step of the UICC's the replay does not play
+27.22.4.13.3/3.1A	SET UP CALL, display of basic icon during confirmation phase, not self- explanatory, successful 	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.3/3.1B	SET UP CALL, display of basic icon during confirmation phase, not self- explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.3/3.2A	SET UP CALL, display of basic icon during confirmation phase, self- explanatory, successful 	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.3/3.2B	SET UP CALL, display of basic icon during confirmation phase, self- explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.3/3.3A	SET UP CALL, display of colour icon during confirmation phase, not self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.3/3.3B	SET UP CALL, display of colour icon during confirmation phase, not self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.3/3.4A	SET UP CALL, display of self explanatory basic icon during set up call, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.3/3.4B	SET UP CALL, display of self explanatory basic icon during set up call, requested icon could not be displayed	open: A111	not played: step 3: "" is a step of the UICC's the replay does not play
+27.22.4.13.4.1/4.1	SET UP CALL, Text Attribute - Left Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.4.2/4.2	SET UP CALL, Text Attribute - Center Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.4.3/4.3	SET UP CALL, Text Attribute - Right Alignment	open: A111	not played: step 1: "" is a step of the UICC's the replay does not play
+27.22.4.13.4.4/4.4	SET UP CALL, Text Attribute - Large Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.4.5/4.5	SET UP CALL, Text Attribute - Small Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.4.6/4.6	SET UP CALL, Text Attribute - Bold On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.4.7/4.7	SET UP CALL, Text Attribute - Italic On	open: A111	not played: step 1: "" is a step of the UICC's the replay does not play
+27.22.4.13.4.8/4.8	SET UP CALL, Text Attribute - Underline On	open: A111	not played: step 1: "" is a step of the UICC's the replay does not play
+27.22.4.13.4.9/4.9	SET UP CALL, Text Attribute - Strikethrough On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.4.10/4.10	SET UP CALL, Text Attribute - Foreground and Background Colour	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.5/5.1	SET UP CALL with UCS2 - Cyrillic Characters, call confirmed by the user and connected	open: A111	not played: step 1: "" is a step of the UICC's the replay does not play
+27.22.4.13.5/5.2	SET UP CALL, two alpha identifiers coded in UCS2 - Cyrillic Characters	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.6/6.1	SET UP CALL with UCS2 - Chinese characters, call confirmed by the user and connected	open: A111	not played: step 1: "" is a step of the UICC's the replay does not play
+27.22.4.13.6/6.2	SET UP CALL, two alpha identifiers coded in UCS2 - Chinese characters	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.7/7.1	SET UP CALL with UCS2 - Katakana characters, call confirmed by the user and connected	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.13.7/7.2	SET UP CALL, two alpha identifiers coded in UCS2 - Katakana characters	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.14/1.1	POLLING OFF	open: A111	not played: step 4: no coding of response 1.1.1 in the case
+27.22.4.14/1.2	POLLING OFF, E-UTRAN	open: A111	not played: step 5: no coding of response 1.1.1 in the case
+27.22.4.14/1.3	POLLING OFF, NG-RAN	open: A111	not played: step 5: no coding of response 1.1.1 in the case
+27.22.4.15/1.1	PROVIDE LOCAL INFORMATION, Local Info (MCC, MNC, LAC & Cell ID)	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.2	PROVIDE LOCAL INFORMATION, IMEI of the ME	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.3	PROVIDE LOCAL INFORMATION, Network Measurement Results (NMR)	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.4	PROVIDE LOCAL INFORMATION, Date, Time, Time Zone	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.5	PROVIDE LOCAL INFORMATION, Language setting	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.6	PROVIDE LOCAL INFORMATION, Timing advance	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.7	PROVIDE LOCAL INFORMATION, Access Technology  Step       Direction       MESSAGE / Action                     Comments 1        UICC -> ME PROACTIVE COMMAND	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.8	Void	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.9	PROVIDE LOCAL INFORMATION, IMEISV of the terminal	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.10	PROVIDE LOCAL INFORMATION, Network Search Mode	open: A111	not played: step 7: no coding of command 1.10.2 in the case
+27.22.4.15/1.11	PROVIDE LOCAL INFORMATION, charge state of the battery	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.12	PROVIDE LOCAL INFORMATION, Intra-Frequency UTRAN Measurements	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.13	PROVIDE LOCAL INFORMATION, Inter-frequency UTRAN Measurements	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.14	PROVIDE LOCAL INFORMATION, Access Technology, E-UTRAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.15	PROVIDE LOCAL INFORMATION, E-UTRAN Intra-Frequency Measurements	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.16	PROVIDE LOCAL INFORMATION, E-UTRAN Inter-Frequency Measurements	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.17	PROVIDE LOCAL INFORMATION, E-UTRAN Local Info (MCC, MNC, TAC & E-UTRAN Cell ID)	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.18	PROVIDE LOCAL INFORMATION, Discovery of surrounding CSG cells	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.19	PROVIDE LOCAL INFORMATION, Location Information for Multiple Access Technologies	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.20	PROVIDE LOCAL INFORMATION, NMR for Multiple Access Technologies	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.21	PROVIDE LOCAL INFORMATION, current access technologies, Multiple Access Technologies	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.22	PROVIDE LOCAL INFORMATION, NG-RAN Local Info (MCC, MNC, TAC & NG-RAN Cell ID)	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.23	PROVIDE LOCAL INFORMATION, Access Technology, NG-RAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.24	PROVIDE LOCAL INFORMATION, slice(s) information	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.25	PROVIDE LOCAL INFORMATION, slice(s) information), no served slice	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.26	PROVIDE LOCAL INFORMATION, slice(s) information), several served	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.26A	PROVIDE LOCAL INFORMATION, slice(s) information), several served	open: A111	not played: step 9: no coding of response - in the case
+27.22.4.15/1.26B	PROVIDE LOCAL INFORMATION, slice(s) information), several served	open: A111	not played: step 9: no coding of response - in the case
+27.22.4.15/1.27	PROVIDE LOCAL INFORMATION, Timing advance in NG-RAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.28	PROVIDE LOCAL INFORMATION, NG-RAN Intra-Frequency Measurements	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.29	PROVIDE LOCAL INFORMATION, NG-RAN Inter-Frequency Measurements	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.30	PROVIDE LOCAL INFORMATION, CAG information list	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.31	PROVIDE LOCAL INFORMATION, Primary Timing advance in Satellite NG- RAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.32	PROVIDE LOCAL INFORMATION, Access Technology, Satellite NG-RAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.33	PROVIDE LOCAL INFORMATION, Rejected slice(s) information) - without S-	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.34	PROVIDE LOCAL INFORMATION, Rejected slice(s) information) - with S-	open: A111	not played: step 4: no coding of command 1.34.1 in the case
+27.22.4.15/1.35	PROVIDE LOCAL INFORMATION, Location Information, Satellite E-UTRAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.36	PROVIDE LOCAL INFORMATION, Network Measurement Results, Satellite E-UTRAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.15/1.37	PROVIDE LOCAL INFORMATION, Timing advance, Satellite E-UTRAN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.16.1/1.1	SET UP EVENT LIST, Set Up Call Connect Event	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.16.1/1.2	SET UP EVENT LIST, Replace Event	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.16.1/1.3	SET UP EVENT LIST, Remove Event	open: A111	not played: step 13: "No ENVELOPE: EVENT DOWNLOAD (call connected) sent" is a step of the UICC's the replay does not play
+27.22.4.16.1/1.4	SET UP EVENT LIST, Remove Event on ME Power Cycle	open: A111	not played: step 10: "No ENVELOPE: EVENT DOWNLOAD (call connected) sent" is a step of the UICC's the replay does not play
+27.22.4.17.1/1.1	PERFORM CARD APDU, card reader 1, additional card inserted, Select MF and Get Response	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.17.1/1.2	PERFORM CARD APDU, card reader 1, additional card inserted, Select DF GSM, Select EF PLMN , Update Binary, Read Binary on EF PLMN	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.17.1/1.3	PERFORM CARD APDU, card reader 1, card inserted, card powered off	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.17.1/1.4	PERFORM CARD APDU, card reader 1, no card inserted	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.17.1/1.5	PERFORM CARD APDU, card reader 7 (which is not the valid card reader identifier of the additional ME card reader)	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.17.2/2.1	PERFORM CARD APDU, card reader 1, card reader detached	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.18.1/1.1	POWER OFF CARD, card reader 1	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.18.1/1.2	POWER OFF CARD, card reader 1, no card inserted	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.18.2/2.1	POWER OFF CARD, card reader 1, no card reader attached	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.19.1/1.1	POWER ON CARD, card reader 1	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.19.1/1.2	POWER ON CARD, card reader 1, no ATR	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.19.1/1.3	POWER ON CARD, card reader 1, no card inserted	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.19.2/2.1	POWER ON CARD, card reader 1, no card reader attached	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.20.1/1.1	GET CARD READER STATUS, card reader 1, card inserted, card powered	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.20.1/1.2	GET CARD READER STATUS, card reader 1, card inserted, card not powered	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.20.1/1.3	GET CARD READER STATUS, card reader 1, card not present	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.20.2/2.1	GET CARD READER STATUS, no card reader attached	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.21.1/1.1	TIMER MANAGEMENT, start timer 1 several times, get the current value of the timer and deactivate the timer successfully	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.21.1/1.2	TIMER MANAGEMENT, start timer 2 several times, get the current value of the timer and deactivate the timer successfully	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.21.1/1.3	TIMER MANAGEMENT, start timer 8 several times, get the current value of the timer and deactivate the timer successfully	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.21.1/1.6	TIMER MANAGEMENT, start 8 timers successfully	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.21.2/2.1	TIMER EXPIRATION, pending proactive UICC command	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.21.2/2.2	TIMER EXPIRATION, UICC application toolkit busy	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.1/1.1	SET UP IDLE MODE TEXT, display idle mode text	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.1/1.2	SET UP IDLE MODE TEXT, replace idle mode text	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.1/1.3	SET UP IDLE MODE TEXT, remove idle mode text	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.1/1.4	SET UP IDLE MODE TEXT, competing information on ME display	open: A111	not played: step 1: no coding of command 1.1.1 in the case
+27.22.4.22.1/1.5	SET UP IDLE MODE TEXT, ME power cycled	open: A111	not played: step 1: no coding of command 1.1.1 in the case
+27.22.4.22.1/1.6	SET UP IDLE MODE TEXT, REFRESH with USIM Initialization	open: A111	not played: step 1: no coding of command 1.1.1 in the case
+27.22.4.22.1/1.7	SET UP IDLE MODE TEXT, large text string	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.2/2.1A	SET UP IDLE MODE TEXT, Icon is self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.2/2.1B	SET UP IDLE MODE TEXT, Icon is self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.2/2.2A	SET UP IDLE MODE TEXT, Icon is not self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.2/2.2B	SET UP IDLE MODE TEXT, Icon is not self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.2/2.3A	SET UP IDLE MODE TEXT, Icon is self-explanatory, colour icon, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.2/2.3B	SET UP IDLE MODE TEXT, Icon is self-explanatory, colour icon, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.2/2.4	SET UP IDLE MODE TEXT, Icon is not self-explanatory, empty text string	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.3/3.1	SET UP IDLE MODE TEXT, UCS2 alphabet text	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.4.1/4.1	SET UP IDLE MODE TEXT, display idle mode text, Text Attribute - Left Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.4.2/4.2	SET UP IDLE MODE TEXT, display idle mode text, Text Attribute - Center Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.4.3/4.3	SET UP IDLE MODE TEXT, display idle mode text, Text Attribute - Right Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.4.4/4.4	SET UP IDLE MODE TEXT, display idle mode text, Text Attribute - Large Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.4.5/4.5	SET UP IDLE MODE TEXT, display idle mode text, Text Attribute - Small Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.4.6/4.6	SET UP IDLE MODE TEXT, display idle mode text, Text Attribute - Bold On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.4.7/4.7	SET UP IDLE MODE TEXT, display idle mode text, Text Attribute - Italic On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.4.8/4.8	SET UP IDLE MODE TEXT, display idle mode text, Text Attribute - Underline On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.4.9/4.9	SET UP IDLE MODE TEXT, display idle mode text, Text Attribute - Strikethrough On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.4.10/4.10	SET UP IDLE MODE TEXT, display idle mode text, Text Attribute - Foreground and Background Colour	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.5/5.1	SET UP IDLE MODE TEXT, UCS2 alphabet text in Chinese	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.22.6/6.1	SET UP IDLE MODE TEXT, UCS2 alphabet text in Katakana	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.1/1.1	RUN AT COMMAND, no alpha identifier presented, request IMSI	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.1/1.2	RUN AT COMMAND, null data alpha identifier presented, request IMSI	open: A111	not played: a command left pending at the end
+27.22.4.23.1/1.3	RUN AT COMMAND, alpha identifier presented, request IMSI	open: A111	not played: step 1: command 1.3.1: its length 35 is not that of its 34 octets
+27.22.4.23.1/1.4	RUN AT COMMAND, no alpha identifier presented, request SUPI in NAI format	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.1/1.5	RUN AT COMMAND, null data alpha identifier presented, request SUPI in NAI format	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.1/1.6	RUN AT COMMAND, alpha identifier presented, request SUPI in NAI format	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.2/2.1A	RUN AT COMMAND, basic icon self explanatory, request IMSI, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.2/2.1B	RUN AT COMMAND, basic icon self explanatory, request IMSI, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.2/2.2A	RUN AT COMMAND, colour icon self explanatory, request IMSI, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.2/2.2B	RUN AT COMMAND, colour icon self explanatory, request IMSI, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.2/2.3A	RUN AT COMMAND, basic icon non self-explanatory, request IMSI, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.2/2.3B	RUN AT COMMAND, basic icon non self-explanatory, request IMSI, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.2/2.4A	RUN AT COMMAND, colour icon non self-explanatory, request IMSI, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.2/2.4B	RUN AT COMMAND, colour icon non self-explanatory, request IMSI, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.2/2.5	RUN AT COMMAND, basic icon non self-explanatory, no alpha identifier presented	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.3.1/3.1	RUN AT COMMAND, with alpha identifier presented, request IMSI, Text Attribute - Left Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.3.2/3.2	RUN AT COMMAND, with alpha identifier presented, request IMSI, Text Attribute - Center Alignment	open: A111	not played: step 1: command 3.2.1: its length 42 is not that of its 34 octets
+27.22.4.23.3.3/3.3	RUN AT COMMAND, with alpha identifier presented, request IMSI, Text Attribute - Right Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.3.4/3.4	RUN AT COMMAND, with alpha identifier presented, request IMSI, Text Attribute - Large Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.3.5/3.5	RUN AT COMMAND, with alpha identifier presented, request IMSI, Text Attribute - Small Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.3.6/3.6	RUN AT COMMAND, with alpha identifier presented, request IMSI, Text Attribute - Bold On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.3.7/3.7	RUN AT COMMAND, with alpha identifier presented, request IMSI, Text Attribute - Italic On	open: A111	not played: step 19: no coding of command 3.7.3 in the case
+27.22.4.23.3.8/3.8	RUN AT COMMAND, with alpha identifier presented, request IMSI, Text Attribute - Underline On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.3.9/3.9	RUN AT COMMAND, with alpha identifier presented, request IMSI, Text Attribute - Strikethrough On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.3.10/3.10	RUN AT COMMAND, with alpha identifier presented, request IMSI, Text Attribute - Foreground and Background Colour	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.4/4.1	RUN AT COMMAND, alpha identifier presented coded with UCS2 in Cyrillic, request ME Manufacturer ID	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.5/5.1	RUN AT COMMAND, alpha identifier presented coded with UCS2 in Chinese, request ME Manufacturer ID	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.23.6/6.1	RUN AT COMMAND, alpha identifier presented coded with UCS2 in Katakana, request ME Manufacturer ID	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.1/1.1	SEND DTMF, normal	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.1/1.2	SEND DTMF, containing alpha identifier	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.1/1.3	SEND DTMF, containing alpha identifier with null data object	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.1/1.4	SEND DTMF, mobile is not in a speech call	open: A111	not played: step 1: command 1.1.1 is not the one fetched
+27.22.4.24.2/2.1A	SEND DTMF, BASIC ICON self explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.2/2.1B	SEND DTMF, BASIC ICON self explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.2/2.2A	SEND DTMF, COLOUR-ICON self explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.2/2.2B	SEND DTMF, COLOUR-ICON self explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.2/2.3A	SEND DTMF, Alpha identifier & BASIC-ICON, not self-explanatory, successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.2/2.3B	SEND DTMF, Alpha identifier & BASIC-ICON, not self-explanatory, requested icon could not be displayed	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.3/3.1	SEND DTMF, successful, UCS2 text in Cyrillic	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.4.1/4.1	SEND DTMF, with text attribute - Left Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.4.2/4.2	SEND DTMF, with text attribute - Center Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.4.3/4.3	SEND DTMF, with text attribute - Right Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.4.4/4.4	SEND DTMF, with text attribute - Large Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.4.5/4.5	SEND DTMF, with text attribute - Small Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.4.6/4.6	SEND DTMF, with text attribute - Bold On	open: A111	not played: step 4: command 4.6.1: its length 35 is not that of its 36 octets
+27.22.4.24.4.7/4.7	SEND DTMF, with text attribute - Italic On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.4.8/4.8	SEND DTMF, with text attribute - Underline On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.4.9/4.9	SEND DTMF, with text attribute - Strikethrough On	open: A111	not played: step 4: command 4.9.1: its length 35 is not that of its 22 octets
+27.22.4.24.4.10/4.10	SEND DTMF, with text attribute - Foreground and Background Colour	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.5/5.1	SEND DTMF, successful, UCS2 text in Chinese	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.24.6/6.1	SEND DTMF, successful, UCS2 text	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.25/1.1	LANGUAGE NOTIFICATION	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.25/1.2	LANGUAGE NOTIFICATION	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.1/1.1	LAUNCH BROWSER, connect to the default URL	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.1/1.2	LAUNCH BROWSER, connect to the specified URL, alpha identifier length=0	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.1/1.3	LAUNCH BROWSER, Browser identity, no alpha identifier	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.1/1.4	LAUNCH BROWSER, only GPRS bearer specified and gateway/proxy identity, GPRS supported by USS	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.1/1.6	LAUNCH BROWSER, ME does not support Launch Browser with Default URL	open: A111	not played: step 3: "" is a step of the UICC's the replay does not play
+27.22.4.26.2/2.1	LAUNCH BROWSER, use the existing browser, connect to the specified URL	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.2/2.2	LAUNCH BROWSER, close the existing browser session and launch new browser session, connect to the specified URL	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.2/2.3	LAUNCH BROWSER, if not already launched	open: A111	not played: step 4: "IF (NOT A.1/155)_THEN [ME unable to process command - browser" is a step of the UICC's the replay does not play
+27.22.4.26.3/3.1	LAUNCH BROWSER, use the existing browser, connect to the specified URL, UCS2 in Cyrillic	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.4/4.1A	LAUNCH BROWSER, use the existing browser, icon not self explanatory, successful	open: A111	not played: step 1: command 4.1.1 is not the one fetched
+27.22.4.26.4/4.1B	LAUNCH BROWSER, use the existing browser, icon not self explanatory, requested icon could not be displayed	open: A111	not played: step 1: command 4.1.1 is not the one fetched
+27.22.4.26.4/4.2A	LAUNCH BROWSER, use the existing browser, icon self explanatory, successful	open: A111	not played: step 1: command 4.2.1 is not the one fetched
+27.22.4.26.4/4.2B	LAUNCH BROWSER, use the existing browser, icon self explanatory, requested icon could not be displayed	open: A111	not played: step 1: command 4.2.1 is not the one fetched
+27.22.4.26.5.1/5.1	LAUNCH BROWSER, connect to the specified URL with Text Attribute - Left Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.5.2/5.2	LAUNCH BROWSER, connect to the default URL with Text Attribute - Center Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.5.3/5.3	LAUNCH BROWSER, connect to the specified URL with Text Attribute - Right Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.5.4/5.4	LAUNCH BROWSER, connect to the specified URL with Text Attribute - Large Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.5.5/5.5	LAUNCH BROWSER, connect to the specified URL with Text Attribute - Small Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.5.6/5.6	LAUNCH BROWSER, connect to the specified URL with Text Attribute - Bold On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.5.7/5.7	LAUNCH BROWSER, connect to the specified URL with Text Attribute - Italic On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.5.8/5.8	LAUNCH BROWSER, connect to the specified URL with Text Attribute - Underline On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.5.9/5.9	LAUNCH BROWSER, connect to the specified URL with Text Attribute - Strikethrough On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.5.10/5.10	LAUNCH BROWSER, connect to the specified URL with Text Attribute - Foreground and Background Colour	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.6/6.1	LAUNCH BROWSER, use the existing browser, connect to the specified URL, UCS2 in Chinese	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.7/7.1	LAUNCH BROWSER, use the existing browser, connect to the specified URL, UCS2 in Katakana	open: A111	not played: step 1: command 7.1.1: its length 34 is not that of its 40 octets
+27.22.4.26.8/8.1	LAUNCH BROWSER, only NG-RAN bearer specified and gateway proxy identity	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.8/8.2	LAUNCH BROWSER, Trigger LAUNCH BROWSER by CALL CONTROL	open: A111	not played: step 2: no coding of envelope 8.2.1 in the case
+27.22.4.26.8/8.3	LAUNCH BROWSER, LAUNCH BROWSER, Trigger LAUNCH BROWSER by MT Call event	open: A111	not played: step 1: the case prints two codings of command 8.3.1
+27.22.4.26.8/8.4	LAUNCH BROWSER, Trigger LAUNCH BROWSER during mobile originated call	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.8/8.5	LAUNCH BROWSER, Trigger LAUNCH BROWSER during mobile terminated call	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.26.8/8.6	LAUNCH BROWSER, 2 consecutive LAUNCH BROWSER	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.2/2.2	OPEN CHANNEL, immediate link establishment GPRS, no alpha identifier, with network access name	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.2/2.3	OPEN CHANNEL, immediate link establishment, GPRS, with alpha identifier	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.2/2.4	OPEN CHANNEL, immediate link establishment, GPRS, with null alpha identifier	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.2/2.5	OPEN CHANNEL, immediate link establishment, GPRS, command performed with modifications (buffer size) 	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.2/2.7A	OPEN CHANNEL, immediate link establishment, GPRS, open command with alpha identifier, User did not accept the proactive command	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.2/2.7B	OPEN CHANNEL, immediate link establishment, GPRS, open command with alpha identifier, User did not accept the proactive command	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.2/2.9	OPEN CHANNEL, immediate link establishment, no alpha identifier, with network access name	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.2/2.10	OPEN CHANNEL, multi Open Channel, one in TCP Server mode and one in TCP Client mode	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.3.2/3.1	OPEN CHANNEL, Default Bearer, GPRS, with null alpha identifier	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.5.1/5.1	OPEN CHANNEL, immediate link establishment, GPRS, Text Attribute - Left Alignment	open: A111	not played: step 1: the case prints two codings of command 5.1.1
+27.22.4.27.5.2/5.2	OPEN CHANNEL, immediate link establishment, GPRS, Text Attribute - Center Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.5.3/5.3	OPEN CHANNEL, immediate link establishment, GPRS, Text Attribute - Right Alignment	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.5.4/5.4	OPEN CHANNEL, immediate link establishment, GPRS, Text Attribute - Large Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.5.5/5.5	OPEN CHANNEL, immediate link establishment, GPRS, Text Attribute - Small Font Size	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.5.6/5.6	OPEN CHANNEL, immediate link establishment, GPRS, Text Attribute - Bold On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.5.7/5.7	OPEN CHANNEL, immediate link establishment, GPRS, Text Attribute - Italic On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.5.8/5.8	OPEN CHANNEL, immediate link establishment, GPRS, Text Attribute - Underline On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.5.9/5.9	OPEN CHANNEL, immediate link establishment, GPRS, Text Attribute - Strikethrough On	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.5.10/5.10	OPEN CHANNEL, immediate link establishment, GPRS, Text Attribute - Foreground and Background Colour	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.6/6.1	OPEN CHANNEL, immediate link establishment, E-UTRAN, bearer type '02'	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.6/6.2	OPEN CHANNEL, immediate link establishment, E-UTRAN, bearer type '0B'	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.6/6.3	OPEN CHANNEL, immediate link establishment, E-UTRAN, bearer type '02', with Network Access Name, with alpha identifier	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.6/6.4	OPEN CHANNEL, immediate link establishment, E-UTRAN, bearer type '03', with alpha identifier, user did not accept the proactive command	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.6/6.5	OPEN CHANNEL, immediate link establishment, E-UTRAN, bearer type '03' - Default EPS bearer	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.6/6.6	OPEN CHANNEL, BIP is not a 3GPP PS data off exempt service	open: A111	not played: step 6: "SMS-PP Data Download UICC [SW '90 00'] Acknowledgement" is a step of the UICC's the replay does not play
+27.22.4.27.6/6.7	OPEN CHANNEL, BIP is a 3GPP PS data off exempt service	open: A111	not played: step 6: "SMS-PP Data Download UICC [SW '90 00'] Acknowledgement" is a step of the UICC's the replay does not play
+27.22.4.27.6/6.8	OPEN CHANNEL, Maximum number of open channel requests	open: A111	not played: step 1: no coding of command 6.8.1 in the case
+27.22.4.27.7/7.1	OPEN CHANNEL for IMS, IARI list stored on the USIM	open: A111	not played: step 1: the case prints two codings of command 7.1.1
+27.22.4.27.8/8.1	OPEN CHANNEL, immediate link establishment, NG-RAN, bearer type '03' - Default PDU Session	open: A111	not played: step 4: no coding of command 8.1.1 in the case
+27.22.4.27.8/8.2	OPEN CHANNEL, immediate link establishment, NG-RAN, bearer type '0C'	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.8/8.3	OPEN CHANNEL, NG-RAN, bearer type '0C', after receiving policy update for URSP from network	open: A111	not played: step 6: no coding of command 8.3.1 in the case
+27.22.4.27.8/8.4	OPEN CHANNEL, NG-RAN, bearer type '0C', PDU Session is already available for the same DNN	open: A111	not played: step 4: no coding of command 8.4.1 in the case
+27.22.4.27.8/8.5	OPEN CHANNEL, immediate link establishment, NG-RAN, bearer type '02'	open: A111	not played: step 4: command 8.5.1: a value left open ('xx') in it
+27.22.4.27.8/8.6	OPEN CHANNEL, immediate link establishment, NG-RAN, bearer type '0B'	open: A111	not played: step 4: command 8.6.1: a value left open ('xx') in it
+27.22.4.27.9/9.1	OPEN CHANNEL, immediate link establishment, Satellite NG-RAN, bearer type '03' - Default PDU Session	open: A111	not played: step 4: no coding of command 9.1.1 in the case
+27.22.4.27.9/9.2	OPEN CHANNEL, immediate link establishment, Satellite NG-RAN, bearer type '0C'	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.9/9.3	OPEN CHANNEL, Satellite NG-RAN, bearer type '0C', after receiving policy update for URSP from network	open: A111	not played: step 6: no coding of command 9.3.1 in the case
+27.22.4.27.9/9.4	OPEN CHANNEL, Satellite NG-RAN, bearer type '0C', PDU Session is already available for the same DNN	open: A111	not played: step 4: no coding of command 9.4.1 in the case
+27.22.4.27.9/9.5	OPEN CHANNEL, immediate link establishment, Satellite NG-RAN, bearer type '02'	open: A111	not played: step 4: command 9.5.1: a value left open ('xx') in it
+27.22.4.27.9/9.6	OPEN CHANNEL, immediate link establishment, Satellite, bearer type '0B'	open: A111	not played: step 4: command 9.6.1: a value left open ('xx') in it
+27.22.4.27.10/10.1	OPEN CHANNEL, immediate link establishment, Satellite E-UTRAN, bearer type '02'	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.10/10.2	OPEN CHANNEL, immediate link establishment, Satellite E-UTRAN, bearer type '0B'	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.10/10.3	OPEN CHANNEL, immediate link establishment, Satellite E-UTRAN, bearer type '02', with Network Access Name, with alpha identifier	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.10/10.4	OPEN CHANNEL, immediate link establishment, Satellite E-UTRAN, bearer type '03', with alpha identifier, user did not accept the proactive command	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.27.10/10.5	OPEN CHANNEL, immediate link establishment, Satellite E-UTRAN, bearer type '03' - Default EPS bearer	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.28.4/4.2	CLOSE CHANNEL, NG-RAN, bearer type '0C', successful	transcribed	test_conf_cat.c:play_document; the card as the UICC, every operation as printed
+27.22.4.29.2.1	RECEIVE DATA (support of Text Attribute - Left Alignment)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.29.2.2	RECEIVE DATA (support of Text Attribute - Center Alignment)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.29.2.3	RECEIVE DATA (support of Text Attribute - Right Alignment)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.29.2.4	RECEIVE DATA (support of Text Attribute - Large Font Size)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.29.2.5	RECEIVE DATA (support of Text Attribute - Small Font Size)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.29.2.6	RECEIVE DATA (support of Text Attribute - Bold On)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.29.2.7	RECEIVE DATA (support of Text Attribute - Italic On)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.29.2.8	RECEIVE DATA (support of Text Attribute - Underline On)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.29.2.9	RECEIVE DATA (support of Text Attribute - Strikethrough On)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.29.2.10	RECEIVE DATA (support of Text Attribute - Foreground and Background Colour)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.30.1	SEND DATA (normal)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.30.2.1	SEND DATA (support of Text Attribute - Left Alignment)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.30.2.2	SEND DATA (support of Text Attribute - Center Alignment)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.30.2.3	SEND DATA (support of Text Attribute - Right Alignment)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.30.2.4	SEND DATA (support of Text Attribute - Large Font Size)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.30.2.5	SEND DATA (support of Text Attribute - Small Font Size)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.30.2.6	SEND DATA (support of Text Attribute - Bold On)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.30.2.7	SEND DATA (support of Text Attribute - Italic On)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.30.2.8	SEND DATA (support of Text Attribute - Underline On)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.30.2.9	SEND DATA (support of Text Attribute - Strikethrough On)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.30.2.10	SEND DATA (support of Text Attribute - Foreground and Background Colour)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.30.3	SEND DATA (E-UTRAN)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.30.4	SEND DATA (NG-RAN)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.7.10	Data available event	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.1	Initialization of USIM Application Toolkit Enabled UICC by USIM	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.6.2	and 27.22.4.11	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.7.17	to test NB-IoT	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.31	and 27.22.7.10	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.2	Contents of the TERMINAL PROFILE command	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.3	Servicing of proactive UICC commands	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.6	POLL INTERVAL	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.28.1	CLOSE CHANNEL(normal)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.28.2.1	CLOSE CHANNEL (support of Text Attribute - Left Alignment)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.28.2.2	CLOSE CHANNEL (support of Text Attribute - Center Alignment)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.28.2.3	CLOSE CHANNEL (support of Text Attribute - Right Alignment)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.28.2.4	CLOSE CHANNEL (support of Text Attribute - Large Font Size)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.28.2.5	CLOSE CHANNEL (support of Text Attribute - Small Font Size)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.28.2.6	CLOSE CHANNEL (support of Text Attribute - Bold On)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.28.2.7	CLOSE CHANNEL (support of Text Attribute - Italic On)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.28.2.8	CLOSE CHANNEL (support of Text Attribute - Underline On)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.28.2.9	CLOSE CHANNEL (support of Text Attribute - Strikethrough On)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.28.2.10	CLOSE CHANNEL (support of Text Attribute - Foreground and Background Colour)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.28.3	CLOSE CHANNEL(E-UTRAN/EPC)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it
+27.22.4.29.1	RECEIVE DATA (NORMAL)	open: A111	no expected sequence: the case's procedure is in prose, and the replay of tests/test_conf_cat.c has no operations for it

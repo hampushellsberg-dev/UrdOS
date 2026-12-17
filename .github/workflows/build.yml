@@ -1,0 +1,191 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# -----------------------------------------------------------------------------
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program. If not, see <https://www.gnu.org/licenses/>.
+#
+# Copyright (c) 2026 1oT OÜ. Authored by Hampus Hellsberg.
+# -----------------------------------------------------------------------------
+
+# Every push to main or a release/ branch, and every pull request, is built and tested on Linux, Windows and macOS. A pushed
+# tag <board>/v<version> is built and tested the same way and then published as a GitHub release with the programs of all
+# three: the annotated tag's message is the page (docs/releasing.md). What a runner does not have is skipped by name: the
+# SGP.26 material, the specification library, the Pico SDK. Nothing here makes a firmware file.
+name: Build
+
+on:
+  push:
+    branches: [main, "release/**"]
+    tags: ["*/v*"]
+  pull_request:
+    branches: [main, "release/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  release-ref-policy:
+    name: Release tag policy
+    runs-on: ubuntu-latest
+    outputs:
+      tag_object: ${{ steps.tag.outputs.tag_object }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: The tag is annotated, on main or a release branch, and its message is the release's notes
+        id: tag
+        if: startsWith(github.ref, 'refs/tags/')
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG="${GITHUB_REF#refs/tags/}"
+          # The checkout makes the tag a lightweight one (actions/checkout issue 290): the tag object is read from the API.
+          test "$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/tags/${TAG}" --jq .object.type)" = tag \
+            || { echo "::error::${TAG} is not an annotated tag"; exit 1; }
+          OBJECT="$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/tags/${TAG}" --jq .object.sha)"
+          test "$(gh api "repos/${GITHUB_REPOSITORY}/git/tags/${OBJECT}" --jq .object.sha)" = "${GITHUB_SHA}"
+          LINE=""
+          for ref in $(git for-each-ref --format='%(refname)' refs/remotes/origin/main 'refs/remotes/origin/release/*'); do
+            if git merge-base --is-ancestor "${GITHUB_SHA}" "${ref}"; then LINE="${ref}"; break; fi
+          done
+          test -n "${LINE}" || { echo "::error::${TAG} is on neither main nor a release branch"; exit 1; }
+          gh api "repos/${GITHUB_REPOSITORY}/git/tags/${OBJECT}" --jq .message > "${RUNNER_TEMP}/notes"
+          git log -1 --format=%B "${GITHUB_SHA}" -- > "${RUNNER_TEMP}/commit"
+          python3 tools/release/release_notes.py check "${TAG}" "${RUNNER_TEMP}/notes" "${RUNNER_TEMP}/commit"
+          echo "tag_object=${OBJECT}" >> "${GITHUB_OUTPUT}"
+
+  build-and-test:
+    name: ${{ matrix.name }}
+    needs: release-ref-policy
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: Linux x86_64, runner: ubuntu-22.04, system: linux-x86_64, exe: "" }
+          - { name: Windows x86_64, runner: windows-latest, system: windows-x86_64, exe: ".exe" }
+          - { name: macOS arm64, runner: macos-15, system: macos-arm64, exe: "" }
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.13"
+      - name: Tools
+        run: python -m pip install --disable-pip-version-check meson==1.7.0 ninja==1.13.0 cryptography==46.0.4
+      - name: Licence headers and generated pages
+        if: runner.os == 'Linux'
+        run: |
+          python tools/license_header.py --check
+          python tools/gen_docs.py --check --skip-figures
+      - name: Build
+        env:
+          # The runner's MinGW-w64, not Visual Studio's compiler: the code is C11 as GCC and Clang read it.
+          CC: ${{ runner.os == 'Windows' && 'gcc' || 'cc' }}
+        run: |
+          meson setup build/host -Dapplet_runtime=false
+          meson compile -C build/host --ninja-args=-k0
+      - name: OpenSSL for the live TLS tests
+        if: runner.os == 'macOS'
+        run: |
+          brew list openssl@3 >/dev/null 2>&1 || brew install openssl@3
+          echo "$(brew --prefix openssl@3)/bin" >> "${GITHUB_PATH}"
+      - name: Tests
+        run: |
+          meson test -C build/host --print-errorlogs || {
+            # The last lines are above; what failed first is often earlier in a long log.
+            grep -E "^(FAIL|PROBLEM|Traceback)" build/host/meson-logs/testlog.txt | cut -c1-300 | head -60; exit 1; }
+      - name: The programs from outside
+        run: python tools/release/smoke.py build/host/urdos-host${{ matrix.exe }} python tools/urdos_build.py
+      - name: What pyscard is built with
+        run: |
+          case "${RUNNER_OS}" in
+            Linux) sudo apt-get update -qq && sudo apt-get install -y -qq libpcsclite-dev swig ;;
+            macOS) command -v swig || brew install swig ;;
+            Windows) command -v swig || choco install swig -y --no-progress ;;
+          esac
+      - name: The packaged builder
+        run: |
+          python -m pip install --disable-pip-version-check -r tools/release/packaged-requirements.txt
+          python -m PyInstaller --noconfirm --log-level WARN --distpath build/dist --workpath build/pyi tools/release/urdos-build.spec
+          python tools/release/smoke.py build/host/urdos-host${{ matrix.exe }} build/dist/urdos-build${{ matrix.exe }}
+      - name: The archive
+        run: python tools/release/archive.py ${{ matrix.system }}
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: urdos-${{ matrix.system }}
+          path: build/archive/*
+          if-no-files-found: error
+          retention-days: 7
+
+  docs-strict:
+    name: Docs (mkdocs --strict)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.13"
+      - run: python -m pip install --disable-pip-version-check mkdocs==1.6.1 mkdocs-material==9.7.7 pymdown-extensions==11.0.1
+      - run: mkdocs build --strict --site-dir "${RUNNER_TEMP}/site"
+
+  publish-release:
+    name: Publish the GitHub release
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: [release-ref-policy, build-and-test, docs-strict]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@018cc2cf5baa6db3ef3c5f8a56943fffe632ef53 # v6
+        with:
+          pattern: urdos-*
+          merge-multiple: true
+          path: assets
+      - name: The source, the checksums and the page
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OBJECT: ${{ needs.release-ref-policy.outputs.tag_object }}
+        run: |
+          set -euo pipefail
+          TAG="${GITHUB_REF#refs/tags/}"
+          NAME="urdos-${TAG#*/v}"
+          git archive --format=tar.gz --prefix="${NAME}/" -o "assets/${NAME}-source.tar.gz" "${GITHUB_SHA}"
+          (cd assets && sha256sum -- * > ../SHA256SUMS && mv ../SHA256SUMS . && cat SHA256SUMS)
+          # The tag is still the one that was judged.
+          test "$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/tags/${TAG}" --jq .object.sha)" = "${OBJECT}"
+          gh api "repos/${GITHUB_REPOSITORY}/git/tags/${OBJECT}" --jq .message > "${RUNNER_TEMP}/notes"
+          git log -1 --format=%B "${GITHUB_SHA}" -- > "${RUNNER_TEMP}/commit"
+          python3 tools/release/release_notes.py check "${TAG}" "${RUNNER_TEMP}/notes" "${RUNNER_TEMP}/commit" "${RUNNER_TEMP}/page"
+          ls assets | tr "\n" " "
+          test "$(ls assets | wc -l)" = 5
+          gh release create "${TAG}" --title "UrdOS ${TAG}" --notes-file "${RUNNER_TEMP}/page" --verify-tag assets/*
+          gh release view "${TAG}" --json body --jq .body > "${RUNNER_TEMP}/published"
+          python3 tools/release/release_notes.py published "${RUNNER_TEMP}/page" "${RUNNER_TEMP}/published"

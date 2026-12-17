@@ -1,0 +1,301 @@
+# module	Table 5 row	sequence	outcome	note (why an outcome other than HELD stands)
+test_sgp33_auth	4.2.12.2.1	#01	HELD	
+test_sgp33_auth	4.2.13.2.1	#01	HELD	
+test_sgp33_auth	4.2.13.2.1	#02	HELD	
+test_sgp33_auth	4.2.13.2.1	#03	HELD	
+test_sgp33_auth	4.2.13.2.2	#01	NOT APPLICABLE	SGP.33-1 v1.2 page 40: 'This test case is FFS'; SGP.23 v1.14's case (page 116) is an integrated eUICC's (O_E_INTEGRATED N)
+test_sgp33_auth	4.2.18.2.1	#01	HELD	
+test_sgp33_auth	4.2.18.2.1	#02	HELD	
+test_sgp33_auth	4.2.18.2.1	#03	HELD	
+test_sgp33_auth	4.2.18.2.2	#01	HELD	
+test_sgp33_auth	4.2.18.2.2	#02	HELD	
+test_sgp33_auth	4.2.18.2.2	#03	HELD	
+test_sgp33_auth	4.2.18.2.4	#01	HELD	
+test_sgp33_auth	4.2.18.2.4	#02	HELD	
+test_sgp33_auth	4.2.18.2.4	#03	HELD	
+test_sgp33_auth	4.2.18.2.4	#04	HELD	
+test_sgp33_auth	4.2.18.2.4	#05	HELD	
+test_sgp33_auth	4.2.18.2.4	#06	HELD	
+test_sgp33_auth	4.2.18.2.4	#07	HELD	
+test_sgp33_auth	4.2.18.2.5	#01	HELD	
+test_sgp33_auth	4.2.18.2.5	#02	HELD	
+test_sgp33_auth	4.2.18.2.6	#01	HELD	
+test_sgp33_auth	4.2.18.2.6	#02	HELD	
+test_sgp33_auth	4.2.18.2.8	#01	HELD	
+test_sgp33_auth	4.2.18.2.8	#02	HELD	
+test_sgp33_auth	4.2.18.2.8	#03	HELD	
+test_sgp33_auth	4.2.18.2.8	#04	HELD	
+test_sgp33_auth	4.2.18.2.8	#05	HELD	
+test_sgp33_auth	4.2.18.2.8	#06	HELD	
+test_sgp33_auth	4.2.19.2.1	#01	NOT APPLICABLE	SGP.33-1 v1.2 page 58: Test Sequence #01 Nominal: VOID
+test_sgp33_auth	4.2.19.2.1	#02	NOT APPLICABLE	SGP.33-1 v1.2 page 58: Test Sequence #02 Nominal: VOID
+test_sgp33_auth	4.2.19.2.1	#03	NOT APPLICABLE	SGP.33-1 v1.2 page 58: Test Sequence #03 Nominal: VOID
+test_sgp33_auth	4.2.19.2.1	#04	HELD	
+test_sgp33_auth	4.2.19.2.1	#05	HELD	
+test_sgp33_auth	4.2.19.2.1	#06	HELD	
+test_sgp33_auth	4.2.19.2.1	#07	HELD	
+test_sgp33_auth	4.2.19.2.1	#08	HELD	
+test_sgp33_auth	4.2.19.2.2	#01	NOT APPLICABLE	SGP.33-1 v1.2 page 58: Test Sequence #01 Nominal: VOID
+test_sgp33_auth	4.2.19.2.2	#02	NOT APPLICABLE	SGP.33-1 v1.2 page 58: Test Sequence #02 Nominal: VOID
+test_sgp33_auth	4.2.19.2.2	#03	NOT APPLICABLE	SGP.33-1 v1.2 page 58: Test Sequence #03 Nominal: VOID
+test_sgp33_auth	4.2.19.2.2	#04	HELD	
+test_sgp33_auth	4.2.19.2.2	#05	HELD	
+test_sgp33_auth	4.2.19.2.2	#06	HELD	
+test_sgp33_auth	4.2.19.2.2	#07	HELD	
+test_sgp33_auth	4.2.19.2.2	#08	HELD	
+test_sgp33_auth	4.2.19.2.4	#01	HELD	
+test_sgp33_auth	4.2.19.2.4	#02	HELD	
+test_sgp33_cases	4.2.21.2.1	#01	HELD	
+test_sgp33_cases	4.2.21.2.1	#02	HELD	
+test_sgp33_download	4.2.10.2.1	#01	HELD	
+test_sgp33_download	4.2.10.2.1	#02	HELD	
+test_sgp33_download	4.2.10.2.1	#03	HELD	
+test_sgp33_download	4.2.10.2.2	#01	HELD	
+test_sgp33_download	4.2.10.2.2	#02	HELD	
+test_sgp33_download	4.2.10.2.2	#03	HELD	
+test_sgp33_download	4.2.10.2.4	#01	HELD	
+test_sgp33_download	4.2.10.2.4	#02	HELD	
+test_sgp33_download	4.2.10.2.4	#03	HELD	
+test_sgp33_download	4.2.10.2.4	#04	HELD	
+test_sgp33_download	4.2.10.2.4	#05	HELD	
+test_sgp33_download	4.2.10.2.4	#06	HELD	
+test_sgp33_download	4.2.10.2.4	#07	HELD	
+test_sgp33_download	4.2.10.2.4	#08	HELD	
+test_sgp33_download	4.2.11.2.1	#01	HELD	
+test_sgp33_download	4.2.11.2.1	#02	HELD	
+test_sgp33_download	4.2.11.2.2	#01	HELD	
+test_sgp33_download	4.2.11.2.2	#02	HELD	
+test_sgp33_download	4.2.11.2.4	#01	HELD	
+test_sgp33_download	4.2.11.2.4	#02	HELD	
+test_sgp33_download	4.2.3.2.1	#01	HELD	
+test_sgp33_download	4.2.3.2.1	#02	HELD	
+test_sgp33_download	4.2.3.2.1	#03	HELD	
+test_sgp33_download	4.2.3.2.1	#04	HELD	
+test_sgp33_download	4.2.3.2.1	#05	HELD	
+test_sgp33_download	4.2.4.2.1	#01	HELD	
+test_sgp33_download	4.2.4.2.1	#02	HELD	
+test_sgp33_download	4.2.4.2.1	#03	HELD	
+test_sgp33_download	4.2.5.2.1	#01	HELD	
+test_sgp33_download	4.2.5.2.1	#02	HELD	
+test_sgp33_download	4.2.5.2.1	#03	HELD	
+test_sgp33_download	4.2.5.2.1	#04	HELD	
+test_sgp33_download	4.2.5.2.1	#05	HELD	
+test_sgp33_download	4.2.5.2.1	#06	NOT APPLICABLE	SGP.33-1 v1.2 page 30: Test Sequence #06 VOID
+test_sgp33_download	4.2.5.2.1	#07	HELD	
+test_sgp33_download	4.2.5.2.1	#08	HELD	
+test_sgp33_download	4.2.5.2.1	#09	HELD	
+test_sgp33_download	4.2.5.2.1	#10	FAILED	a recorded finding: SGP.22 v2.7 clause 5.5.3 (page 180) binds the icon to iconType, not iconType to the icon; SGP.23 v1.14 expects #R_PIR_METADATA_INVALID, SGP.23 v1.16 voids the sequence
+test_sgp33_download	4.2.6.2.1	#01	HELD	
+test_sgp33_download	4.2.7.2.1	#01	HELD	
+test_sgp33_download	4.2.7.2.1	#02	HELD	
+test_sgp33_download	4.2.7.2.1	#03	HELD	
+test_sgp33_download	4.2.7.2.1	#04	HELD	
+test_sgp33_download	4.2.7.2.1	#05	HELD	errorReason 12 accepted beside the three SGP.23 v1.14 names: a wrong S-ENC deciphers to garbage that passes the padding about once in 125 runs and is then a PE error (SGP.22 v2.7 Table 4b)
+test_sgp33_download	4.2.7.2.1	#06	HELD	
+test_sgp33_download	4.2.7.2.1	#07	HELD	
+test_sgp33_download	4.2.7.2.1	#08	HELD	
+test_sgp33_download	4.2.7.2.1	#09	HELD	
+test_sgp33_download	4.2.7.2.1	#10	HELD	
+test_sgp33_eimconf	4.2.24.2.2	#01	HELD	
+test_sgp33_eimconf	4.2.24.2.2	#02	HELD	
+test_sgp33_eimconf	4.2.24.2.2	#03	HELD	
+test_sgp33_eimconf	4.2.24.2.2	#04	HELD	
+test_sgp33_eimconf	4.2.24.2.2	#05	NOT APPLICABLE	
+test_sgp33_eimconf	4.2.24.2.2	#06	HELD	
+test_sgp33_eimconf	4.2.24.2.2	#07	HELD	
+test_sgp33_eimconf	4.2.25.2.1	#01	HELD	
+test_sgp33_eimconf	4.2.25.2.2	#01	HELD	
+test_sgp33_eimconf	4.2.25.2.2	#02	NOT APPLICABLE	
+test_sgp33_eimconf	4.2.25.2.2	#03	HELD	
+test_sgp33_eimconf	4.2.25.2.2	#04	NOT APPLICABLE	
+test_sgp33_eimconf	4.2.25.2.2	#05	NOT APPLICABLE	
+test_sgp33_eimconf	4.2.30.2.1	#01	HELD	
+test_sgp33_eimconf	4.2.30.2.1	#02	HELD	
+test_sgp33_eimconf	4.2.30.2.1	#03	HELD	
+test_sgp33_eimconf	4.2.36.2.1	#01	HELD	
+test_sgp33_eimconf	4.2.36.2.1	#02	HELD	
+test_sgp33_eimconf	4.2.36.2.2	#01	NOT APPLICABLE	
+test_sgp33_eimconf	4.2.36.2.2	#02	HELD	
+test_sgp33_eimconf	4.2.36.2.2	#03	NOT APPLICABLE	
+test_sgp33_eimconf	4.2.36.2.2	#04	NOT APPLICABLE	
+test_sgp33_eimconf	4.2.36.2.2	#05	HELD	
+test_sgp33_eimconf	4.2.36.2.2	#06	HELD	
+test_sgp33_eimconf	4.2.36.2.2	#07	HELD	
+test_sgp33_eimconf	4.2.37.2.1	#01	HELD	
+test_sgp33_eimconf	4.2.37.2.1	#02	HELD	
+test_sgp33_eimconf	4.2.37.2.2	#01	HELD	
+test_sgp33_eimconf	4.2.37.2.2	#02	HELD	
+test_sgp33_eimconf	4.2.37.2.2	#03	NOT APPLICABLE	
+test_sgp33_eimconf	4.2.37.2.2	#04	HELD	
+test_sgp33_eimconf	4.2.38.2.1	#01	HELD	
+test_sgp33_eimconf	4.2.38.2.1	#02	HELD	
+test_sgp33_eimconf	4.2.38.2.2	#01	HELD	
+test_sgp33_eimconf	4.2.38.2.2	#02	HELD	
+test_sgp33_eimconf	4.2.38.2.2	#03	HELD	
+test_sgp33_eimconf	4.2.39.2.1	#01	HELD	
+test_sgp33_eimconf	4.2.39.2.1	#02	HELD	
+test_sgp33_esep	4.2.31.2.1	#01	HELD	
+test_sgp33_esep	4.2.31.2.1	#02	HELD	
+test_sgp33_esep	4.2.31.2.1	#03	NOT APPLICABLE	
+test_sgp33_esep	4.2.31.2.1	#04	HELD	
+test_sgp33_esep	4.2.31.2.2	#01	HELD	
+test_sgp33_esep	4.2.31.2.2	#02	HELD	
+test_sgp33_esep	4.2.31.2.2	#03	HELD	
+test_sgp33_esep	4.2.31.2.2	#04	NOT APPLICABLE	
+test_sgp33_esep	4.2.32.2.1	#01	HELD	
+test_sgp33_esep	4.2.32.2.1	#02	HELD	
+test_sgp33_esep	4.2.32.2.1	#03	HELD	
+test_sgp33_esep	4.2.32.2.2	#01	HELD	
+test_sgp33_esep	4.2.32.2.2	#02	HELD	
+test_sgp33_esep	4.2.32.2.2	#03	HELD	
+test_sgp33_esep	4.2.33.2.1	#01	HELD	
+test_sgp33_esep	4.2.33.2.1	#02	HELD	
+test_sgp33_esep	4.2.33.2.2	#01	HELD	
+test_sgp33_esep	4.2.33.2.2	#02	HELD	
+test_sgp33_esep	4.2.34.2.1	#01	HELD	
+test_sgp33_esep	4.2.34.2.1	#02	HELD	
+test_sgp33_esep	4.2.34.2.1	#03	HELD	
+test_sgp33_esep	4.2.34.2.1	#04	HELD	
+test_sgp33_esep	4.2.34.2.1	#05	HELD	
+test_sgp33_esep	4.2.34.2.2	#01	NOT APPLICABLE	
+test_sgp33_esep	4.2.34.2.2	#02	HELD	
+test_sgp33_esep	4.2.35.2.1	#01	HELD	
+test_sgp33_g75	4.2.26.2.1	#01	HELD	
+test_sgp33_g75	4.2.26.2.1	#02	HELD	
+test_sgp33_g75	4.2.26.2.2	#01	HELD	
+test_sgp33_g75	4.2.27.2.1	#01	HELD	
+test_sgp33_g75	4.2.27.2.2	#01	HELD	
+test_sgp33_g75	4.2.27.2.2	#02	HELD	
+test_sgp33_g75	4.2.28.2.1.1	#1	HELD	
+test_sgp33_g75	4.2.28.2.1.1	#2	HELD	
+test_sgp33_g75	4.2.28.2.2.1	#1	HELD	
+test_sgp33_g75	4.2.28.2.2.1	#2	NOT APPLICABLE	
+test_sgp33_g75	4.2.28.2.2.2	#3	FAILED	a recorded finding: SGP.33-1 v1.2's MTD_SEND_SMS_PP (Annex C.1, page 171) protects step 5 with triple DES (KID '15'), which this card never takes; the packet is discarded with no Response Packet (TS 31.115 v19 clause 4.2), as in 4.2.20.2.2.1 #01
+test_sgp33_g75	4.2.28.2.2.3	#4	FAILED	a recorded finding: SGP.33-1 v1.2's MTD_SEND_SMS_PP (Annex C.1, page 171) protects step 5 with triple DES (KID '15'), which this card never takes; the packet is discarded with no Response Packet (TS 31.115 v19 clause 4.2), as in 4.2.20.2.2.1 #01
+test_sgp33_g75	4.2.29.2.1	#01	HELD	
+test_sgp33_g75	4.2.29.2.1	#02	HELD	
+test_sgp33_g75	4.2.29.2.1	#03	HELD	
+test_sgp33_g75	4.2.29.2.2	#01	HELD	
+test_sgp33_g75	4.2.29.2.2	#02	NOT APPLICABLE	
+test_sgp33_isdr	4.2.1.2.1	#01	HELD	
+test_sgp33_isdr	4.2.20.2.1	#01	HELD	
+test_sgp33_isdr	4.2.20.2.1	#02	HELD	
+test_sgp33_isdr	4.2.20.2.1	#03	HELD	
+test_sgp33_isdr	4.2.20.2.1	#04	NOT APPLICABLE	SGP.33-1 v1.2 page 62: Test Sequence #04 Nominal: EIM Reset, 'This test sequence is FFS'
+test_sgp33_isdr	4.2.20.2.1	#05	NOT APPLICABLE	SGP.33-1 v1.2 page 62: Test Sequence #05 Nominal: Immediate Enable Reset, 'This test sequence is FFS'
+test_sgp33_isdr	4.2.20.2.2.1	#01	FAILED	a recorded finding: SGP.23 v1.14's MTD_SEND_SMS_PP (Annex C, page 702) protects IC3 with triple DES (KID '15'), which this card never takes; the packet is discarded with no Response Packet (TS 31.115 v19 clause 4.2)
+test_sgp33_isdr	4.2.20.2.2.2	#02	HELD	
+test_sgp33_isdr	4.2.20.2.2.2	#03	NOT APPLICABLE	SGP.33-1 v1.2 page 63: Test Sequence #03 Error: EIM Reset, 'This test sequence is FFS'
+test_sgp33_isdr	4.2.20.2.2.2	#04	NOT APPLICABLE	SGP.33-1 v1.2 page 63: Test Sequence #04 Error: EIM Reset not supported, 'This test sequence is FFS'
+test_sgp33_isdr	4.2.20.2.2.2	#05	NOT APPLICABLE	SGP.33-1 v1.2 page 63: Test Sequence #05 Error: Immediate Enable Reset, 'This test sequence is FFS'
+test_sgp33_isdr	4.2.22.2.1	#01	HELD	
+test_sgp33_isdr	4.2.22.2.1	#02	HELD	
+test_sgp33_isdr	4.2.23.2.1	#01	HELD	
+test_sgp33_isdr	4.2.23.2.1	#02	HELD	
+test_sgp33_isdr	4.2.23.2.1	#03	HELD	
+test_sgp33_isdr	4.2.23.2.1	#04	HELD	
+test_sgp33_isdr	4.2.23.2.1	#05	HELD	
+test_sgp33_isdr	4.2.23.2.1	#06	HELD	
+test_sgp33_isdr	4.2.23.2.1	#07	NOT APPLICABLE	SGP.33-1 v1.2 page 67: Test Sequence #07 Nominal: VOID
+test_sgp33_isdr	4.2.23.2.1	#08	HELD	
+test_sgp33_isdr	4.2.23.2.1	#09	HELD	
+test_sgp33_isdr	4.2.23.2.1	#10	HELD	
+test_sgp33_isdr	4.2.23.2.1	#11	HELD	
+test_sgp33_isdr	4.2.23.2.1	#12	HELD	
+test_sgp33_isdr	4.2.23.2.1	#13	HELD	
+test_sgp33_isdr	4.2.23.2.1	#14	HELD	
+test_sgp33_isdr	4.2.23.2.1	#15	HELD	
+test_sgp33_isdr	4.2.23.2.1	#16	HELD	
+test_sgp33_isdr	4.2.23.2.1	#17	HELD	
+test_sgp33_isdr	4.2.23.2.1	#18	HELD	
+test_sgp33_isdr	4.2.23.2.1	#19	HELD	
+test_sgp33_isdr	4.2.23.2.1	#20	HELD	
+test_sgp33_isdr	4.2.23.2.1	#21	HELD	
+test_sgp33_isdr	4.2.23.2.1	#22	HELD	
+test_sgp33_isdr	4.2.23.2.1	#23	HELD	
+test_sgp33_isdr	4.2.23.2.1	#24	HELD	
+test_sgp33_isdr	4.2.23.2.1	#25	HELD	
+test_sgp33_isdr	4.2.23.2.1	#26	HELD	
+test_sgp33_isdr	4.2.8.2.1	#01	HELD	
+test_sgp33_isdr	4.2.8.2.1	#02	HELD	
+test_sgp33_isdr	4.2.9.2.1	#01	HELD	
+test_sgp33_isdr	4.2.9.2.1	#02	HELD	
+test_sgp33_isdr	4.2.9.2.1	#03	HELD	
+test_sgp33_isdr	4.2.9.2.1	#04	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#01	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#02	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#03	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#04	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#06	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#07	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#08	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#09	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#10	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#11	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#12	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#13	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#14	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#16	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#17	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#18	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#19	HELD	
+test_sgp33_notify	4.2.15.2.1.1	#20	HELD	
+test_sgp33_notify	4.2.15.2.1.2	#05	HELD	
+test_sgp33_notify	4.2.15.2.1.2	#15	HELD	
+test_sgp33_notify	4.2.16.2.1.1	#01	HELD	
+test_sgp33_notify	4.2.16.2.1.1	#02	HELD	
+test_sgp33_notify	4.2.16.2.1.1	#03	HELD	
+test_sgp33_notify	4.2.16.2.1.1	#04	HELD	
+test_sgp33_notify	4.2.16.2.1.1	#06	HELD	
+test_sgp33_notify	4.2.16.2.1.1	#07	HELD	
+test_sgp33_notify	4.2.16.2.1.1	#08	HELD	
+test_sgp33_notify	4.2.16.2.1.1	#09	HELD	
+test_sgp33_notify	4.2.16.2.1.1	#10	HELD	
+test_sgp33_notify	4.2.16.2.1.2	#05	HELD	
+test_sgp33_rerun294	4.2.15.2.1.1	#02	HELD	
+test_sgp33_rerun294	4.2.15.2.1.1	#03	HELD	
+test_sgp33_rerun294	4.2.15.2.1.1	#04	HELD	
+test_sgp33_rerun294	4.2.15.2.1.1	#06	HELD	
+test_sgp33_rerun294	4.2.15.2.1.1	#07	HELD	
+test_sgp33_rerun294	4.2.15.2.1.1	#08	HELD	
+test_sgp33_rerun294	4.2.15.2.1.1	#09	HELD	
+test_sgp33_rerun294	4.2.15.2.1.1	#12	HELD	
+test_sgp33_rerun294	4.2.15.2.1.1	#13	HELD	
+test_sgp33_rerun294	4.2.15.2.1.1	#14	HELD	
+test_sgp33_rerun294	4.2.15.2.1.1	#16	HELD	
+test_sgp33_rerun294	4.2.15.2.1.1	#17	HELD	
+test_sgp33_rerun294	4.2.15.2.1.1	#18	HELD	
+test_sgp33_rerun294	4.2.15.2.1.1	#19	HELD	
+test_sgp33_rerun294	4.2.16.2.1.1	#02	HELD	
+test_sgp33_rerun294	4.2.16.2.1.1	#03	HELD	
+test_sgp33_rerun294	4.2.16.2.1.1	#04	HELD	
+test_sgp33_rerun294	4.2.16.2.1.1	#06	HELD	
+test_sgp33_rerun294	4.2.16.2.1.1	#07	HELD	
+test_sgp33_rerun294	4.2.16.2.1.1	#08	HELD	
+test_sgp33_rerun294	4.2.16.2.1.1	#09	HELD	
+test_sgp33_rerun294	4.2.20.2.1	#02	HELD	
+test_sgp33_rerun294	4.2.22.2.1	#02	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#01	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#02	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#03	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#04	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#05	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#06	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#08	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#09	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#10	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#11	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#12	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#13	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#14	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#15	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#16	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#17	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#18	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#19	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#20	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#21	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#22	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#23	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#24	HELD	
+test_sgp33_rerun294	4.2.23.2.1	#25	HELD	

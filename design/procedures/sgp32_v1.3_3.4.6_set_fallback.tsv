@@ -1,0 +1,11 @@
+# GSMA SGP.32 v1.3 clause 3.4.6 Setting the Fallback Attribute for the
+# target Profile (Figure 18): the PSMO setFallbackAttribute. Pages 83 to 86.
+step	actor	receives	checks	produces	results	page	verdict	code	test
+start	ISD-R	LoadEuiccPackage with setFallbackAttribute (iccid)	the eIM signature and the replay counter (clause 3.3.1)	-	-	p085	card	core/src/eim_package.c:423 (checks)	tests/test_psmo.c:test_fallback_attribute
+1	ISD-R	-	"If the eUICC does not support the Fallback Mechanism ... 'processingTerminated' with 'unknownOrDamagedCommand'": the card supports it	-	processingTerminated=unknownOrDamagedCommand(2)	p086	card	core/src/psmo.c:902-903 (psmo_set_fallback)	tests/test_psmo.c:test_fallback_attribute
+2	ISD-R	iccid	the target Profile found	PSMO result	setFallbackAttributeResult=iccidOrAidNotFound(1)	p086	card	core/src/psmo.c:811-813 (URDOS_EIM_SET_FALLBACK_ICCID_OR_AID_NOT_FOUND)	tests/test_psmo.c:test_fallback_attribute
+3	ISD-R	-	the target already has the Fallback Attribute	PSMO result	setFallbackAttributeResult=ok(0)	p086	card	core/src/psmo.c:817-819 (URDOS_EIM_SET_FALLBACK_OK)	tests/test_psmo.c:test_fallback_attribute
+4	ISD-R	the target's fallbackAllowed	absent or FALSE	PSMO result	setFallbackAttributeResult=fallbackNotAllowed(2)	p086	card	core/src/psmo.c:820-822 (URDOS_EIM_SET_FALLBACK_FALLBACK_NOT_ALLOWED)	tests/test_psmo.c:test_fallback_attribute
+5	ISD-R	the target is the Emergency Profile	ecallIndication TRUE	PSMO result	setFallbackAttributeResult=undefinedError(127)	p086	card	core/src/psmo.c:823-825 (URDOS_EIM_SET_FALLBACK_UNDEFINED_ERROR)	tests/test_psmo.c:test_fallback_attribute
+6a	ISD-R	a Fallback Profile present and enabled	-	PSMO result	setFallbackAttributeResult=fallbackProfileEnabled(3)	p086	card	core/src/psmo.c:829-831 (URDOS_EIM_SET_FALLBACK_FALLBACK_PROFILE_ENABLED)	tests/test_psmo.c:test_fallback_attribute
+6b, 7	ISD-R	-	-	a disabled Fallback Profile's attribute unset, the target's set	setFallbackAttributeResult=ok(0); setFallbackAttributeResult=undefinedError(127) when it cannot be written	p086	card	core/src/psmo.c:832-838 (URDOS_EIM_SET_FALLBACK_OK)	tests/test_psmo.c:test_fallback_attribute

@@ -1,0 +1,22 @@
+# TS 103 481 v16.6 Table 4.1 (page 17): item, mnemonic or Void, status, the option's text (item 20 is not on the page). Read by tools/ts103481_spec.py; not edited by hand.
+1	O_CAT_TP	O	CAT TP protocol is supported
+2	O_SMS	O	SMS protocol supported
+3	O_HTTPS	O	HTTPS protocol supported
+4	O_Default_TAR	O	The TAR may be taken out of the AID
+5	O_RM_A	O	Reader Mode, Type A
+6	O_RM_B	O	Reader Mode, Type B
+7	Void	-	
+8	Void	-	
+9	O_P1_ADD_COM	O	Additional combinations of the P1 parameter is supported for command GET STATUS; i.e. setting more than one bit of b5 to b8
+10	O_ISD_DAP_DES	O	ISD has DAP Verification privilege and uses DES algorithm
+11	Void	-	
+12	O_UICC_SHAR_RFM	O	UICC Shared File System RFM application is supported
+13	O_TK_DAP_DES	O	UICC Toolkit Parameters DAP with DES algorithm is supported
+14	O_TK_DAP_AES	O	UICC Toolkit Parameters DAP with AES algorithm is supported
+15	O_AD_DAP_DES	O	Access Domain DAP with DES algorithm is supported
+16	O_AD_DAP_AES	O	Access Domain DAP with AES algorithm is supported
+17	O_SIM	O	SIM application is supported
+18	O_CE	O	Contactless card emulation mode is supported
+19	O_CREATE_APSD	O	Creation of APSDs is supported
+21	O_SCRIPT_CHAINING	O	Script chaining is supported
+22	O_SET_RETRIEVE_DATA	O	SET and RETRIEVE DATA are supported

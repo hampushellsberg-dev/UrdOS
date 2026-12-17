@@ -1,0 +1,363 @@
+# 3GPP TS 31.124 V18.7.0 clause 27.22, read by tools/cat_conformance.py: case, title, sequences, codings
+27.22.4.29.2.1	RECEIVE DATA (support of Text Attribute - Left Alignment)	0	4
+27.22.4.29.2.2	RECEIVE DATA (support of Text Attribute - Center Alignment)	0	7
+27.22.4.29.2.3	RECEIVE DATA (support of Text Attribute - Right Alignment)	0	10
+27.22.4.29.2.4	RECEIVE DATA (support of Text Attribute - Large Font Size)	0	14
+27.22.4.29.2.5	RECEIVE DATA (support of Text Attribute - Small Font Size)	0	18
+27.22.4.29.2.6	RECEIVE DATA (support of Text Attribute - Bold On)	0	22
+27.22.4.29.2.7	RECEIVE DATA (support of Text Attribute - Italic On)	0	26
+27.22.4.29.2.8	RECEIVE DATA (support of Text Attribute - Underline On)	0	30
+27.22.4.29.2.9	RECEIVE DATA (support of Text Attribute - Strikethrough On)	0	34
+27.22.4.29.2.10	RECEIVE DATA (support of Text Attribute - Foreground and Background Colour)	0	37
+27.22.4.30.1	SEND DATA (normal)	0	22
+27.22.4.30.2.1	SEND DATA (support of Text Attribute - Left Alignment)	0	25
+27.22.4.30.2.2	SEND DATA (support of Text Attribute - Center Alignment)	0	28
+27.22.4.30.2.3	SEND DATA (support of Text Attribute - Right Alignment)	0	31
+27.22.4.30.2.4	SEND DATA (support of Text Attribute - Large Font Size)	0	35
+27.22.4.30.2.5	SEND DATA (support of Text Attribute - Small Font Size)	0	39
+27.22.4.30.2.6	SEND DATA (support of Text Attribute - Bold On)	0	43
+27.22.4.30.2.7	SEND DATA (support of Text Attribute - Italic On)	0	47
+27.22.4.30.2.8	SEND DATA (support of Text Attribute - Underline On)	0	51
+27.22.4.30.2.9	SEND DATA (support of Text Attribute - Strikethrough On)	0	55
+27.22.4.30.2.10	SEND DATA (support of Text Attribute - Foreground and Background Colour)	0	58
+27.22.4.30.3	SEND DATA (E-UTRAN)	0	68
+27.22.4.30.4	SEND DATA (NG-RAN)	0	93
+27.22.5.1	SMS-PP Data Download	9	0
+27.22.5.2	Cell Broadcast Data Download	7	0
+27.22.5.3	SMS-PP Data Download over IMS	2	6
+27.22.5.4	SMS-PP Data Download over SGs in E-UTRAN	1	0
+27.22.6.1	Procedure for Mobile Originated calls	18	10
+27.22.6.3	Interaction with Fixed Dialling Number (FDN)	5	0
+27.22.6.4	Support of Barred Dialling Number (BDN) service	4	0
+27.22.6.5	Barred Dialling Number (BDN) service handling for terminals not supporting	1	0
+27.22.7.1.1	MT Call Event (normal)	1	2
+27.22.7.2.1	Call Connected Event (MT and MO call)	4	8
+27.22.7.2.2	Call Connected Event (ME supporting SET UP CALL)	1	10
+27.22.7.3.1	Call Disconnected Event	1	2
+27.22.7.4.1	Location Status Event (normal)	3	2
+27.22.7.5.1	User Activity Event (normal)	1	0
+27.22.7.6.1	Idle Screen Available (normal)	1	0
+27.22.7.7.1	Card Reader Status (normal)	1	0
+27.22.7.7.2	Card Reader Status(detachable card reader)	1	0
+27.22.7.8.1	Language selection event (normal)	1	0
+27.22.7.9.1	Browser termination (normal)	1	3
+27.22.7.10	Data available event	0	10
+27.22.7.11	Channel Status event	4	13
+27.22.7.15	Network search mode change event	6	9
+27.22.7.18.1	CSG Cell Selection (normal)	1	2
+27.22.7.20.1	Incoming IMS data (normal)	1	3
+27.22.7.21	Data Connection Status Change event	2	2
+27.22.7.22.1	CAG Cell Selection (normal)	1	2
+27.22.7.23.1	Slice Status change (allowed, rejected, served slices)	3	9
+27.22.8	MO SHORT MESSAGE CONTROL BY USIM	16	5
+27.22.9	Handling of command number	1	0
+27.22.10.1	Procedure for Mobile Originated calls	7	3
+27.22.11.1	Procedure for Mobile Originated calls	7	4
+27.22.12	Change eCall mode	5	7
+27.22.13.1	Procedure for Mobile Originated calls	7	2
+27.22.14.1	Routing Indicator Data update via DL NAS TRANSPORT messages	4	4
+27.22.14.2	Steering of Roaming via DL NAS TRANSPORT message	4	31
+27.22.14.3	Steering of Roaming via REGISTRATION ACCEPT message	4	15
+27.22.15	Geographical location discovery	2	2
+27.22.1	Initialization of USIM Application Toolkit Enabled UICC by USIM	0	0
+27.22.6.2	and 27.22.4.11	0	0
+27.22.7.17	to test NB-IoT	0	0
+27.22.4.31	and 27.22.7.10	0	0
+27.22.2	Contents of the TERMINAL PROFILE command	0	0
+27.22.3	Servicing of proactive UICC commands	0	0
+27.22.4.1.1	DISPLAY TEXT (Normal)	9	0
+27.22.4.1.2	DISPLAY TEXT (Support of "No response from user")	1	0
+27.22.4.1.3	DISPLAY TEXT (Display of extension text)	1	0
+27.22.4.1.4	DISPLAY TEXT (Sustained text)	4	2
+27.22.4.1.5	DISPLAY TEXT (Display of icons)	6	2
+27.22.4.1.6	DISPLAY TEXT (UCS2 display in Cyrillic)	1	2
+27.22.4.1.7	DISPLAY TEXT (Variable Time out)	1	2
+27.22.4.1.8.1	DISPLAY TEXT (Support of Text Attribute - Left Alignment)	1	2
+27.22.4.1.8.2	DISPLAY TEXT (Support of Text Attribute - Center Alignment)	1	2
+27.22.4.1.8.3	DISPLAY TEXT (Support of Text Attribute - Right Alignment)	1	2
+27.22.4.1.8.4	DISPLAY TEXT (Support of Text Attribute - Large Font Size)	1	2
+27.22.4.1.8.5	DISPLAY TEXT (Support of Text Attribute - Small Font Size)	1	2
+27.22.4.1.8.6	DISPLAY TEXT (Support of Text Attribute - Bold On)	1	2
+27.22.4.1.8.7	DISPLAY TEXT (Support of Text Attribute - Italic On)	1	2
+27.22.4.1.8.8	DISPLAY TEXT (Support of Text Attribute - Underline On)	1	2
+27.22.4.1.8.9	DISPLAY TEXT (Support of Text Attribute - Strikethrough On)	1	2
+27.22.4.1.8.10	DISPLAY TEXT (Support of Text Attribute - Foreground and Background Colours)	1	2
+27.22.4.1.9	DISPLAY TEXT (UCS2 display in Chinese)	1	2
+27.22.4.1.10	DISPLAY TEXT (UCS2 display in Katakana)	1	2
+27.22.4.2.1	GET INKEY(normal)	6	0
+27.22.4.2.2	GET INKEY (No response from User)	1	0
+27.22.4.2.3	GET INKEY (UCS2 display in Cyrillic)	2	0
+27.22.4.2.4	GET INKEY (UCS2 entry in Cyrillic)	1	0
+27.22.4.2.5	GET INKEY ("Yes/No" Response)	1	0
+27.22.4.2.6	GET INKEY (display of Icon)	8	0
+27.22.4.2.7	GET INKEY (Help Information)	1	0
+27.22.4.2.8	GET INKEY (Variable Time out)	1	0
+27.22.4.2.9.1	GET INKEY (Support of Text Attribute - Left Alignment)	1	0
+27.22.4.2.9.2	GET INKEY (Support of Text Attribute - Center Alignment)	1	0
+27.22.4.2.9.3	GET INKEY (Support of Text Attribute - Right Alignment)	1	0
+27.22.4.2.9.4	GET INKEY (Support of Text Attribute - Large Font Size)	1	0
+27.22.4.2.9.5	GET INKEY (Support of Text Attribute - Small Font Size)	1	0
+27.22.4.2.9.6	GET INKEY (Support of Text Attribute - Bold On)	1	0
+27.22.4.2.9.7	GET INKEY (Support of Text Attribute - Italic On)	1	0
+27.22.4.2.9.8	GET INKEY (Support of Text Attribute - Underline On)	1	0
+27.22.4.2.9.9	GET INKEY (Support of Text Attribute - Strikethrough On)	1	0
+27.22.4.2.9.10	GET INKEY (Support of Text Attribute - Foreground and Background Colour)	1	0
+27.22.4.2.10	GET INKEY (UCS2 display in Chinese)	2	0
+27.22.4.2.11	GET INKEY (UCS2 entry in Chinese)	1	0
+27.22.4.2.12	GET INKEY (UCS2 display in Katakana)	2	0
+27.22.4.2.13	GET INKEY (UCS2 entry in Katakana)	1	0
+27.22.4.3.1	GET INPUT (normal)	10	0
+27.22.4.3.2	GET INPUT (No response from User)	1	0
+27.22.4.3.3	GET INPUT (UCS2 display in Cyrillic)	2	0
+27.22.4.3.4	GET INPUT (UCS2 entry in Cyrillic)	2	0
+27.22.4.3.5	GET INPUT (default text)	2	0
+27.22.4.3.6	GET INPUT (display of Icon)	8	0
+27.22.4.3.7	GET INPUT (Help Information)	1	0
+27.22.4.3.8.1	GET INPUT (Support of Text Attribute - Left Alignment)	1	0
+27.22.4.3.8.2	GET INPUT (Support of Text Attribute - Center Alignment)	1	0
+27.22.4.3.8.3	GET INPUT (Support of Text Attribute - Right Alignment)	1	0
+27.22.4.3.8.4	GET INPUT (Support of Text Attribute - Large Font Size)	1	0
+27.22.4.3.8.5	GET INPUT (Support of Text Attribute - Small Font Size)	1	0
+27.22.4.3.8.6	GET INPUT (Support of Text Attribute - Bold On)	1	0
+27.22.4.3.8.7	GET INPUT (Support of Text Attribute - Italic On)	1	0
+27.22.4.3.8.8	GET INPUT (Support of Text Attribute - Underline On)	1	0
+27.22.4.3.8.9	GET INPUT (Support of Text Attribute - Strikethrough On)	1	0
+27.22.4.3.8.10	GET INPUT (Support of Text Attribute - Foreground and Background Colour)	1	0
+27.22.4.3.9	GET INPUT (UCS2 display in Chinese)	2	0
+27.22.4.3.10	GET INPUT (UCS2 entry in Chinese)	2	0
+27.22.4.3.11	GET INPUT (UCS2 display in Katakana)	2	0
+27.22.4.3.12	GET INPUT (UCS2 entry in Katakana)	2	0
+27.22.4.4	MORE TIME	1	0
+27.22.4.5.1	PLAY TONE (Normal)	2	0
+27.22.4.5.2	PLAY TONE (UCS2 display in Cyrillic)	1	0
+27.22.4.5.3	PLAY TONE (display of Icon)	8	0
+27.22.4.5.4.1	PLAY TONE (Support of Text Attribute - Left Alignment)	1	0
+27.22.4.5.4.2	PLAY TONE (Support of Text Attribute - Center Alignment)	1	0
+27.22.4.5.4.3	PLAY TONE (Support of Text Attribute - Right Alignment)	1	0
+27.22.4.5.4.4	PLAY TONE (Support of Text Attribute - Large Font Size)	1	0
+27.22.4.5.4.5	PLAY TONE (Support of Text Attribute - Small Font Size)	1	0
+27.22.4.5.4.6	PLAY TONE (Support of Text Attribute - Bold On)	1	0
+27.22.4.5.4.7	PLAY TONE (Support of Text Attribute - Italic On)	1	0
+27.22.4.5.4.8	PLAY TONE (Support of Text Attribute - Underline On)	1	0
+27.22.4.5.4.9	PLAY TONE (Support of Text Attribute - Strikethrough On)	1	0
+27.22.4.5.4.10	PLAY TONE (Support of Text Attribute - Foreground and Background Colour)	1	0
+27.22.4.5.5	PLAY TONE (UCS2 display in Chinese)	1	0
+27.22.4.5.6	PLAY TONE (UCS2 display in Katakana)	1	0
+27.22.4.6	POLL INTERVAL	0	0
+27.22.4.7.1	REFRESH (normal)	7	16
+27.22.4.7.2	REFRESH (IMSI changing procedure)	7	34
+27.22.4.7.3	REFRESH (Steering of roaming)	8	63
+27.22.4.7.4	REFRESH (AID)	1	69
+27.22.4.7.5	REFRESH (IMSI changing procedure, E-UTRAN)	2	75
+27.22.4.7.6	REFRESH (IMSI changing procedure, NG-RAN)	4	87
+27.22.4.7.7	REFRESH (SUPI_NAI changing procedure, NG-RAN)	4	99
+27.22.4.7.8	REFRESH (Generic Bootstrapping Procedure Request, NG-RAN)	1	102
+27.22.4.8.1	SET UP MENU (normal) and ENVELOPE MENU SELECTION	2	0
+27.22.4.8.2	SET UP MENU (help request support) and ENVELOPE MENU SELECTION	1	0
+27.22.4.8.3	SET UP MENU (next action support) and ENVELOPE MENU SELECTION	1	0
+27.22.4.8.4	SET UP MENU (display of icons) and ENVELOPE MENU SELECTION	4	0
+27.22.4.8.5	SET UP MENU (soft keys support) and ENVELOPE MENU SELECTION	1	0
+27.22.4.8.6.1	SET UP MENU (support of Text Attribute - Left Alignment) and ENVELOPE MENU	1	0
+27.22.4.8.6.2	SET UP MENU (support of Text Attribute - Center Alignment) and ENVELOPE MENU	1	0
+27.22.4.8.6.3	SET UP MENU (support of Text Attribute - Right Alignment) and ENVELOPE MENU	1	0
+27.22.4.8.6.4	SET UP MENU (support of Text Attribute - Large Font Size) and ENVELOPE MENU	1	0
+27.22.4.8.6.5	SET UP MENU (support of Text Attribute - Small Font Size) and ENVELOPE MENU	1	0
+27.22.4.8.6.6	SET UP MENU (support of Text Attribute - Bold On) and ENVELOPE MENU	1	0
+27.22.4.8.6.7	SET UP MENU (support of Text Attribute - Italic On) and ENVELOPE MENU	1	0
+27.22.4.8.6.8	SET UP MENU (support of Text Attribute - Underline On) and ENVELOPE MENU	1	0
+27.22.4.8.6.9	SET UP MENU (support of Text Attribute - Strikethrough On) and ENVELOPE MENU	1	0
+27.22.4.8.6.10	SET UP MENU (support of Text Attribute - Foreground and Background Colour) and	1	0
+27.22.4.8.7	SET UP MENU (UCS2 display in Cyrillic) and ENVELOPE MENU SELECTION	1	0
+27.22.4.8.8	SET UP MENU (UCS2 display in Chinese) and ENVELOPE MENU SELECTION	1	0
+27.22.4.8.9	SET UP MENU (UCS2 display in Katakana) and ENVELOPE MENU	1	0
+27.22.4.9.1	SELECT ITEM (mandatory features for ME supporting SELECT ITEM)	6	0
+27.22.4.9.2	SELECT ITEM (next action support)	1	0
+27.22.4.9.3	SELECT ITEM (default item support)	1	0
+27.22.4.9.4	SELECT ITEM (help request support)	1	0
+27.22.4.9.5	SELECT ITEM (icons support)	4	0
+27.22.4.9.6	SELECT ITEM (presentation style)	2	0
+27.22.4.9.7	SELECT ITEM (soft keys support)	1	0
+27.22.4.9.8	SELECT ITEM (Support of "No response from user")	1	0
+27.22.4.9.9.1	SELECT ITEM (Support of Text Attribute - Left Alignment)	1	0
+27.22.4.9.9.2	SELECT ITEM (Support of Text Attribute - Center Alignment)	1	0
+27.22.4.9.9.3	SELECT ITEM (Support of Text Attribute - Right Alignment)	1	0
+27.22.4.9.9.4	SELECT ITEM (Support of Text Attribute - Large Font Size)	1	0
+27.22.4.9.9.5	SELECT ITEM (Support of Text Attribute - Small Font Size)	1	0
+27.22.4.9.9.6	SELECT ITEM (Support of Text Attribute - Bold On)	1	0
+27.22.4.9.9.7	SELECT ITEM (Support of Text Attribute - Italic On)	1	0
+27.22.4.9.9.8	SELECT ITEM (Support of Text Attribute - Underline On)	1	0
+27.22.4.9.9.9	SELECT ITEM (Support of Text Attribute - Strikethrough On)	1	0
+27.22.4.9.9.10	SELECT ITEM (Support of Text Attribute - Foreground and Background Colour)	1	0
+27.22.4.9.10	SELECT ITEM (UCS2 display in Cyrillic)	3	0
+27.22.4.9.11	SELECT ITEM (UCS2 display in Chinese)	1	0
+27.22.4.9.12	SELECT ITEM (UCS2 display in Katakana)	3	0
+27.22.4.10.1	SEND SHORT MESSAGE (normal)	9	0
+27.22.4.10.2	SEND SHORT MESSAGE (UCS2 display in Cyrillic)	1	4
+27.22.4.10.3	SEND SHORT MESSAGE (icon support)	4	10
+27.22.4.10.4.1	SEND SHORT MESSAGE (Support of Text Attribute - Left Alignment)	1	13
+27.22.4.10.4.2	SEND SHORT MESSAGE (Support of Text Attribute - Center Alignment)	1	16
+27.22.4.10.4.3	SEND SHORT MESSAGE (Support of Text Attribute - Right Alignment)	1	19
+27.22.4.10.4.4	SEND SHORT MESSAGE (Support of Text Attribute - Large Font Size)	1	23
+27.22.4.10.4.5	SEND SHORT MESSAGE (Support of Text Attribute - Small Font Size)	1	27
+27.22.4.10.4.6	SEND SHORT MESSAGE (Support of Text Attribute - Bold On)	1	31
+27.22.4.10.4.7	SEND SHORT MESSAGE (Support of Text Attribute - Italic On)	1	35
+27.22.4.10.4.8	SEND SHORT MESSAGE (Support of Text Attribute - Underline On)	1	39
+27.22.4.10.4.9	SEND SHORT MESSAGE (Support of Text Attribute - Strikethrough On)	1	43
+27.22.4.10.4.10	SEND SHORT MESSAGE (Support of Text Attribute - Foreground and Background	1	46
+27.22.4.10.5	SEND SHORT MESSAGE (UCS2 display in Chinese)	1	50
+27.22.4.10.6	SEND SHORT MESSAGE (UCS2 display in Katakana)	1	54
+27.22.4.10.7	SEND SHORT MESSAGE (IMS)	2	64
+27.22.4.10.8	SEND SHORT MESSAGE (over SGs in E-UTRAN)	1	64
+27.22.4.11.1	SEND SS (normal)	9	11
+27.22.4.11.2	SEND SS (Icon support)	7	18
+27.22.4.11.3	SEND SS (UCS2 display in Cyrillic)	1	19
+27.22.4.11.4.1	SEND SS (support of Text Attribute - Left Alignment)	2	21
+27.22.4.11.4.2	SEND SS (support of Text Attribute - Center Alignment)	2	23
+27.22.4.11.4.3	SEND SS (support of Text Attribute - Right Alignment)	2	25
+27.22.4.11.4.4	SEND SS (support of Text Attribute - Large Font Size)	2	28
+27.22.4.11.4.5	SEND SS (support of Text Attribute - Small Font Size)	2	31
+27.22.4.11.4.6	SEND SS (support of Text Attribute - Bold On)	2	34
+27.22.4.11.4.7	SEND SS (support of Text Attribute - Italic On)	2	37
+27.22.4.11.4.8	SEND SS (support of Text Attribute - Underline On)	2	40
+27.22.4.11.4.9	SEND SS (support of Text Attribute - Strikethrough On)	2	43
+27.22.4.11.4.10	SEND SS (support of Text Attribute - Foreground and Background Colour)	2	45
+27.22.4.11.5	SEND SS (UCS2 display in Chinese)	2	46
+27.22.4.11.6	SEND SS (UCS2 display in Katakana)	2	47
+27.22.4.12.1	SEND USSD (normal)	8	11
+27.22.4.12.2	SEND USSD (Icon support)	6	18
+27.22.4.12.3	SEND USSD (UCS2 display in Cyrillic)	1	20
+27.22.4.12.4.1	SEND USSD (support of Text Attribute - Left Alignment)	1	23
+27.22.4.12.4.2	SEND USSD (support of Text Attribute - Center Alignment)	1	26
+27.22.4.12.4.3	SEND USSD (support of Text Attribute - Right Alignment)	1	29
+27.22.4.12.4.4	SEND USSD (support of Text Attribute - Large Font Size)	1	33
+27.22.4.12.4.5	SEND USSD (support of Text Attribute - Small Font Size)	1	37
+27.22.4.12.4.6	SEND USSD (support of Text Attribute - Bold On)	1	41
+27.22.4.12.4.7	SEND USSD (support of Text Attribute - Italic On)	1	45
+27.22.4.12.4.8	SEND USSD (support of Text Attribute - Underline On)	1	49
+27.22.4.12.4.9	SEND USSD (support of Text Attribute - Strikethrough On)	1	53
+27.22.4.12.4.10	SEND USSD (support of Text Attribute - Foreground and Background Colour)	1	56
+27.22.4.12.5	SEND USSD (UCS2 display in Chinese)	1	58
+27.22.4.12.6	SEND USSD (UCS2 display in Katakana)	1	60
+27.22.4.13.1	SET UP CALL (normal)	12	21
+27.22.4.13.2	SET UP CALL (second alpha identifier)	1	23
+27.22.4.13.3	SET UP CALL (display of icons)	8	35
+27.22.4.13.4.1	SET UP CALL (support of Text Attribute - Left Alignment)	1	38
+27.22.4.13.4.2	SET UP CALL (support of Text Attribute - Center Alignment)	1	41
+27.22.4.13.4.3	SET UP CALL (support of Text Attribute - Right Alignment)	1	44
+27.22.4.13.4.4	SET UP CALL (support of Text Attribute - Large Font Size)	1	48
+27.22.4.13.4.5	SET UP CALL (support of Text Attribute - Small Font Size)	1	52
+27.22.4.13.4.6	SET UP CALL (support of Text Attribute - Bold On)	1	56
+27.22.4.13.4.7	SET UP CALL (support of Text Attribute - Italic On)	1	60
+27.22.4.13.4.8	SET UP CALL (support of Text Attribute - Underline On)	1	64
+27.22.4.13.4.9	SET UP CALL (support of Text Attribute - Strikethrough On)	1	68
+27.22.4.13.4.10	SET UP CALL (support of Text Attribute - Foreground and Background Colour)	1	71
+27.22.4.13.5	SET UP CALL (UCS2 Display in Cyrillic)	2	75
+27.22.4.13.6	SET UP CALL (UCS2 Display in Chinese)	2	79
+27.22.4.13.7	SET UP CALL (UCS2 Display in Katakana)	2	83
+27.22.4.14	POLLING OFF	3	5
+27.22.4.15	PROVIDE LOCAL INFORMATION	39	58
+27.22.4.16.1	SET UP EVENT LIST (normal)	4	15
+27.22.4.17.1	PERFORM CARD APDU (normal)	5	0
+27.22.4.17.2	PERFORM CARD APDU (detachable card reader)	1	0
+27.22.4.18.1	POWER OFF CARD (normal)	2	0
+27.22.4.18.2	POWER OFF CARD (detachable card reader)	1	0
+27.22.4.19.1	POWER ON CARD (normal)	3	0
+27.22.4.19.2	POWER ON CARD (detachable card reader)	1	0
+27.22.4.20.1	GET READER STATUS (normal)	3	0
+27.22.4.20.2	GET CARD READER STATUS (detachable card reader)	1	0
+27.22.4.21.1	TIMER MANAGEMENT (normal)	4	0
+27.22.4.21.2	ENVELOPE TIMER EXPIRATION (normal)	2	0
+27.22.4.22.1	SET UP IDLE MODE TEXT (normal)	7	5
+27.22.4.22.2	SET UP IDLE MODE TEXT (Icon support)	7	5
+27.22.4.22.3	SET UP IDLE MODE TEXT (UCS2 support)	1	5
+27.22.4.22.4.1	SET UP IDLE MODE TEXT (support of Text Attribute - Left Alignment)	1	5
+27.22.4.22.4.2	SET UP IDLE MODE TEXT (support of Text Attribute - Center Alignment)	1	5
+27.22.4.22.4.3	SET UP IDLE MODE TEXT (support of Text Attribute - Right Alignment)	1	5
+27.22.4.22.4.4	SET UP IDLE MODE TEXT (support of Text Attribute - Large Font Size)	1	5
+27.22.4.22.4.5	SET UP IDLE MODE TEXT (support of Text Attribute - Small Font Size)	1	5
+27.22.4.22.4.6	SET UP IDLE MODE TEXT (support of Text Attribute - Bold On)	1	5
+27.22.4.22.4.7	SET UP IDLE MODE TEXT (support of Text Attribute - Italic On)	1	5
+27.22.4.22.4.8	SET UP IDLE MODE TEXT (support of Text Attribute - Underline On)	1	5
+27.22.4.22.4.9	SET UP IDLE MODE TEXT (support of Text Attribute - Strikethrough On)	1	5
+27.22.4.22.4.10	SET UP IDLE MODE TEXT (support of Text Attribute - Foreground and Background	1	5
+27.22.4.22.5	SET UP IDLE MODE TEXT (UCS2 display in Chinese)	1	5
+27.22.4.22.6	SET UP IDLE MODE TEXT (UCS2 display in Katakana)	1	5
+27.22.4.23.1	RUN AT COMMAND (normal)	6	10
+27.22.4.23.2	RUN AT COMMAND (Icon support)	9	18
+27.22.4.23.3.1	RUN AT COMMAND (support of Text Attribute - Left Alignment)	1	21
+27.22.4.23.3.2	RUN AT COMMAND (support of Text Attribute - Center Alignment)	1	24
+27.22.4.23.3.3	RUN AT COMMAND (support of Text Attribute - Right Alignment)	1	27
+27.22.4.23.3.4	RUN AT COMMAND (support of Text Attribute - Large Font Size)	1	31
+27.22.4.23.3.5	RUN AT COMMAND (support of Text Attribute - Small Font Size)	1	35
+27.22.4.23.3.6	RUN AT COMMAND (support of Text Attribute - Bold On)	1	39
+27.22.4.23.3.7	RUN AT COMMAND (support of Text Attribute - Italic On)	1	42
+27.22.4.23.3.8	RUN AT COMMAND (support of Text Attribute - Underline On)	1	46
+27.22.4.23.3.9	RUN AT COMMAND (support of Text Attribute - Strikethrough On)	1	50
+27.22.4.23.3.10	RUN AT COMMAND (support of Text Attribute - Foreground and Background Colour)	1	53
+27.22.4.23.4	RUN AT COMMAND (UCS2 display in Cyrillic)	1	53
+27.22.4.23.5	RUN AT COMMAND (UCS2 display in Chinese)	1	53
+27.22.4.23.6	RUN AT COMMAND (UCS2 display in Katakana)	1	53
+27.22.4.24.1	SEND DTMF (Normal)	4	5
+27.22.4.24.2	SEND DTMF (Display of icons)	6	10
+27.22.4.24.3	SEND DTMF (UCS2 display in Cyrillic)	1	12
+27.22.4.24.4.1	SEND DTMF (support of Text Attribute - Left Alignment)	1	15
+27.22.4.24.4.2	SEND DTMF (support of Text Attribute - Center Alignment)	1	18
+27.22.4.24.4.3	SEND DTMF (support of Text Attribute - Right Alignment)	1	21
+27.22.4.24.4.4	SEND DTMF (support of Text Attribute - Large Font Size)	1	25
+27.22.4.24.4.5	SEND DTMF (support of Text Attribute - Small Font Size)	1	29
+27.22.4.24.4.6	SEND DTMF (support of Text Attribute - Bold On)	1	33
+27.22.4.24.4.7	SEND DTMF (support of Text Attribute - Italic On)	1	37
+27.22.4.24.4.8	SEND DTMF (support of Text Attribute - Underline On)	1	41
+27.22.4.24.4.9	SEND DTMF (support of Text Attribute - Strikethrough On)	1	45
+27.22.4.24.4.10	SEND DTMF (support of Text Attribute - Foreground and Background Colour)	1	48
+27.22.4.24.5	SEND DTMF (UCS2 Display in Chinese)	1	50
+27.22.4.24.6	SEND DTMF (UCS2 Display in Katakana)	1	52
+27.22.4.25	LANGUAGE NOTIFICATION	2	0
+27.22.4.26.1	LAUNCH BROWSER (No session already launched)	5	9
+27.22.4.26.2	LAUNCH BROWSER (Interaction with current session)	3	16
+27.22.4.26.3	LAUNCH BROWSER (UCS2 display in Cyrillic)	1	18
+27.22.4.26.4	LAUNCH BROWSER (icons support)	4	22
+27.22.4.26.5.1	LAUNCH BROWSER (support of Text Attribute - Left Alignment)	1	25
+27.22.4.26.5.2	LAUNCH BROWSER (support of Text Attribute - Center Alignment)	1	28
+27.22.4.26.5.3	LAUNCH BROWSER (support of Text Attribute - Right Alignment)	1	31
+27.22.4.26.5.4	LAUNCH BROWSER (support of Text Attribute - Large Font Size)	1	35
+27.22.4.26.5.5	LAUNCH BROWSER (support of Text Attribute - Small Font Size)	1	39
+27.22.4.26.5.6	LAUNCH BROWSER (support of Text Attribute - Bold on)	1	43
+27.22.4.26.5.7	LAUNCH BROWSER (support of Text Attribute - Italic On)	1	47
+27.22.4.26.5.8	LAUNCH BROWSER (support of Text Attribute - Underline On)	1	51
+27.22.4.26.5.9	LAUNCH BROWSER (support of Text Attribute - Strikethrough On)	1	55
+27.22.4.26.5.10	LAUNCH BROWSER (support of Text Attribute - Foreground and Background Colour)	1	58
+27.22.4.26.6	LAUNCH BROWSER (UCS2 Display in Chinese)	1	60
+27.22.4.26.7	LAUNCH BROWSER (UCS2 Display in Katakana)	1	62
+27.22.4.26.8	LAUNCH BROWSER (NG-RAN bearer)	6	76
+27.22.4.27.2	Open Channel (related to GPRS)	8	22
+27.22.4.27.3.2	Open Channel (Default bearer, GERAN/UTRAN)	1	25
+27.22.4.27.5.1	Open Channel (GPRS, support of Text Attribute - Left Alignment)	1	30
+27.22.4.27.5.2	Open Channel (GPRS, support of Text Attribute - Center Alignment)	1	34
+27.22.4.27.5.3	Open Channel (GPRS, support of Text Attribute - Right Alignment)	1	38
+27.22.4.27.5.4	Open Channel (GPRS, support of Text Attribute - Large Font Size)	1	43
+27.22.4.27.5.5	Open Channel (GPRS, support of Text Attribute - Small Font Size)	1	48
+27.22.4.27.5.6	Open Channel (GPRS, support of Text Attribute - Bold On)	1	53
+27.22.4.27.5.7	Open Channel (GPRS, support of Text Attribute - Italic On)	1	58
+27.22.4.27.5.8	Open Channel (GPRS, support of Text Attribute - Underline On)	1	63
+27.22.4.27.5.9	Open Channel (GPRS, support of Text Attribute - Strikethrough On)	1	68
+27.22.4.27.5.10	Open Channel (GPRS, support of Text Attribute - Foreground and Background	1	72
+27.22.4.27.6	Open Channel (related to E-UTRAN)	8	95
+27.22.4.27.7	Open Channel (UICC Access to IMS)	1	97
+27.22.4.27.8	Open Channel (related to NG-RAN)	6	103
+27.22.4.27.9	Open Channel (related to Satellite NG-RAN)	6	109
+27.22.4.27.10	Open Channel (related to Satellite E-UTRAN)	5	122
+27.22.4.28.1	CLOSE CHANNEL(normal)	0	9
+27.22.4.28.2.1	CLOSE CHANNEL (support of Text Attribute - Left Alignment)	0	12
+27.22.4.28.2.2	CLOSE CHANNEL (support of Text Attribute - Center Alignment)	0	15
+27.22.4.28.2.3	CLOSE CHANNEL (support of Text Attribute - Right Alignment)	0	18
+27.22.4.28.2.4	CLOSE CHANNEL (support of Text Attribute - Large Font Size)	0	22
+27.22.4.28.2.5	CLOSE CHANNEL (support of Text Attribute - Small Font Size)	0	26
+27.22.4.28.2.6	CLOSE CHANNEL (support of Text Attribute - Bold On)	0	30
+27.22.4.28.2.7	CLOSE CHANNEL (support of Text Attribute - Italic On)	0	34
+27.22.4.28.2.8	CLOSE CHANNEL (support of Text Attribute - Underline On)	0	38
+27.22.4.28.2.9	CLOSE CHANNEL (support of Text Attribute - Strikethrough On)	0	42
+27.22.4.28.2.10	CLOSE CHANNEL (support of Text Attribute - Foreground and Background Colour)	0	45
+27.22.4.28.3	CLOSE CHANNEL(E-UTRAN/EPC)	0	51
+27.22.4.28.4	CLOSE CHANNEL(NG-RAN)	1	55
+27.22.4.29.1	RECEIVE DATA (NORMAL)	0	100

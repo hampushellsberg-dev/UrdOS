@@ -1,0 +1,11 @@
+# GSMA SGP.32 v1.3 clause 5.4 ES6 (Operator -- eUICC): 5.4.1 ConnectivityParametersUpdateByOperator, 5.4.2 UpdateMetadata;
+# clause 5.5 ES8+ (SM-DP+ -- eUICC): SGP.22 v2.7 clause 5.5
+# with the IoT changes to StoreMetadata. Pages 115 to 120.
+step	actor	receives	checks	produces	results	page	verdict	code	test
+5.4.1	ISD-P	STORE DATA P1 '88' with DGI '3A07' after INSTALL [for personalisation]	-	the Profile's Connectivity Parameters replaced; no response data	'6A 86' (not built)	p115-p116	row A100	core/src/sd_metadata.c:754-759 (P1)	-
+5.4.2	ISD-P	UpdateMetadataRequest 'BF2A' by STORE DATA	the members of the SGP.32 form, at least one present ('6A 80' otherwise); fallbackAllowed a DER BOOLEAN	the metadata updated; Notifications as configured	-	p117	card	core/src/sd_metadata.c:210 (urdos_es6_update_decode); core/src/sd_metadata.c:332-334 (URDOS_SW_INCORRECT_DATA)	tests/test_sd_metadata.c:test_sequences
+5.4.2	ISD-P	fallbackAllowed TRUE for an Emergency Profile; FALSE for the Fallback Profile	the status bytes of clause 5.4.2	-	-	p117	card	core/src/sd_metadata.c:475-482 (URDOS_SW_FALLBACK_ATTRIBUTE_SET)	tests/test_sd_metadata.c:test_sequences
+5.5	ISD-R	StoreMetadataRequest with ecallIndication, fallbackAllowed, iotSpecificMetadata	SGP.22 v2.7 clause 5.5.3 (design/procedures/sgp22_v2.7_3.1.3.3_profile_installation.tsv); icon only with iconType	-	errorReason=incorrectInputValues(1)	p119	card	core/src/es10_profile.c:1423-1425 (URDOS_ES10_HAS_ICON_TYPE)	sgp33 4.2.5.2.1 #08,#09
+5.5 step 1	ISD-R	StoreMetadata with ecallIndication TRUE	"Verify that the eUICC supports the Emergency Mechanism and that the eUICC does not contain" another Emergency Profile	-	bppCommandId=storeMetadata(2) errorReason=incorrectInputValues(1)	p120	card	core/src/rsp_session.c:1292-1293 (urdos_emergency_may_store)	tests/test_emergency.c:test_beside
+5.5 step 2	ISD-R	StoreMetadata with ecallIndication TRUE	"Verify that fallbackAllowed is not set to TRUE"	PIR errorResult	bppCommandId=storeMetadata(2) errorReason=incorrectInputValues(1)	p120	card	core/src/es10_profile.c:1426-1428 (URDOS_ES10_REASON_INCORRECT_INPUT_VALUES)	tests/test_es10_profile.c:test_store_metadata
+5.5 steps 4-6	ISD-R	-	-	ecallIndication kept TRUE for the Profile; the Notifications of SGP.22 v2.7 clause 5.5.3	-	p120	card	core/src/metadata.c:255-257 (ecall)	tests/test_metadata.c:test_round_trip

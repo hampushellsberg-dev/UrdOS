@@ -1,0 +1,7 @@
+# TS 102 226 v19 clause 8.2.1.3.2.5.1, read by tools/ota_tables.py: first value, last value, name, support, length of its ADD.
+00	00	Full access to the File System	Mandatory	0
+01	01	Reserved (for APDU access mechanism)	-	-
+02	02	UICC access mechanism	Mandatory	3
+03	7F	RFU	RFU	RFU
+80	FE	Proprietary mechanism	-	-
+FF	FF	No access to the File System	Mandatory	0

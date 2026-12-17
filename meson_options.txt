@@ -1,0 +1,58 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# -----------------------------------------------------------------------------
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program. If not, see <https://www.gnu.org/licenses/>.
+#
+# Copyright (c) 2026 1oT OÜ. Authored by Hampus Hellsberg.
+# -----------------------------------------------------------------------------
+
+option('urdos_spec_library', type: 'string', value: '',
+       description: 'The specification library (the converted documents, with _assets/TS.48-v7.1); empty, the tests take the environment variable URDOS_SPEC_LIBRARY of their run, and a test that needs it and finds neither is skipped and names both')
+option('urdos_package_samples', type: 'string', value: '',
+       description: 'A folder with more profile package files (TS48v*.der); empty, the tests take the environment variable URDOS_PACKAGE_SAMPLES of their run; neither is no error')
+option('ipae', type: 'boolean', value: true,
+       description: 'The IPAe with its ESipa client in urdos-host (on by default): ipaeSupported in the ISD-R, active unless the terminal declares an IPAd; false builds a card without it')
+option('bip_echo', type: 'boolean', value: false,
+       description: 'The BIP echo in urdos-host, a test application: on normal service it opens a TCP channel to 127.0.0.10:7777 through the terminal')
+option('elf_upgrade', type: 'boolean', value: false,
+       description: 'GP Amendment H v1.1 ELF Upgrade (MANAGE ELF UPGRADE, tag 89 of the Card Capability Information; register page UX-09), off by default')
+option('euiccinfo2_uicc_capability_bits', type: 'boolean', value: true,
+       description: 'Declare in EUICCInfo2 uiccCapability the EAP client (13), the IoT Minimal Profile (31), the SSIM EAP-AKA prime (38), mbmsAuthen-usim (12) and dfLinkSupport (20) where the build has them; on by default; false answers as the card of the recorded download tests/data/download/load.log, which its replay (tests/test_download_replay.py) needs until the download is recorded again')
+option('euiccinfo2_more_claims', type: 'boolean', value: true,
+       description: 'Declare in EUICCInfo2 the GBA, eAKA, SUCI NSWO and NID capabilities where the build has them, globalplatformVersion 2.4.0, ts102241Version with an applet runtime, the rspCapability of what is built, treProperties isDiscrete, the fallback flags and ecallSupported; on by default; false answers as the card of the recorded download tests/data/download/load.log, which its replay (tests/test_download_replay.py) needs until the download is recorded again')
+option('scws_tls_legacy', type: 'boolean', value: false,
+       description: 'TLS 1.0 and 1.1 for the SCWS and its administration agent (deprecated; off: TLS 1.2 alone, register page UD-04)')
+option('suci_hybrid', type: 'combo', choices: ['auto', 'true', 'false'], value: 'auto',
+       description: 'The hybrid SUCI scheme 0xC, X25519 and ML-KEM-768 (register page UX-14): auto is on for the workstation, off for cross builds')
+option('masking', type: 'boolean', value: true,
+       description: 'Masked AES and Keccak (SGP.25 v2.1 FPT_EMS.1): every command arms first-order masks drawn in it, and the long-term AES keys run under them (K and OPc in Milenage and Tuak, SCP80, SCP03, the DEKs, the DAP, token and receipt keys, the key of a ciphered load file, SCP81, the RGK; not the store cipher nor the keys of the applet runtime; site-docs register UX-35); on by default; the Pico 2 build checks the cross build has it as its CMake option URDOS_MASKING says')
+option('applet_runtime', type: 'boolean', value: false,
+       description: 'The applet runtime behind core/include/urdos/applet_rt.h; off, a stub stands there that holds no applet and no load file and answers INSTALL [for load] with 6985 and INSTALL [for install] of an applet with 6A88, a PE-Application with runtime-not-supported, writes no applet platform entry in the Card Recognition Data (register page UD-24), and the tests of the runtime are skipped and named; off by default; the Pico 2 build checks the cross build has it as its CMake option URDOS_APPLET_RUNTIME says')
+option('cattp_retries', type: 'integer', min: 1, max: 255, value: 3,
+       description: 'The maximum of CAT_TP retries of the BIP agent (TS 102 127 V15.0.0 clause 5.3.2.4: configurable, at least one; register page UX-52): a PDU is sent again this many times before the link is reset with reason 05')
+option('bench_power', type: 'boolean', value: false,
+       description: 'The power bench command (register page UX-57): a report of the supply the board sees and a load of up to 2000 ms (core/src/bench_power.c, the Pico 2 port ports/pico2/bench.c, urdos-host ports/host/bench.c with simulated values); off in every release build, which tools/check.sh holds; the Pico 2 build checks the cross build has it as its CMake option URDOS_BENCH_POWER says')
+option('pico2_release', type: 'boolean', value: false,
+       description: 'The Pico 2 release build: in the core, the character layer of T=0 (core/src/iso_t0.c) in RAM, in sections the Pico SDK copies there (URDOS_RAM_INTERFACE); the firmware built on this cross build (CMake URDOS_RELEASE, which the configure holds to this option) has no stdio over USB, no display and sleeps in its waits. Off by default; on in the release build, which tools/check.sh builds in build/m33-release and build/pico2-release against budget.json')
+option('scws_local', type: 'boolean', value: true,
+       description: 'The SCWS local server (core/src/scws_local.c, scws_https.c) for the workstation: urdos-host gives it its RAM, urdos-mkimage takes a script that asks for it, its tests run; off, none of these (the tests are skipped and named). The SCWS remote administration is in every build. On by default; off in the release; the Pico 2 has its CMake option URDOS_SCWS_LOCAL')
+option('usat_interpreter', type: 'boolean', value: true,
+       description: 'The USAT Interpreter (core/src/usat_*.c, TS 31.114) for the workstation: urdos-host lists it and its receiver and gives it its RAM, urdos-mkimage takes a script that asks for it, its tests run; off, none of these. On by default; off in the release; the Pico 2 has its CMake option URDOS_USAT_INTERPRETER')
+option('ecat', type: 'boolean', value: true,
+       description: 'The eCAT client (core/src/ecat.c, TS 102 223 class "u") for the workstation: urdos-host gives it its RAM, urdos-mkimage takes a script that asks for it, its tests run; off, none of these. On by default; off in the release; the Pico 2 has its CMake option URDOS_ECAT')
+option('applet_rt_work', type: 'integer', min: 0, value: 114688,
+       description: 'The work room of the applet runtime in octets, at least 36864, which meson.build holds; read only when the runtime of the subproject subprojects/urdos-rt is built, as the define URDOS_APPLET_RT_WORK of urdos-seam alone')
+option('applet_rt_rest', type: 'integer', min: 0, value: 65536,
+       description: 'The rest of the static RAM of the applet runtime in octets; read only when the runtime of the subproject subprojects/urdos-rt is built, as the define URDOS_APPLET_RT_REST of urdos-seam alone')
+option('mep', type: 'combo', choices: ['auto', 'true', 'false'], value: 'auto',
+       description: 'Multiple Enabled Profiles (register page UX-95): two eSIM Ports for Enabled Profiles, each an LSE with its own file system, PINs, channels and CAT session, MEP-B of SGP.22 v3.1 agreed by MANAGE LSI (urdos/mep.h URDOS_MEP_ENABLED_MAX 2); auto is on for the workstation and off for cross builds, whose firmware has one LSE')

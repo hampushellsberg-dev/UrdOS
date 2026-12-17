@@ -1,0 +1,10 @@
+# The totals the replay has to reach, per column. They change only in the change that moves a row:
+# new code (a row leaves "not built yet"), or a new line in exceptions.tsv with its reason.
+same	278
+transport	146
+size	8
+toolkit	99
+file set	258
+malformed	2
+not built yet	0
+DIFFERS	0

@@ -1,0 +1,10 @@
+# The card's answer to each option of SGP.33-1 v1.2 Table 4 (tools/data/sgp33_v1.2_options.tsv): mnemonic, Y or N, and what it rests on: a test that shows the behaviour (test: <file>:<function>) or the reason (reason: ...); then the gate that builds it, for an option the card does not have yet ("-" for none). tests/test_sgp33_table.py holds every test row to a function that exists.
+O_E_CATBUSY_EN_DIS_REFRESH	Y	test: test_es10c.c:test_refusals	-
+O_E_CATBUSY_EN_DIS_NOREFRESH	Y	test: test_es10c.c:test_refusals	-
+O_E_IPAe	Y	test: test_ipae.c:test_activation	-
+O_E_IPAS	Y	reason: the ISD-R's ES10 functions are the IPA Services of SGP.32 v1.3 clause 2.4.9 (page 19), the Profile State Management Operations of eUICC Packages excepted, which are the eIM's	-
+O_E_CATBUSY_MR	Y	test: test_es10c.c:test_memory_reset	-
+O_E_2_PIR	Y	reason: the card keeps four Profile Installation Results among its notifications (URDOS_NOTIFY_RESULTS_MAX, urdos/notify.h); SGP.23 v1.14 page 11: "The eUICC can hold two PIR"	-
+O_E_INTEGRATED	N	reason: no integrated TRE (SGP.23 v1.14 page 12: "The eUICC is based on an integrated TRE")	-
+O_E_NIST	Y	test: test_rsp_pki.c:test_signing, test_rsp_pki.c:test_signatures	-
+O_E_BRP	Y	test: test_rsp_pki.c:test_signing, test_rsp_pki.c:test_signatures	-

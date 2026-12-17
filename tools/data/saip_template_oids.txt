@@ -1,0 +1,36 @@
+# Annex B of the document, whole: name, arc under 2.23.143.1.2, version (1 = no version arc).
+# Written by tools/saip_gen.py from the library's pages; held to them by its 'module' check.
+mf 1 1
+cd 2 1
+telecom 3 1
+telecom 3 2
+telecom 3 3
+usim 4 1
+usim 4 2
+opt-usim 5 1
+opt-usim 5 2
+opt-usim 5 3
+opt-usim 5 4
+phonebook 6 1
+gsm-access 7 1
+isim 8 1
+opt-isim 9 1
+opt-isim 9 2
+opt-isim 9 3
+csim 10 1
+csim 10 2
+opt-csim 11 1
+opt-csim 11 2
+eap 12 1
+df-5gs 13 1
+df-5gs 13 2
+df-5gs 13 3
+df-5gs 13 4
+df-saip 14 1
+df-snpn 15 1
+df-snpn 15 2
+df-5gprose 16 1
+df-5gprose 16 2
+iot 17 1
+opt-iot 18 1
+ssim 19 1

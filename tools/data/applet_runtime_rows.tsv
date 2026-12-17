@@ -1,0 +1,97 @@
+# The register entries and the rows of design/coverage.tsv that depend on the applet runtime. tools/gen_docs.py reads
+# it when the default of the meson option applet_runtime is false (the build without a runtime) and marks each on the
+# implementation status page as not in this release. depends: whole (the entry or row is the runtime's) or in part (a
+# part of what it says needs the runtime: an applet, a load file or an instance). Entries first, then rows in sheet order.
+id	depends
+UD-06	whole
+UD-17	whole
+UD-25	whole
+UX-08	in part
+UX-23	whole
+UX-28	whole
+UX-30	whole
+UX-32	in part
+UX-33	whole
+UX-49	whole
+UX-90	in part
+C24	in part
+C26	whole
+C27	in part
+C28	whole
+A8	in part
+A14	whole
+A16	in part
+A28	whole
+A44	in part
+A54	whole
+A55	whole
+A56	whole
+A57	whole
+A58	whole
+A88	whole
+A91	whole
+A112	in part
+A151	in part
+A157	in part
+A162	in part
+A168	in part
+A169	in part
+A170	in part
+A171	in part
+A173	whole
+A182	whole
+A206	in part
+A210	in part
+A232	whole
+A234	whole
+A235	in part
+A236	whole
+A237	in part
+A238	in part
+A248	in part
+A249	whole
+A252	in part
+A253	in part
+A256	whole
+A257	whole
+A259	in part
+A260	whole
+A261	whole
+A266	in part
+A267	whole
+A288	whole
+A293	in part
+A297	whole
+A300	in part
+A302	whole
+A303	whole
+A306	in part
+A312	whole
+A315	in part
+A415	in part
+A418	in part
+A425	in part
+A454	whole
+A455	whole
+A456	whole
+A470	whole
+A471	whole
+A478	whole
+A479	whole
+A481	whole
+A482	whole
+A483	in part
+A484	whole
+A485	in part
+A486	whole
+A487	in part
+A488	in part
+A489	in part
+A490	whole
+A491	whole
+A492	in part
+A493	in part
+A494	whole
+A512	whole
+A619	in part
+A633	whole

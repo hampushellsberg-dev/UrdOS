@@ -1,0 +1,12 @@
+# The targets of the calls through a pointer that only the power bench's firmware has (register page UX-57; build/pico2-bench
+# on build/m33-bench, tools/check.sh), read by tools/stack_depth.py --also after tools/data/stack_targets.tsv: the core's
+# bench (core/src/bench_power.c) is compiled in no other build, so a row by hand that names it cannot stand in the first
+# table, whose rows every Pico 2 build checks. Same form: caller<TAB>targets<TAB>note.
+core/src/bench_power.c:drain	ports/pico2/bench.c:drain	by hand: port->drain, the Pico 2 port's (ports/pico2/bench.c g_port)
+core/src/bench_power.c:one_sector	ports/pico2/bench.c:area_erase ports/pico2/bench.c:area_program ports/pico2/bench.c:now_us	by hand: port->erase, port->program and port->now_us (before, inlined), ports/pico2/bench.c g_port
+urdos_bench_command_begin	ports/pico2/bench.c:sampling	by hand: port->sampling, ports/pico2/bench.c g_port
+urdos_bench_command_end	ports/pico2/bench.c:sampling	by hand: port->sampling, ports/pico2/bench.c g_port
+urdos_bench_report	ports/pico2/bench.c:drain ports/pico2/bench.c:facts ports/pico2/bench.c:hold	by hand: port->drain, port->facts, port->hold, ports/pico2/bench.c g_port
+urdos_bench_run_load	ports/pico2/bench.c:now_us ports/pico2/bench.c:area_read ports/pico2/bench.c:second_start ports/pico2/bench.c:second_wait	by hand: port->now_us (before, inlined), port->read (place, inlined), port->second_start, port->second_wait, ports/pico2/bench.c g_port
+core/src/crypto_ext.c:rng_bytes	core/src/bench_power.c:signer_bytes	by hand: the load's nonces, urdos_ec_sign's random source in urdos_bench_sign (core/src/bench_power.c), beside the first table's row
+pico-sdk/src/common/pico_time/time.c:alarm_pool_irq_handler	ports/pico2/bench.c:drain_tick	by hand: the bench's repeating timer (ports/pico2/bench.c sampling), beside the first table's row

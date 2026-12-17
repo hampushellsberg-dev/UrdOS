@@ -1,0 +1,187 @@
+# ETSI TS 102 384 V17.0.0 clause 27.22, read by tools/cat_conformance.py: case, title, sequences, codings
+27.22.1	Initialization of Card Application Toolkit Enabled UICC by Card	0	0
+27.22.2	Contents of the TERMINAL PROFILE command	0	0
+27.22.3	Servicing of proactive UICC commands	0	0
+27.22.4.1.1	DISPLAY TEXT (Normal)	9	18
+27.22.4.1.2	DISPLAY TEXT (Support of "No response from user")	1	20
+27.22.4.1.3	DISPLAY TEXT (Display of extension text)	1	22
+27.22.4.1.4	DISPLAY TEXT (Sustained text)	3	28
+27.22.4.1.5	DISPLAY TEXT (Display of icons)	6	37
+27.22.4.1.6	DISPLAY TEXT (UCS2 display supported in Cyrillic)	1	39
+27.22.4.1.7	DISPLAY TEXT (Variable Time out)	1	41
+27.22.4.1.8.1	DISPLAY TEXT (Support of Text Attribute - Left Alignment)	1	44
+27.22.4.1.8.2	DISPLAY TEXT (Support of Text Attribute - Center Alignment)	1	47
+27.22.4.1.8.3	DISPLAY TEXT (Support of Text Attribute - Right Alignment)	1	50
+27.22.4.1.8.4	DISPLAY TEXT (Support of Text Attribute - Large Font Size)	1	54
+27.22.4.1.8.5	DISPLAY TEXT (Support of Text Attribute - Small Font Size)	1	58
+27.22.4.1.8.6	DISPLAY TEXT (Support of Text Attribute - Bold On)	1	62
+27.22.4.1.8.7	DISPLAY TEXT (Support of Text Attribute - Italic On)	1	66
+27.22.4.1.8.8	DISPLAY TEXT (Support of Text Attribute - Underline On)	1	70
+27.22.4.1.8.9	DISPLAY TEXT (Support of Text Attribute - Strikethrough On)	1	74
+27.22.4.1.8.10	DISPLAY TEXT (Support of Text Attribute - Foreground and Background Colours)	1	77
+27.22.4.1.9	DISPLAY TEXT (UCS2 display in Chinese)	1	79
+27.22.4.1.10	DISPLAY TEXT (UCS2 display in Katakana)	1	81
+27.22.4.2.1	GET INKEY(normal)	6	12
+27.22.4.2.2	GET INKEY (No response from User)	1	14
+27.22.4.2.3	GET INKEY (UCS2 display in Cyrillic)	2	18
+27.22.4.2.4	GET INKEY (UCS2 entry in Cyrillic)	1	20
+27.22.4.2.5	GET INKEY ("Yes/No" Response)	1	24
+27.22.4.2.6	GET INKEY (display of Icon)	8	36
+27.22.4.2.7	GET INKEY (Help Information)	1	40
+27.22.4.2.8	GET INKEY (Variable Time out)	1	42
+27.22.4.2.9.1	GET INKEY (Support of Text Attribute - Left Alignment)	1	46
+27.22.4.2.9.2	GET INKEY (Support of Text Attribute - Center Alignment)	1	50
+27.22.4.2.9.3	GET INKEY (Support of Text Attribute - Right Alignment)	1	54
+27.22.4.2.9.4	GET INKEY (Support of Text Attribute - Large Font Size)	1	59
+27.22.4.2.9.5	GET INKEY (Support of Text Attribute - Small Font Size)	1	64
+27.22.4.2.9.6	GET INKEY (Support of Text Attribute - Bold On)	1	69
+27.22.4.2.9.7	GET INKEY (Support of Text Attribute - Italic On)	1	74
+27.22.4.2.9.8	GET INKEY (Support of Text Attribute - Underline On)	1	79
+27.22.4.2.9.9	GET INKEY (Support of Text Attribute - Strikethrough On)	1	84
+27.22.4.2.9.10	GET INKEY (Support of Text Attribute - Foreground and Background Colour)	1	88
+27.22.4.2.10	GET INKEY (UCS2 display in Chinese)	2	92
+27.22.4.2.11	GET INKEY (UCS2 entry in Chinese)	1	94
+27.22.4.2.12	GET INKEY (UCS2 display in Katakana)	2	98
+27.22.4.2.13	GET INKEY (UCS2 entry in Katakana)	1	100
+27.22.4.3.1	GET INPUT (normal)	10	21
+27.22.4.3.2	GET INPUT (No response from User)	1	23
+27.22.4.3.3	GET INPUT (UCS2 display in Cyrillic)	2	27
+27.22.4.3.4	GET INPUT (UCS2 entry in Cyrillic)	2	31
+27.22.4.3.5	GET INPUT (default text)	2	35
+27.22.4.3.6	GET INPUT (display of Icon)	8	47
+27.22.4.3.7	GET INPUT (Help Information)	1	49
+27.22.4.3.8.1	GET INPUT (Support of Text Attribute - Left Alignment)	1	53
+27.22.4.3.8.2	GET INPUT (Support of Text Attribute - Center Alignment)	1	57
+27.22.4.3.8.3	GET INPUT (Support of Text Attribute - Right Alignment)	1	61
+27.22.4.3.8.4	GET INPUT (Support of Text Attribute - Large Font Size)	1	67
+27.22.4.3.8.5	GET INPUT (Support of Text Attribute - Small Font Size)	1	73
+27.22.4.3.8.6	GET INPUT (Support of Text Attribute - Bold On)	1	79
+27.22.4.3.8.7	GET INPUT (Support of Text Attribute - Italic On)	1	85
+27.22.4.3.8.8	GET INPUT (Support of Text Attribute - Underline On)	1	91
+27.22.4.3.8.9	GET INPUT (Support of Text Attribute - Strikethrough On)	1	97
+27.22.4.3.8.10	GET INPUT (Support of Text Attribute - Foreground and Background Colour)	1	101
+27.22.4.3.9	GET INPUT (UCS2 display in Chinese)	2	105
+27.22.4.3.10	GET INPUT (UCS2 entry in Chinese)	2	109
+27.22.4.3.11	GET INPUT (UCS2 display in Katakana)	2	113
+27.22.4.3.12	GET INPUT (UCS2 entry in Katakana)	2	117
+27.22.4.3.13	GET INPUT (Duration expired (No response from User))	1	119
+27.22.4.4	MORE TIME	1	2
+27.22.4.5.1	PLAY TONE (Normal)	1	27
+27.22.4.5.2	PLAY TONE (UCS2 display in Cyrillic)	1	31
+27.22.4.5.3	PLAY TONE (display of Icon)	8	43
+27.22.4.5.4.1	PLAY TONE (Support of Text Attribute - Left Alignment)	1	46
+27.22.4.5.4.2	PLAY TONE (Support of Text Attribute - Center Alignment)	1	49
+27.22.4.5.4.3	PLAY TONE (Support of Text Attribute - Right Alignment)	1	52
+27.22.4.5.4.4	PLAY TONE (Support of Text Attribute - Large Font Size)	1	56
+27.22.4.5.4.5	PLAY TONE (Support of Text Attribute - Small Font Size)	1	60
+27.22.4.5.4.6	PLAY TONE (Support of Text Attribute - Bold On)	1	64
+27.22.4.5.4.7	PLAY TONE (Support of Text Attribute - Italic On)	1	68
+27.22.4.5.4.8	PLAY TONE (Support of Text Attribute - Underline On)	1	72
+27.22.4.5.4.9	PLAY TONE (Support of Text Attribute - Strikethrough On)	1	76
+27.22.4.5.4.10	PLAY TONE (Support of Text Attribute - Foreground and Background Colour)	1	79
+27.22.4.5.5	PLAY TONE (UCS2 display in Chinese)	1	83
+27.22.4.5.6	PLAY TONE (UCS2 display in Katakana)	1	87
+27.22.4.6	POLL INTERVAL	1	2
+27.22.4.7.1	REFRESH (normal)	7	4
+27.22.4.8.1	SET UP MENU (normal) and ENVELOPE MENU SELECTION	2	17
+27.22.4.8.2	SET UP MENU (help request support) and ENVELOPE MENU SELECTION	1	20
+27.22.4.8.3	SET UP MENU (next action support) and ENVELOPE MENU SELECTION	1	23
+27.22.4.8.4	SET UP MENU (display of icons) and ENVELOPE MENU SELECTION	4	29
+27.22.4.8.5	SET UP MENU (soft keys support) and ENVELOPE MENU SELECTION	1	31
+27.22.4.8.6.1	SET UP MENU (support of Text Attribute - Left Alignment) and ENVELOPE MENU	1	36
+27.22.4.8.6.2	SET UP MENU (support of Text Attribute - Center Alignment) and ENVELOPE MENU	1	39
+27.22.4.8.6.3	SET UP MENU (support of Text Attribute - Right Alignment) and ENVELOPE MENU	1	42
+27.22.4.8.6.4	SET UP MENU (support of Text Attribute - Large Font Size) and ENVELOPE MENU	1	47
+27.22.4.8.6.5	SET UP MENU (support of Text Attribute - Small Font Size) and ENVELOPE MENU	1	49
+27.22.4.8.6.6	SET UP MENU (support of Text Attribute - Bold On) and ENVELOPE MENU	1	51
+27.22.4.8.6.7	SET UP MENU (support of Text Attribute - Italic On) and ENVELOPE MENU	1	53
+27.22.4.8.6.8	SET UP MENU (support of Text Attribute - Underline On) and ENVELOPE MENU	1	55
+27.22.4.8.6.9	SET UP MENU (support of Text Attribute - Strikethrough On) and ENVELOPE MENU	1	57
+27.22.4.8.6.10	SET UP MENU (support of Text Attribute - Foreground and Background Colour) and	1	59
+27.22.4.8.7	SET UP MENU (UCS2 display in Cyrillic) and ENVELOPE MENU SELECTION	1	67
+27.22.4.8.8	SET UP MENU (UCS2 display in Chinese) and ENVELOPE MENU SELECTION	1	75
+27.22.4.8.9	SET UP MENU (UCS2 display in Katakana) and ENVELOPE MENU	1	83
+27.22.4.9.1	SELECT ITEM (mandatory features for Terminal supporting SELECT ITEM)	6	16
+27.22.4.9.2	SELECT ITEM (next action support)	1	18
+27.22.4.9.3	SELECT ITEM (default item support)	1	20
+27.22.4.9.4	SELECT ITEM (help request support)	1	22
+27.22.4.9.5	SELECT ITEM (icons support)	4	28
+27.22.4.9.6	SELECT ITEM (presentation style)	2	32
+27.22.4.9.7	SELECT ITEM (soft keys support)	1	34
+27.22.4.9.8	SELECT ITEM (Support of "No response from user")	1	36
+27.22.4.9.9.1	SELECT ITEM (Support of Text Attribute - Left Alignment)	1	39
+27.22.4.9.9.2	SELECT ITEM (Support of Text Attribute - Center Alignment)	1	42
+27.22.4.9.9.3	SELECT ITEM (Support of Text Attribute - Right Alignment)	1	45
+27.22.4.9.9.4	SELECT ITEM (Support of Text Attribute - Large Font Size)	1	49
+27.22.4.9.9.5	SELECT ITEM (Support of Text Attribute - Small Font Size)	1	53
+27.22.4.9.9.6	SELECT ITEM (Support of Text Attribute - Bold On)	1	57
+27.22.4.9.9.7	SELECT ITEM (Support of Text Attribute - Italic On)	1	61
+27.22.4.9.9.8	SELECT ITEM (Support of Text Attribute - Underline On)	1	65
+27.22.4.9.9.9	SELECT ITEM (Support of Text Attribute - Strikethrough On)	1	69
+27.22.4.9.9.10	SELECT ITEM (Support of Text Attribute - Foreground and Background Colour)	1	72
+27.22.4.9.10	SELECT ITEM (UCS2 display in Cyrillic)	3	78
+27.22.4.9.11	SELECT ITEM (UCS2 display in Chinese)	1	80
+27.22.4.9.12	SELECT ITEM (UCS2 display in Katakana)	3	86
+27.22.4.15	PROVIDE LOCAL INFORMATION	12	17
+27.22.4.16.1	SET UP EVENT LIST (normal)	4	14
+27.22.4.17.1	PERFORM CARD APDU (normal)	5	18
+27.22.4.17.2	PERFORM CARD APDU (detachable card reader)	1	20
+27.22.4.18.1	POWER OFF CARD (normal)	2	3
+27.22.4.18.2	POWER OFF CARD (detachable card reader)	1	5
+27.22.4.19.1	POWER ON CARD (normal)	3	4
+27.22.4.19.2	POWER ON CARD (detachable card reader)	1	6
+27.22.4.20.1	GET READER STATUS (normal)	3	5
+27.22.4.20.2	GET CARD READER STATUS (detachable card reader)	1	7
+27.22.4.21.1	TIMER MANAGEMENT (normal)	6	87
+27.22.4.21.2	ENVELOPE TIMER EXPIRATION (normal)	2	97
+27.22.4.22.1	SET UP IDLE MODE TEXT (normal)	7	13
+27.22.4.22.2	SET UP IDLE MODE TEXT (Icon support)	7	24
+27.22.4.22.3	SET UP IDLE MODE TEXT (UCS2 display in Cyrillic)	1	26
+27.22.4.22.4.1	SET UP IDLE MODE TEXT (support of Text Attribute - Left Alignment)	1	29
+27.22.4.22.4.2	SET UP IDLE MODE TEXT (support of Text Attribute - Center Alignment)	1	32
+27.22.4.22.4.3	SET UP IDLE MODE TEXT (support of Text Attribute - Right Alignment)	1	35
+27.22.4.22.4.4	SET UP IDLE MODE TEXT (support of Text Attribute - Large Font Size)	1	39
+27.22.4.22.4.5	SET UP IDLE MODE TEXT (support of Text Attribute - Small Font Size)	1	43
+27.22.4.22.4.6	SET UP IDLE MODE TEXT (support of Text Attribute - Bold On)	1	47
+27.22.4.22.4.7	SET UP IDLE MODE TEXT (support of Text Attribute - Italic On)	1	51
+27.22.4.22.4.8	SET UP IDLE MODE TEXT (support of Text Attribute - Underline On)	1	55
+27.22.4.22.4.9	SET UP IDLE MODE TEXT (support of Text Attribute - Strikethrough On)	1	59
+27.22.4.22.4.10	SET UP IDLE MODE TEXT (support of Text Attribute - Foreground and Background	1	62
+27.22.4.22.5	SET UP IDLE MODE TEXT (UCS2 display in Chinese)	1	64
+27.22.4.22.6	SET UP IDLE MODE TEXT (UCS2 display in Katakana)	1	66
+27.22.4.23.1	RUN AT COMMAND (normal)	4	4
+27.22.4.23.2	RUN AT COMMAND (Icon support)	13	12
+27.22.4.23.3.1	RUN AT COMMAND (support of Text Attribute - Left Alignment)	2	15
+27.22.4.23.3.2	RUN AT COMMAND (support of Text Attribute - Center Alignment)	2	18
+27.22.4.23.3.3	RUN AT COMMAND (support of Text Attribute - Right Alignment)	2	21
+27.22.4.23.3.4	RUN AT COMMAND (support of Text Attribute - Large Font Size)	2	25
+27.22.4.23.3.5	RUN AT COMMAND (support of Text Attribute - Small Font Size)	2	29
+27.22.4.23.3.6	RUN AT COMMAND (support of Text Attribute - Bold On)	2	33
+27.22.4.23.3.7	RUN AT COMMAND (support of Text Attribute - Italic On)	2	37
+27.22.4.23.3.8	RUN AT COMMAND (support of Text Attribute - Underline On)	2	41
+27.22.4.23.3.9	RUN AT COMMAND (support of Text Attribute - Strikethrough On)	2	45
+27.22.4.23.3.10	RUN AT COMMAND (support of Text Attribute - Foreground and Background Colour)	2	48
+27.22.4.23.4	RUN AT COMMAND (UCS2 display in Cyrillic)	2	50
+27.22.4.23.5	RUN AT COMMAND (UCS2 display in Chinese)	2	52
+27.22.4.23.6	RUN AT COMMAND (UCS2 display in Katakana)	2	54
+27.22.4.25	LANGUAGE NOTIFICATION	2	4
+27.22.4.27.6.1	Open Channel (related to UICC Server Mode)	3	4
+27.22.4.27.7.1	Open Channel (related to Terminal Server Mode)	6	16
+27.22.4.28.3	CLOSE CHANNEL (related to UICC Server Mode)	0	6
+27.22.4.28.4	CLOSE CHANNEL (related to Terminal Server Mode)	0	8
+27.22.4.31.2	GET CHANNEL STATUS (related to UICC server mode)	0	10
+27.22.4.32	ACTIVATE	1	2
+27.22.4.33	CONTACTLESS STATE CHANGED	1	3
+27.22.4.34.2	LSI COMMAND (with "UICC Platform Reset" mode)	1	1
+27.22.7.5.1	User Activity Event (normal)	1	2
+27.22.7.6.1	Idle Screen Available (normal)	1	2
+27.22.7.7.1	Card Reader Status (normal)	1	4
+27.22.7.7.2	Card Reader Status(detachable card reader)	1	6
+27.22.7.8.1	Language selection event (normal)	1	2
+27.22.7.10.2	Data available event (related to UICC server mode)	0	6
+27.22.7.11.2	Channel Status event (related to UICC server mode)	0	7
+27.22.7.18.1	HCI connectivity event (normal)	1	2
+27.22.7.19.1	Contactless state request (normal)	1	3
+27.22.9	Handling of command number	1	6
+27.22.10.1	TERMINAL APPLICATIONS (one application)	3	3
+27.22.10.2	TERMINAL APPLICATIONS (several applications)	1	2

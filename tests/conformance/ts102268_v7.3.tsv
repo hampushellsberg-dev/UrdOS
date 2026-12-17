@@ -1,0 +1,264 @@
+# ETSI TS 102 268 V7.3.0 clause 5: one row per test area: clause, title, verdict, where. Derived by tests/test_api_table.py from tools/data/ts102268_areas.tsv (tools/api_conformance.py); tools/conformance.py holds it. 263 test areas: 263 pending.
+5.1.1.1	Method activateFile	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 4 test cases, 1 conformance requirements
+5.1.1.2	Method deactivateFile	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 4 test cases, 1 conformance requirements
+5.1.1.3	Method increase	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 16 test cases, 2 conformance requirements
+5.1.1.4	Method readBinary	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 12 test cases, 2 conformance requirements
+5.1.1.5	Method readRecord	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 23 test cases, 10 conformance requirements
+5.1.1.6	Method searchRecord	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 36 test cases, 14 conformance requirements
+5.1.1.7	Method select (byte sfi)	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 7 test cases, 4 conformance requirements
+5.1.1.8	Method select (short fid)	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 9 test cases, 10 conformance requirements
+5.1.1.9	Method select(short fid, byte[] fcp, short fcpOffset, short fcpLength)	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 24 test cases, 14 conformance requirements
+5.1.1.10	Method status	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 11 test cases, 3 conformance requirements
+5.1.1.11	Method updateBinary	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 13 test cases, 1 conformance requirements
+5.1.1.12	Method updateRecord	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 25 test cases, 8 conformance requirements
+5.1.3.1	Method getTheUICCView	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 7 test cases, 5 conformance requirements
+5.1.3.2	Method getTheFileView	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 8 test cases, 6 conformance requirements
+5.1.3.3	Method getTheFileView	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 10 test cases, 6 conformance requirements
+5.1.5.1	Context tests	pending	applet runtime: uicc.access 1.2; the cases are listed in tests/conformance/ts102268_access.tsv; 19 test cases, 5 conformance requirements
+5.2.2.1	Method getItemIdentifier	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 6 test cases, 4 conformance requirements
+5.2.2.2	Method getLength	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 4 test cases, 1 conformance requirements
+5.2.2.3	Method copy	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 15 test cases, 2 conformance requirements
+5.2.2.4	Method findTLV	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 14 test cases, 5 conformance requirements
+5.2.2.5	Method getValueLength	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 1 conformance requirements
+5.2.2.6	Method getValueByte	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 8 test cases, 1 conformance requirements
+5.2.2.7	Method copyValue	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 16 test cases, 2 conformance requirements
+5.2.2.8	Method compareValue	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 18 test cases, 3 conformance requirements
+5.2.2.9	Method findAndCopyValue(byte tag, byte[] dstBuffer, short dstOffset)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 17 test cases, 4 conformance requirements
+5.2.2.10	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset,	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 26 test cases, 4 conformance requirements
+5.2.2.11	Method findAndCompareValue(byte tag, byte[] compareBuffer, short	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 17 test cases, 6 conformance requirements
+5.2.2.12	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset,	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 26 test cases, 6 conformance requirements
+5.2.2.13	Method getCapacity	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 1 test cases, 1 conformance requirements
+5.2.2.14	Method getChannelIdentifier	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 6 test cases, 4 conformance requirements
+5.2.2.15	Method getChannelStatus	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 9 test cases, 4 conformance requirements
+5.2.2.16	Method getValueShort	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 9 test cases, 1 conformance requirements
+5.2.2.17	Method getSize	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 1 conformance requirements
+5.2.2.18	Method getTag	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 1 conformance requirements
+5.2.3.1	Method post	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 9 test cases, 4 conformance requirements
+5.2.3.2	Method postAsBERTLV	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 9 test cases, 5 conformance requirements
+5.2.3.3	Method getLength	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 6 test cases, 1 conformance requirements
+5.2.3.4	Method copy	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 14 test cases, 2 conformance requirements
+5.2.3.5	Method findTLV	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 14 test cases, 5 conformance requirements
+5.2.3.6	Method getValueLength	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 7 test cases, 1 conformance requirements
+5.2.3.7	Method getValueByte	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 9 test cases, 1 conformance requirements
+5.2.3.8	Method copyValue	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 16 test cases, 2 conformance requirements
+5.2.3.9	Method compareValue	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 18 test cases, 3 conformance requirements
+5.2.3.10	Method findAndCopyValue(byte tag, byte[] dstBuffer, short valueOffset)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 17 test cases, 4 conformance requirements
+5.2.3.11	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset,	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 26 test cases, 4 conformance requirements
+5.2.3.12	Method findAndCompareValue(byte tag, byte[] compareBuffer, short	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 17 test cases, 6 conformance requirements
+5.2.3.13	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset,	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 27 test cases, 6 conformance requirements
+5.2.3.14	Method appendArray	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 12 test cases, 2 conformance requirements
+5.2.3.15	Method appendTLV(byte tag, byte value)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 2 conformance requirements
+5.2.3.16	Method appendTLV(byte tag, byte value1, byte value2)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 2 conformance requirements
+5.2.3.17	Method appendTLV(byte tag, byte[ ] value, short valueoffset, short	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 14 test cases, 2 conformance requirements
+5.2.3.18	Method appendTLV(byte tag, byte value1, byte[ ] value2, short value2offset,	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 14 test cases, 2 conformance requirements
+5.2.3.19	Method clear	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 1 conformance requirements
+5.2.3.20	Method getCapacity	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 1 test cases, 1 conformance requirements
+5.2.3.21	Method getValueShort	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 9 test cases, 1 conformance requirements
+5.2.3.22	Method appendTLV(byte tag, byte value1, short value2)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 2 conformance requirements
+5.2.3.23	Method appendTLV(byte tag, short value)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 2 conformance requirements
+5.2.3.24	Method appendTLV(byte tag, short value1, short value2)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 2 conformance requirements
+5.2.3.25	Method appendTLV(byte tag, byte[] value1, short value1Offset, short	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 21 test cases, 2 conformance requirements
+5.2.4.1	Method init	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 4 test cases, 5 conformance requirements
+5.2.4.2	Method initDisplayText	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 22 test cases, 6 conformance requirements
+5.2.4.3	Method initGetInkey	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 22 test cases, 6 conformance requirements
+5.2.4.4	Method initGetInput	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 22 test cases, 6 conformance requirements
+5.2.4.5	Method send	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 16 test cases, 5 conformance requirements
+5.2.4.6	Method getLength	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 1 conformance requirements
+5.2.4.7	Method copy	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 13 test cases, 2 conformance requirements
+5.2.4.8	Method findTLV	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 13 test cases, 5 conformance requirements
+5.2.4.9	Method getValueLength	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 6 test cases, 1 conformance requirements
+5.2.4.10	Method getValueByte	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 8 test cases, 1 conformance requirements
+5.2.4.11	Method copyValue	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 15 test cases, 2 conformance requirements
+5.2.4.12	Method compareValue	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 18 test cases, 3 conformance requirements
+5.2.4.13	Method findAndCopyValue(byte tag, byte[] dstBuffer, short valueOffset)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 16 test cases, 4 conformance requirements
+5.2.4.14	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset,	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 24 test cases, 4 conformance requirements
+5.2.4.15	Method findAndCompareValue(byte tag, byte[] compareBuffer, short	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 17 test cases, 6 conformance requirements
+5.2.4.16	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset,	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 25 test cases, 6 conformance requirements
+5.2.4.17	Method appendArray	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 12 test cases, 2 conformance requirements
+5.2.4.18	Method appendTLV(byte tag, byte value)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 2 conformance requirements
+5.2.4.19	Method appendTLV(byte tag, byte value1, byte value2)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 2 conformance requirements
+5.2.4.20	Method appendTLV(byte tag, byte[ ] value, short valueoffset, short	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 14 test cases, 2 conformance requirements
+5.2.4.21	Method appendTLV(byte tag, byte value1, byte[ ] value2, short value2offset,	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 14 test cases, 2 conformance requirements
+5.2.4.22	Method clear	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.2.4.23	Method getCapacity	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 1 test cases, 1 conformance requirements
+5.2.4.24	Method initCloseChannel	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 4 conformance requirements
+5.2.4.25	Method getValueShort	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 8 test cases, 1 conformance requirements
+5.2.4.26	Method appendTLV(byte tag, byte value1, short value2)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 2 conformance requirements
+5.2.4.27	Method appendTLV(byte tag, short value)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 2 conformance requirements
+5.2.4.28	Method appendTLV(byte tag, short value1, short value2)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 2 conformance requirements
+5.2.4.29	Method appendTLV(byte tag, byte[] value1, short value1Offset, short	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 20 test cases, 2 conformance requirements
+5.2.4.30	Method initMoreTime	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.2.5.1	Method copyAdditionalInformation	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 24 test cases, 5 conformance requirements
+5.2.5.2	Method copyTextString	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 21 test cases, 3 conformance requirements
+5.2.5.3	Method getAdditionalInformationLength	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 15 test cases, 2 conformance requirements
+5.2.5.4	Method getGeneralResult	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 14 test cases, 2 conformance requirements
+5.2.5.5	Method getItemIdentifier	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 10 test cases, 2 conformance requirements
+5.2.5.6	Method getTextStringCodingScheme	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 14 test cases, 2 conformance requirements
+5.2.5.7	Method GetTextStringLength	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 15 test cases, 2 conformance requirements
+5.2.5.8	Method getLength	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 1 conformance requirements
+5.2.5.9	Method copy	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 13 test cases, 2 conformance requirements
+5.2.5.10	Method findTLV	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 15 test cases, 5 conformance requirements
+5.2.5.11	Method getValueLength	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 6 test cases, 1 conformance requirements
+5.2.5.12	Method getValueByte	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 8 test cases, 1 conformance requirements
+5.2.5.13	Method copyValue	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 14 test cases, 2 conformance requirements
+5.2.5.14	Method compareValue	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 17 test cases, 3 conformance requirements
+5.2.5.15	Method findAndCopyValue(byte tag, byte[] dstBuffer, short valueOffset)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 14 test cases, 4 conformance requirements
+5.2.5.16	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset,	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 22 test cases, 4 conformance requirements
+5.2.5.17	Method findAndCompareValue(byte tag, byte[] compareBuffer, short	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 15 test cases, 6 conformance requirements
+5.2.5.18	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset,	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 23 test cases, 6 conformance requirements
+5.2.5.19	Method getCapacity	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 0 test cases, 1 conformance requirements
+5.2.5.20	Method getChannelIdentifier	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 0 test cases, 0 conformance requirements
+5.2.5.21	Method copyChannelData	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 15 test cases, 4 conformance requirements
+5.2.5.22	Method getValueShort	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 8 test cases, 1 conformance requirements
+5.2.5.23	Method getChannelStatus	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 9 test cases, 3 conformance requirements
+5.2.6.1	Constants	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 0 test cases, 1 conformance requirements
+5.2.7.1	Method processToolkit	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 0 test cases, 2 conformance requirements
+5.2.8.1	Method allocateTimer	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 5 conformance requirements
+5.2.8.2	Method changeMenuEntry	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 16 test cases, 11 conformance requirements
+5.2.8.3	Method clearEvent	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 4 test cases, 4 conformance requirements
+5.2.8.4	Method disableMenuEntry	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 4 conformance requirements
+5.2.8.5	Method enableMenuEntry	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 3 conformance requirements
+5.2.8.6	Method getPollInterval	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 4 test cases, 2 conformance requirements
+5.2.8.7	Method initMenuEntry	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 23 test cases, 10 conformance requirements
+5.2.8.8	Method isEventSet	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 10 test cases, 2 conformance requirements
+5.2.8.9	Method releaseTimer	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 7 test cases, 3 conformance requirements
+5.2.8.10	Method requestPollInterval	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 7 test cases, 2 conformance requirements
+5.2.8.11	Method setEvent	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 14 test cases, 5 conformance requirements
+5.2.8.12	Method setEventList	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 22 test cases, 4 conformance requirements
+5.2.8.13	Method allocateServiceIdentifier	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 4 test cases, 5 conformance requirements
+5.2.8.14	Method releaseServiceIdentifier	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 8 test cases, 2 conformance requirements
+5.2.8.15	Method registerFileEvent(short event, byte[] baFileList, short sOffset1, short	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 24 test cases, 6 conformance requirements
+5.2.8.16	Method registerFileEvent(short event, FileView aFileView)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 10 test cases, 5 conformance requirements
+5.2.8.17	Method deregisterFileEvent(short event, byte[] baFileList, short sOffset1,	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 22 test cases, 7 conformance requirements
+5.2.8.18	Method deregisterFileEvent(short event, FileView aFileView)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 12 test cases, 5 conformance requirements
+5.2.8.19	Method setMenuEntryTextAttribute	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 9 test cases, 3 conformance requirements
+5.2.10.1	Method setTag	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 1 test cases, 1 conformance requirements
+5.2.10.2	Method getTag	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 0 test cases, 1 conformance requirements
+5.2.10.3	Method getSize	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 7 test cases, 1 conformance requirements
+5.2.10.4	Method getLength	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 7 test cases, 1 conformance requirements
+5.2.10.5	Method copy	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 14 test cases, 2 conformance requirements
+5.2.10.6	Method findTLV	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 14 test cases, 5 conformance requirements
+5.2.10.7	Method getValueLength	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 7 test cases, 1 conformance requirements
+5.2.10.8	Method getValueByte	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 9 test cases, 1 conformance requirements
+5.2.10.9	Method copyValue	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 16 test cases, 2 conformance requirements
+5.2.10.10	Method compareValue	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 19 test cases, 3 conformance requirements
+5.2.10.11	Method findAndCopyValue(byte tag, byte[] dstBuffer, short valueOffset)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 17 test cases, 4 conformance requirements
+5.2.10.12	Method findAndCopyValue(byte tag, byte occurrence, short valueOffset,	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 25 test cases, 4 conformance requirements
+5.2.10.13	Method findAndCompareValue(byte tag, byte[] compareBuffer, short	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 18 test cases, 6 conformance requirements
+5.2.10.14	Method findAndCompareValue(byte tag, byte occurrence, short valueOffset,	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 26 test cases, 6 conformance requirements
+5.2.10.15	Method getCapacity	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 1 test cases, 1 conformance requirements
+5.2.10.16	Method getValueShort	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 9 test cases, 1 conformance requirements
+5.2.10.17	Method appendArray	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 13 test cases, 2 conformance requirements
+5.2.10.18	Method appendTLV(byte tag, byte value)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 7 test cases, 2 conformance requirements
+5.2.10.19	Method appendTLV(byte tag, byte value1, byte value2)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 6 test cases, 2 conformance requirements
+5.2.10.20	Method appendTLV(byte tag, byte[ ] value, short valueoffset, short	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 15 test cases, 2 conformance requirements
+5.2.10.21	Method appendTLV(byte tag, byte value1, byte[ ] value2, short value2offset,	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 15 test cases, 2 conformance requirements
+5.2.10.22	Method appendTLV(byte tag, byte value1, short value2)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 6 test cases, 2 conformance requirements
+5.2.10.23	Method appendTLV(byte tag, short value)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 6 test cases, 2 conformance requirements
+5.2.10.24	Method appendTLV(byte tag, short value1, short value2)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 6 test cases, 2 conformance requirements
+5.2.10.25	Method appendTLV(byte tag, byte[] value1, short value1Offset, short	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 22 test cases, 2 conformance requirements
+5.2.10.26	Method clear	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 2 conformance requirements
+5.2.12.1	Method getTheHandler	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 0 test cases, 2 conformance requirements
+5.2.13.1	Method getTheHandler	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 4 test cases, 2 conformance requirements
+5.2.14.1	Method getTheHandler	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 2 conformance requirements
+5.2.15.1	Method getTheHandler	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 0 test cases, 2 conformance requirements
+5.2.16.1	Method check(byte index)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 2 conformance requirements
+5.2.16.2	Method check(byte [] mask, short offset, short length)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 11 test cases, 2 conformance requirements
+5.2.16.3	Method check(short index)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 2 conformance requirements
+5.2.16.4	Method getValue(short indexMSB, short indexLSB)	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 9 test cases, 1 conformance requirements
+5.2.16.5	Method copy(short startOffset, byte[] dstBuffer, short dstOffset, short	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 11 test cases, 2 conformance requirements
+5.2.17.1	Method getEntry	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 2 conformance requirements
+5.2.17.2	Method isPrioritizedProactiveHandlerAvailableEventSet	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.2.18.1	ToolkitException Constructor	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 1 test cases, 1 conformance requirements
+5.2.18.2	Method throwIt	pending	applet runtime: uicc.toolkit 1.9; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 6 test cases, 2 conformance requirements
+5.3.1.1	Method createFile(ViewHandler viewHandler)	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 7 test cases, 1 conformance requirements
+5.3.1.2	Method deleteFile(short fid)	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 7 test cases, 1 conformance requirements
+5.3.1.3	Method resizeFile(ViewHandler viewHandler)	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 8 test cases, 1 conformance requirements
+5.3.1.4	Method select (byte sfi)	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 5 test cases, 4 conformance requirements
+5.3.1.5	Method select(short fid, byte[] fcp, short fcpOffset, short fcpLength)	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 22 test cases, 14 conformance requirements
+5.3.1.6	Method select (short fid)	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 7 test cases, 10 conformance requirements
+5.3.1.7	Method status	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 11 test cases, 3 conformance requirements
+5.3.1.8	Method readBinary	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 12 test cases, 2 conformance requirements
+5.3.1.9	Method updateBinary	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 13 test cases, 1 conformance requirements
+5.3.1.10	Method readRecord	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 23 test cases, 10 conformance requirements
+5.3.1.11	Method updateRecord	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 24 test cases, 8 conformance requirements
+5.3.1.12	Method searchRecord	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 35 test cases, 14 conformance requirements
+5.3.1.13	Method increase	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 15 test cases, 2 conformance requirements
+5.3.1.14	Method deactivateFile	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 4 test cases, 1 conformance requirements
+5.3.1.15	Method activateFile	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 4 test cases, 1 conformance requirements
+5.3.2.1	Method getTheUICCAdminFileView	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 7 test cases, 5 conformance requirements
+5.3.2.2	Method getTheAdminFileView(javacard.framework.AID aid, byte event)	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 8 test cases, 6 conformance requirements
+5.3.2.3	Method getTheAdminFileView(byte[] buffer, short bOffset, short bLength,	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 10 test cases, 6 conformance requirements
+5.3.3.1	Constructor	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 1 test cases, 1 conformance requirements
+5.3.3.2	Method throwIt	pending	applet API: uicc.access.fileadministration (design/coverage.tsv C26); 0 test cases, 2 conformance requirements
+5.4.1.1	Method buildTLVHandler(byte type, short capacity)	pending	applet API: uicc.system (design/coverage.tsv C26); 5 test cases, 1 conformance requirements
+5.4.1.2	Method buildTLVHandler(byte type, short capacity, byte[] buffer , short offset,	pending	applet API: uicc.system (design/coverage.tsv C26); 11 test cases, 3 conformance requirements
+5.4.2.1	Method getTheVolatileByteArray	pending	applet API: uicc.system (design/coverage.tsv C26); 5 test cases, 1 conformance requirements
+5.5.1.1	ProactiveHandler	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 49 test cases, 4 conformance requirements
+5.5.1.2	ProactiveResponseHandler	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 49 test cases, 2 conformance requirements
+5.5.1.3	EnvelopeHandler	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 29 test cases, 2 conformance requirements
+5.5.1.4	EnvelopeResponseHandler	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 30 test cases, 4 conformance requirements
+5.5.2.1	ProactiveHandler	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 3 conformance requirements
+5.5.2.2	ProactiveResponseHandler	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 4 conformance requirements
+5.5.2.3	EnvelopeHandler	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 13 test cases, 5 conformance requirements
+5.5.2.4	EnvelopeResponseHandler	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 0 test cases, 0 conformance requirements
+5.5.3.1	General behaviour	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 4 test cases, 3 conformance requirements
+5.5.3.2	EVENT_PROFILE_DOWNLOAD	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 3 conformance requirements
+5.5.3.3	EVENT_MENU_SELECTION	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 1 test cases, 1 conformance requirements
+5.5.3.4	EVENT_MENU_SELECTION_HELP_REQUEST	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 3 conformance requirements
+5.5.3.5	EVENT_CALL_CONTROL_BY_NAA	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 3 conformance requirements
+5.5.3.6	EVENT_TIMER_EXPIRATION	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.7	EVENT_EVENT_DOWNLOAD_MT_CALL	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.8	EVENT_EVENT_DOWNLOAD_CALL_CONNECTED	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.9	EVENT_EVENT_DOWNLOAD_CALL_DISCONNECTED	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.10	EVENT_EVENT_DOWNLOAD_LOCATION_STATUS	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.11	EVENT_EVENT_DOWNLOAD_USER_ACTIVITY	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.12	EVENT_EVENT_DOWNLOAD_IDLE_SCREEN_AVAILABLE	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.13	EVENT_EVENT_DOWNLOAD_CARD_READER_STATUS	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.14	EVENT_UNRECOGNIZED_ENVELOPE	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.15	EVENT_STATUS_COMMAND	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 2 conformance requirements
+5.5.3.16	EVENT_EVENT_DOWNLOAD_LANGUAGE_SELECTION	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.17	EVENT_EVENT_DOWNLOAD_BROWSER_TERMINATION	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.18	EVENT_FIRST_COMMAND_AFTER_ATR	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 4 test cases, 3 conformance requirements
+5.5.3.19	EVENT_EVENT_DOWNLOAD_DATA_AVAILABLE	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 4 conformance requirements
+5.5.3.20	EVENT_EVENT_DOWNLOAD_CHANNEL_STATUS	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 4 conformance requirements
+5.5.3.21	EVENT_EVENT_DOWNLOAD_ACCESS_TECHNOLOGY_CHANGE	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.22	EVENT_EVENT_DOWNLOAD_DISPLAY_PARAMETERS_CHANGED	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.23	EVENT_EVENT_DOWNLOAD_LOCAL_CONNECTION	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 2 conformance requirements
+5.5.3.24	EVENT_APPLICATION_DESELECT	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 3 conformance requirements
+5.5.3.25	EVENT_PROACTIVE_HANDLER_AVAILABLE	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 5 conformance requirements
+5.5.3.26	EVENT_EVENT_DOWNLOAD_NETWORK_SEARCH_MODE_CHANGE	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.27	EVENT_EVENT_DOWNLOAD_BROWSING_STATUS	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 2 conformance requirements
+5.5.3.28	EVENT_EXTERNAL_FILE_UPDATE	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 6 conformance requirements
+5.5.4.1	System Proactive Commands	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 13 test cases, 13 conformance requirements
+5.5.4.2	Interaction with GSM commands	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 1 conformance requirements
+5.5.4.3	Proactive Command Control	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 7 test cases, 7 conformance requirements
+5.5.5.1	General Behaviour	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 3 conformance requirements
+5.5.5.2	Interaction with Multiple Triggering	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 1 conformance requirements
+5.5.6.1	General Behaviour	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 0 test cases, 4 conformance requirements
+5.5.6.2	EVENT_CALL_CONTROL_BY_NAA	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 1 conformance requirements
+5.5.6.3	EVENT_UNRECOGNIZED_ENVELOPE	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 1 test cases, 1 conformance requirements
+5.5.7.1	General Behaviour	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 6 conformance requirements
+5.5.7.2	Timers Allocation	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 8 test cases, 1 conformance requirements
+5.5.7.3	Item Identifier	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 6 test cases, 2 conformance requirements
+5.5.7.4	Item Position	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 10 test cases, 3 conformance requirements
+5.5.7.5	Maximum Text Length for a menu entry	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 1 conformance requirements
+5.5.7.6	Maximum number of menu entries	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 3 test cases, 1 conformance requirements
+5.5.7.7	Access Domain	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 6 test cases, 6 conformance requirements
+5.5.7.8	Priority Level	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 11 test cases, 2 conformance requirements
+5.5.7.9	Channel Allocation	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 7 test cases, 1 conformance requirements
+5.5.7.10	Minimum Security Level	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 0 test cases, 5 conformance requirements
+5.5.7.11	TAR Value(s) of the Toolkit Application instance	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 3 conformance requirements
+5.5.7.12	Services Allocation	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 8 test cases, 1 conformance requirements
+5.5.8.1	FileView	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 7 test cases, 13 conformance requirements
+5.5.9.1	A handler is a temporary JCRE Entry Point object	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 8 test cases, 4 conformance requirements
+5.5.9.2	Transaction	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 3 conformance requirements
+5.5.9.3	Timer Id between Applets	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 0 test cases, 0 conformance requirements
+5.5.10.1	Event registration	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 2 test cases, 6 conformance requirements
+5.5.11.1	Data and function sharing	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 1 test cases, 4 conformance requirements
+5.5.11.2	Package deletion	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 2 conformance requirements
+5.5.11.3	Applet deletion	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 5 test cases, 3 conformance requirements
+5.5.11.4	Object deletion	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 1 test cases, 1 conformance requirements
+5.5.12.1	General behaviour	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 0 test cases, 2 conformance requirements
+5.5.13.1	Context	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 0 test cases, 2 conformance requirements
+5.5.14.1	AdminFile View	pending	applet runtime: the CAT runtime environment, the toolkit framework; the test areas are listed in tests/conformance/ts102268_toolkit.tsv; 0 test cases, 4 conformance requirements

@@ -1,0 +1,3 @@
+# TS 102 223 v18.3 clause 8.58, read by tools/cat_tables.py: type of address ('others' are reserved), its meaning.
+21	Ipv4 address
+57	Ipv6 address

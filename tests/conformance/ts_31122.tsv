@@ -1,0 +1,25 @@
+# TS 31.122 v18.6, Table B.1: one row per test procedure, clause/procedure, title, verdict, where. tools/conformance.py holds it to the tests it names and the labels to design/coverage.tsv; tests/conformance/NOTES.md has the readings. 24 test procedures: 18 transcribed, 2 not applicable, 3 open, 1 board.
+7.1/1	Contents of the Elementary Files (EF), test procedure 1	transcribed	test_conf_31122.py:contents_of_efs; every EF of TS 31.102 v19.5 clause 4 (tools/data/ts31102_files.tsv) on the images of the GSMA test profile, with and without BER-TLV files; what the profile itself has otherwise is in tests/conformance/ts31122_profile_differences.tsv
+7.1/2	Contents of the Elementary Files (EF), test procedure 2	not applicable	tested features of R99 up to Rel-5 only (Table B.1); this card is of Rel-18
+7.1/3	Contents of the Elementary Files (EF), test procedure 3	transcribed	test_conf_31122.py:imsi_usim; the image of the GSMA test profile, an IMSI USIM
+7.1/4	Contents of the Elementary Files (EF), test procedure 4	transcribed	test_conf_31122.py:nai_usim; the GSMA test profile with its subscriber made a NAI (tests/nai_profile.py), service 130
+7.2/1	Security features, test procedure 1	open: C2	C016, for a multi-verification capable UICC; this card is single verification capable (no universal PIN, and its profiles' USIM and ISIM share PIN '01', TS 102 221 v18.4 clause 9.5.1), for which 7.2.4 has no procedure; C2 builds the universal PIN, which makes the card multi-verification capable
+7.3.1/1	AUTHENTICATE, test procedure 1	transcribed	test_conf_usim.c:test_authenticate, test_conf_usim.c:test_gsm_context
+7.3.2.1/1	Security management, test procedure 1	transcribed	test_conf_usim.c:test_security_management, test_conf_usim.c:test_gsm_context
+7.3.2.2/1	Status Words of the Commands	not applicable	the document has no procedure ("CR1 shall not be tested", 7.3.2.2.3); CR1 refers to the table of TS 31.102 clause 7.3.2; every answer of the card is held by the tests' run() against TS 102 221 v18.4 Table 10.16 and, for AUTHENTICATE and GET IDENTITY, against TS 31.102 v19.5 clause 7.3.2 instead
+7.3.3/1	GET IDENTITY - SUCI context, test procedure 1	transcribed	test_conf_usim.c:test_identity_procedures
+7.3.3/2	GET IDENTITY - SUCI context, test procedure 2	transcribed	test_conf_usim.c:test_identity_procedures
+7.3.3/3	GET IDENTITY - SUCI context, test procedure 3	transcribed	test_conf_usim.c:test_identity_procedures
+7.3.3/4	GET IDENTITY - SUCI context, test procedure 4	transcribed	test_conf_usim.c:test_identity_procedures
+7.3.4/1	GET IDENTITY - SUCI 5G NSWO context, test procedure 1	transcribed	test_conf_nswo.c:test_nswo_procedures
+7.3.4/2	GET IDENTITY - SUCI 5G NSWO context, test procedure 2	transcribed	test_conf_nswo.c:test_nswo_procedures
+7.3.4/3	GET IDENTITY - SUCI 5G NSWO context, test procedure 3	transcribed	test_conf_nswo.c:test_nswo_procedures
+7.3.4/4	GET IDENTITY - SUCI 5G NSWO context, test procedure 4	transcribed	test_conf_nswo.c:test_nswo_procedures
+8.1.1/1	GSM/USIM application interaction and restrictions, test procedure 1	transcribed	test_conf_31122.py:gsm_usim_interaction
+8.2.1/1	Transmission speed, test procedure 1	board	a PPS to (F, D) = (512, 32) under T = 0 is the board's character layer; the ATR offers TA1 '95', (512, 16), where TS 31.101 v19 clauses 5.1 and 6A.3.2 ask for (512, 32)
+8.2.1/2	Transmission speed, test procedure 2	open: C1	C007: T = 1, which the ATR does not offer; C1 builds it
+8.2.2/1	Voltage classes, test procedure 1	transcribed	test_conf_31122.py:voltage_classes; the procedure's one step reads the indicator in the ATR ('03', '06' or '07') and powers the card at no class; that the board works at the classes the ATR states is the board's (B2)
+8.2.3/1	File Control Parameters (FCP), test procedure 1	transcribed	test_conf_31122.py:minimum_clock; the step is conditional ("If the returned FCP contains the Proprietary Information object (Tag 'A5')"), and the USIM's FCP on the images of the GSMA test profile has no 'A5', optional for an ADF (TS 102 221 v18.4 clause 11.1.1.4.6.0, C3): on these images the step holds nothing, and the test says so
+8.3/1	User verification and file access conditions, test procedure 1	open: C2	C016, for a multi-verification capable UICC (7.2/1); C2 builds the universal PIN, which makes the card multi-verification capable
+8.3/2	User verification and file access conditions, test procedure 2	transcribed	test_conf_31122.py:referenced_rules
+8.4.1/1	Contents of the EFs at the MF level, test procedure 1	transcribed	test_conf_31122.py:mf_files

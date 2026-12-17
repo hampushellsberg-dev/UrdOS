@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!--
+SPDX-License-Identifier: GPL-3.0-or-later
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program. If not, see <https://www.gnu.org/licenses/>.
+
+Copyright (c) 2026 1oT OÜ. Authored by Hampus Hellsberg.
+-->
+
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>urdos-build</title>
+<link rel="stylesheet" href="/app.css">
+<script src="/form.js" defer></script>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="bar">
+  <svg class="mark" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke-linecap="round" stroke-width="3">
+    <circle cx="32" cy="32" r="28.5" stroke="#88c0d0"/>
+    <path d="M32 9v22M32 17c-5 5-9 7-14 8M32 17c5 5 9 7 14 8M32 31c-3 6-8 9-15 10M32 31c3 6 8 9 15 10M32 31v9" stroke="#a3be8c"/>
+    <path d="M14 47c4-3 8-3 12 0s8 3 12 0 8-3 12 0M21 53c4-2 7-2 11 0s7 2 11 0" stroke="#81a1c1"/>
+  </svg>
+  <h1>UrdOS</h1>
+  <span class="crumb">Image builder · <span id="crumb">no file</span></span>
+  <span class="space"></span>
+  <span class="pill"><span class="legend">Target</span> <b id="target">-</b></span>
+  <span class="pill"><span class="legend">OS</span> <b id="version">-</b></span>
+  <span id="status" class="pill"><span class="lamp"></span><span id="online">connecting</span></span>
+  <label class="pill"><span class="legend">Theme</span>
+    <select id="theme">
+      <option value="">System</option>
+      <option value="nord-dark">Nord · dark</option>
+      <option value="nord-light">Nord · light</option>
+      <option value="oneot-dark">1oT · dark</option>
+      <option value="oneot-light">1oT · light</option>
+    </select>
+  </label>
+</header>
+<main class="panes">
+  <nav class="side" aria-label="Sections of the configuration">
+    <h2 class="legend">Configuration</h2>
+    <div id="outline"></div>
+  </nav>
+  <section class="main">
+    <div class="files panel">
+      <input id="path" type="text" placeholder="/path/to/card.toml" aria-label="The configuration file" spellcheck="false">
+      <button id="open" type="button" class="key">Open</button>
+      <button id="import" type="button" class="key" title="Take a saved configuration (TOML) into the builder">Import</button>
+      <input id="upload" type="file" accept=".toml" hidden>
+      <button id="save" type="button" class="key" title="Ctrl+S">Save</button>
+      <button id="saveas" type="button" class="key" title="Save the configuration as a TOML file of another name" hidden>Save as</button>
+      <button id="fresh" type="button" class="key">New</button>
+      <button id="example" type="button" class="key">Example</button>
+    </div>
+    <div class="editor panel">
+      <div class="head">
+        <div class="tabs" role="tablist" aria-label="View of the configuration">
+          <button id="fields" type="button" role="tab" aria-selected="true" aria-controls="form">Fields</button>
+          <button id="source" type="button" role="tab" aria-selected="false" aria-controls="code">Text</button>
+        </div>
+        <span class="space"></span>
+        <span id="edited" class="tag edited" hidden>not saved</span>
+        <button id="undo" type="button" class="key small" disabled>Undo</button>
+      </div>
+      <p id="notice" class="remark" role="status" hidden></p>
+      <div id="form" role="tabpanel" aria-labelledby="fields"></div>
+      <div id="code" class="code" role="tabpanel" aria-labelledby="source" hidden>
+        <div id="gutter" aria-hidden="true"></div>
+        <div class="sheet">
+          <div id="paint" aria-hidden="true"></div>
+          <textarea id="text" wrap="off" spellcheck="false" autocomplete="off" aria-label="The configuration as TOML"></textarea>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="act">
+    <div class="group panel">
+      <div class="title"><h2 class="legend">Check</h2><span id="ready" class="tag"></span></div>
+      <div class="row">
+        <label class="tick"><input id="pending" type="checkbox"> Allow ISD-R key sets (the card keeps none yet)</label>
+        <button id="check" type="button" class="key wide" title="Ctrl+Enter">Check</button>
+      </div>
+    </div>
+    <div class="group panel">
+      <h2 class="legend">Build</h2>
+      <div class="row">
+        <label for="out">Output folder</label>
+        <input id="out" type="text" placeholder="/path/to/empty/folder" spellcheck="false">
+        <button type="button" class="key" data-pick="out" data-kind="folder" hidden>Browse</button>
+      </div>
+      <div class="row">
+        <div class="ticks">
+          <label class="tick"><input id="keep" type="checkbox"> Save the configuration with the image</label>
+          <label class="tick"><input id="dry" type="checkbox"> Dry run: write nothing</label>
+        </div>
+        <button id="build" type="button" class="key lit wide">Build</button>
+      </div>
+    </div>
+    <div class="group panel">
+      <h2 class="legend">Inspect</h2>
+      <div class="row">
+        <input id="file" type="text" placeholder="image, order, board file or store" aria-label="The file to inspect" spellcheck="false">
+        <button type="button" class="key" data-pick="file" hidden>Browse</button>
+        <button id="inspect" type="button" class="key wide">Inspect</button>
+      </div>
+    </div>
+    <div class="result panel">
+      <div class="head"><h2 class="legend">Result</h2><span id="stale" class="tag edited" hidden>before your last change</span></div>
+      <div id="result" aria-live="polite"><p class="empty">Check holds every setting to its clause and writes nothing. Build makes the card's files in an empty folder.</p></div>
+    </div>
+  </section>
+</main>
+<footer class="dock">
+  <div class="strip">
+    <button id="messages" type="button" aria-expanded="false" aria-controls="log"><span class="lamp"></span>Messages <span id="count" class="tag">0</span></button>
+    <span id="last" class="last"></span>
+  </div>
+  <ol id="log" hidden></ol>
+</footer>
+<div class="status">
+  <span id="lines">0 lines</span><span id="place">line 1</span>
+  <span class="right">board files are written by the command line's build only</span>
+</div>
+</body>
+</html>

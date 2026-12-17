@@ -1,0 +1,77 @@
+# ETSI TS 102 384 V17.0.0 Table A.1, read by tools/cat_conformance.py: item, option, status, mnemonic (the terminal's options)
+1	Capability Configuration parameter	M	O_Cap_Conf
+2	Sustained text	M	O_sust_text
+3	UCS2 coding scheme for Entry	O	O_Ucs2_Entry
+4	Extended Text String	M	O_Ext_Str
+5	Help information	O	O_Help
+6	Icons	O	O_Icons
+7	Class A: Dual Slot	O	O_Dual_Slot
+8	Detachable reader	O	O_Detach_Rdr
+9	Class B: RUN AT	O	O_Run_At
+10	Class C: LAUNCH BROWSER	O	O_LB
+11	Class D: Soft keys	O	O_Soft_key
+12	Class E: B.I.P related to CSD	O	O_BIP_CSD
+13	Screen sizing parameters	O	O_Scr_Siz
+14	Screen Resizing	O	O_Scr_Resiz
+15	UCS2 coding scheme for Display	O	O_Ucs2_Disp
+16	Terminal supporting GPRS	O	O_GPRS
+17	Terminal supporting UDP	O	O_UDP
+18	Terminal supporting TCP	O	O_TCP
+19	Redial in Set Up Call	O	O_Redial
+20	Terminal decision to respond with "No response from user" in finite time	O	O_D_NoResp
+21	Class E: B.I.P related to GPRS	O	O_BIP_GPRS
+22	Terminal supporting Called Party Subaddress	O	O_CP_Subaddr
+23	Immediate response	O	O_Imm_Resp
+24	Variable Timeout	O	O_Duration
+25	Void	-	-
+26	Class F: B.I.P related to local bearer	O	O_BIP_Local
+27	BlueTooth Support	O	O_BT
+28	IrDA Support	O	O_IrDA
+29	RS232 Support	O	O_RS232
+30	USB Support	O	O_USB
+31	WML Browser Support	O	O_WML
+32	XHTML Browser Support	O	O_XHTML
+33	HTML Browser Support	O	O_HTML
+34	CHTML Browser Support	O	O_CHTML
+35	Class G: Battery Data	O	O_Batt
+36	Class H: Multimedia Call support	O	O_Xmedia_Call
+37	Class I: Frame support	O	O_Frames
+38	Class J: Multimedia Support	O	O_MMS
+39	Void	-	-
+40	Void	-	-
+41	UCS2 in Cyrillic	O	O_UCS2_Cyrillic
+42	UCS2 in Chinese	O	O_UCS2_Chinese
+43	UCS2 in Katakana	O	O_UCS2_Katakana
+44	Text attributes - Alignment left	O	O_TAT_AL
+45	Text attributes - Alignment center	O	O_TAT_AC
+46	Text attributes - Alignment right	O	O_TAT_AR
+47	Text attributes - Font size normal	O	O_TAT_FSN
+48	Text attributes - Font size large	O	O_TAT_FSL
+49	Text attributes - Font size small	O	O_TAT_FSS
+50	Text attributes - Style normal	O	O_TAT_SN
+51	Text attributes - Style bold	O	O_TAT_SB
+52	Text attributes - Style italic	O	O_TAT_SI
+53	Text attributes - Style underlined	O	O_TAT_SU
+54	Text attributes - Style strikethrough	O	O_TAT_SS
+55	Text attributes - Style text foreground colour	O	O_TAT_STFC
+56	Text attributes - Style text background colour	O	O_TAT_STFB
+57	Terminal supporting "+CGMI" in combination with Run AT Command	O	O_+CGMI
+58	Class E: Terminal supports TCP, UICC in Server Mode	O	O_TCP_UICC_ServerMode
+59	Terminal supports selection of default item in Select Item	O	O_Select_Item_Default_Item
+60	Preferred buffer size supported by the terminal for Open Channel command is greater than 0 byte and less than 65 535 bytes	O	O_BUFFER_SIZE
+61	Class E: Terminal supports TCP, Terminal in Server Mode	O	O_TCP_Terminal_ServerMode
+62	Class E: Terminal supports UDP, Terminal in Server Mode	O	O_UDP_Terminal_ServerMode
+63	Class K: Terminal Applications	O	O_Terminal_Applications
+64	Class L: Proactive command: ACTIVATE	O	O_Activate
+65	Class M: Event download: HCI connectivity event	O	O_HCI_Connectivity_Event
+66	Class O: Broadcast Network Information	O	O_Broadcast_Network
+67	Terminal supports display capability	C001	O_No_Type_ND
+68	Terminal supports keypad	C001	O_No_Type_NK
+69	Terminal supports audio alerting	C001	O_No_Type_NA
+70	Terminal supports speech call	C001	O_No_Type_NS
+71	Terminal supports multiple languages	C001	O_No_Type_NL
+72	Class R: Contactless State Change/Request	O	O_CL_State_CR
+73	Confirmation parameters supported for OPEN CHANNEL - Terminal Server Mode	O	O_Terminal_ServerMode_Confirm_Param
+74	Direct communication channel supported for OPEN CHANNEL - Terminal Server Mode	O	O_Direct_Com_Channel
+75	Class S: Terminal supports CAT over modem interface	O	O_CAT_Modem_Interface
+76	Class AM: Terminal supports LSI command with "UICC Platform Reset" mode	O	O_LSI_Platform_Reset

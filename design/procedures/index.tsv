@@ -1,0 +1,45 @@
+# The procedure tables: the document's procedures read step by step, one table each. sgp33: the
+# SGP.33-1 v1.2 Table 5 rows whose recorded sequences (tests/conformance/sgp33_v1.2_sequences.tsv)
+# the table holds; tests/test_procedures.py fails when one of their sequences is cited by no row.
+# tools/procedures.py checks the tables and every file:line they cite.
+file	document	version	clause	title	pages	sgp33
+sgp22_v2.7_3.1.3.3_profile_installation.tsv	GSMA SGP.22	v2.7	3.1.3.3, 5.5.1 to 5.5.5	Sub-procedure Profile Installation, with the ES8+ functions	p079-p083, p176-p183	4.2.3.2.1,4.2.4.2.1,4.2.5.2.1,4.2.6.2.1,4.2.7.2.1,4.2.11.2.1
+sgp22_v2.7_3.1.2_common_mutual_authentication.tsv	GSMA SGP.22	v2.7	3.1.2, 5.7.7, 5.7.13	Common Mutual Authentication Procedure	p061-p066, p203, p212-p214	4.2.12.2.1,4.2.18.2.1,4.2.18.2.2,4.2.18.2.4,4.2.18.2.5,4.2.18.2.6,4.2.18.2.8
+sgp22_v2.7_3.1.3_download.tsv	GSMA SGP.22	v2.7	3.1.3, 3.1.3.1, 3.1.3.2, 3.1.5, 5.7.5, 5.7.14	Profile Download and Installation: Download Rejection, Download Confirmation, error handling	p066-p079, p082-p083, p200-p202, p214-p216	4.2.8.2.1,4.2.10.2.1,4.2.10.2.2,4.2.10.2.4,4.2.19.2.1,4.2.19.2.2,4.2.19.2.4,4.2.11.2.4
+sgp32_v1.3_3.2.3.1_direct_download.tsv	GSMA SGP.32	v1.3	3.2.3.1	Direct Profile Download	p051-p057	-
+sgp32_v1.3_3.2.3.2_indirect_download.tsv	GSMA SGP.32	v1.3	3.2.3.2	Indirect Profile Download	p057-p065	-
+sgp32_v1.3_3.2.3.3_cancel_indirect.tsv	GSMA SGP.32	v1.3	3.2.3.3, 3.2.3.4	Cancel Session Procedure for Indirect and for Direct Profile Download	p065-p068	-
+sgp32_v1.3_3.1_eim_ipa_communication.tsv	GSMA SGP.32	v1.3	3.1.1.1, 3.1.1.2, 3.1.2	eIM and IPA Communication: eIM Package Retrieval and Injection, Secure Connection Establishment	p045-p050	-
+sgp32_v1.3_3.3_euicc_package.tsv	GSMA SGP.32	v1.3	3.3.1, 3.3.2	Generic eUICC Package Download and Execution; Profile Rollback Procedure	p068-p075	4.2.24.2.2,4.2.28.2.1.1,4.2.28.2.2.1,4.2.28.2.2.2,4.2.28.2.2.3
+sgp32_v1.3_3.4.1_enable_profile.tsv	GSMA SGP.32	v1.3	3.4.1	Enable Profile	p075-p076	4.2.31.2.1,4.2.31.2.2
+sgp32_v1.3_3.4.2_disable_profile.tsv	GSMA SGP.32	v1.3	3.4.2	Disable Profile	p076-p078	4.2.32.2.1,4.2.32.2.2
+sgp32_v1.3_3.4.3_delete_profile.tsv	GSMA SGP.32	v1.3	3.4.3	Delete Profile	p078-p080	4.2.33.2.1,4.2.33.2.2
+sgp32_v1.3_3.4.4_configure_immediate_eim.tsv	GSMA SGP.32	v1.3	3.4.4	Configure by eIM of Immediate Profile Enabling	p080-p082	-
+sgp32_v1.3_3.4.5_configure_immediate_ipa.tsv	GSMA SGP.32	v1.3	3.4.5	Configure by IPA of Immediate Profile Enabling	p082-p083	4.2.29.2.1,4.2.29.2.2
+sgp32_v1.3_3.4.6_set_fallback.tsv	GSMA SGP.32	v1.3	3.4.6	Setting the Fallback Attribute for the target Profile	p083-p086	-
+sgp32_v1.3_3.4.7_unset_fallback.tsv	GSMA SGP.32	v1.3	3.4.7	Unsetting the Fallback Attribute for the target Profile	p086-p087	-
+sgp32_v1.3_3.5.1_eim_configuration_by_eim.tsv	GSMA SGP.32	v1.3	3.5.1.1 to 3.5.1.4	eIM Configuration Data managed by eIM: addition, deletion, update, list	p088-p092	4.2.36.2.1,4.2.36.2.2,4.2.37.2.1,4.2.37.2.2,4.2.38.2.1,4.2.38.2.2,4.2.39.2.1
+sgp32_v1.3_3.5.2_eim_configuration_by_ipa.tsv	GSMA SGP.32	v1.3	3.5.2.1 to 3.5.2.3	eIM Configuration Data managed by IPA: initial addition, deletion of all, reading	p093-p096	4.2.25.2.1,4.2.25.2.2,4.2.30.2.1
+sgp32_v1.3_3.6_error_handling.tsv	GSMA SGP.32	v1.3	3.6	Error handling within an RSP session	p096	-
+sgp32_v1.3_3.7_notification_delivery.tsv	GSMA SGP.32	v1.3	3.7	Notification Delivery to Notification Receivers	p096-p098	-
+sgp32_v1.3_3.8_initialisation.tsv	GSMA SGP.32	v1.3	3.8.1 to 3.8.5	IoT Device and eUICC Initialisation, ISD-R Selection and IPAe Activation, Triggering of the IPAe	p098-p100	4.2.1.2.1
+sgp32_v1.3_3.9_smds.tsv	GSMA SGP.32	v1.3	3.9.1 to 3.9.3	SM-DS Use: Event Registration, Retrieval, Deletion	p100-p104	-
+sgp32_v1.3_5.9_es10b.tsv	GSMA SGP.32	v1.3	5.8.1, 5.9.1 to 5.9.25	ES10a and ES10b functions (IPA -- eUICC)	p123-p152	4.2.9.2.1,4.2.20.2.1,4.2.20.2.2.2,4.2.21.2.1,4.2.22.2.1,4.2.23.2.1,4.2.26.2.1,4.2.26.2.2,4.2.27.2.1,4.2.27.2.2,4.2.15.2.1.1,4.2.15.2.1.2,4.2.16.2.1.1,4.2.16.2.1.2
+sgp32_v1.3_4_data_elements.tsv	GSMA SGP.32	v1.3	4.1 to 4.4	Data Elements: IPA Capabilities, eIM Supported Protocol, eIM Identifier, Profile MetaData	p104-p109	-
+sgp32_v1.3_5.4_5.5_es6_es8.tsv	GSMA SGP.32	v1.3	5.4.1, 5.4.2, 5.5	ES6 ConnectivityParametersUpdateByOperator and UpdateMetadata; ES8+	p115-p120	-
+sgp32_v1.3_5.13_esep.tsv	GSMA SGP.32	v1.3	5.13.1 to 5.13.11	ESep (eIM -- eUICC)	p153-p156	4.2.34.2.1,4.2.34.2.2,4.2.35.2.1
+sgp32_v1.3_5.14_esipa.tsv	GSMA SGP.32	v1.3	5.14.1 to 5.14.8	ESipa (eIM -- IPA)	p156-p176	-
+sgp32_v1.3_5_server_functions.tsv	GSMA SGP.32	v1.3	5.1 to 5.3, 5.6, 5.7, 5.10 to 5.12	The functions between servers, and the IPA's ES9+ and ES11	p109-p123, p152-p153	-
+sgp22_v2.7_3.2.1_enable_profile.tsv	GSMA SGP.22	v2.7	3.2.1, 5.7.16	Enable Profile	p093-p097	-
+sgp22_v2.7_3.4_initialisation.tsv	GSMA SGP.22	v2.7	3.4.1 to 3.4.4	Device and eUICC Initialisation, RSP Device Capabilities, eUICC File Structure	p111-p113	-
+sgp22_v2.7_3.5_notifications.tsv	GSMA SGP.22	v2.7	3.5	Notifications	p113-p117	-
+sgp22_v2.7_3.1.1_3.6_servers.tsv	GSMA SGP.22	v2.7	3.1.1, 3.1.6, 3.6.1 to 3.6.3	Profile Download Initiation, Profile Lifecycle at SM-DP+, SM-DS Event Registration, Retrieval and Deletion	p057-p061, p083-p086, p117-p123	-
+sgp22_v3.1_3.2.1_3.2.2_enable_disable_mep.tsv	GSMA SGP.22	v3.1	3.2.1, 3.2.2	Enable Profile and Disable Profile with the eSIM Ports (MEP)	p116-p127	-
+sgp22_v3.1_3.6.4_event_checking.tsv	GSMA SGP.22	v3.1	3.6.4, 3.6.5	Event Checking; Push Service Registration	p161-p166	-
+sgp22_v3.1_3.7.1_3.7.2_rpm_initiation_download.tsv	GSMA SGP.22	v3.1	3.7.1, 3.7.2	RPM Initiation; RPM Download	p167-p174	-
+sgp22_v3.1_3.7.3_rpm_execution.tsv	GSMA SGP.22	v3.1	3.7.3, 3.7.3.1 to 3.7.3.6	RPM Execution	p174-p189	-
+sgp22_v3.1_3.8_operator_management.tsv	GSMA SGP.22	v3.1	3.8.1, 3.8.2	Remote Management by the Operator: Metadata Update via ES6, Pending Operation Alerting	p189-p193	-
+sgp22_v3.1_3.11_device_change_recovery.tsv	GSMA SGP.22	v3.1	3.11.1, 3.11.2	Device Change; Profile Recovery	p197-p211	-
+sgp22_v3.1_3.0.1_common_mutual_authentication.tsv	GSMA SGP.22	v3.1	3.0.1	Common Mutual Authentication Procedure (v3.1)	p080-p086	-
+sgp22_v3.1_3.0.2_common_cancel_session.tsv	GSMA SGP.22	v3.1	3.0.2, 3.0.3	Common Cancel Session Procedure; RSP Sessions and Error Handling (v3.1)	p086-p092	-
+sgp22_v3.1_3.6.2_event_retrieval.tsv	GSMA SGP.22	v3.1	3.6.2	Event Retrieval (v3.1)	p153-p158	-

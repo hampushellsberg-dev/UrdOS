@@ -1,0 +1,10 @@
+# TS 101 220 v19 Annex D, Table D.1 (Remote File Management Applications), read by tools/ota_tables.py: first TAR, last TAR, application, data format.
+B00000	B00000	UICC Shared File System	compact
+B00002	B0000F	UICC Shared File System	compact
+B00010	B0001F	SIM File System	compact
+B00001	B00001	ADF	compact
+B00020	B0011F	ADF	compact
+B00120	B0012F	UICC Shared File System	expanded or automatic
+B00130	B0013F	SIM File System	expanded or automatic
+B00140	B001FF	ADF	expanded or automatic
+B00200	B0FFFF	RFU	RFU

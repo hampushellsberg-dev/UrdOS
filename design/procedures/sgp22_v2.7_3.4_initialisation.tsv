@@ -1,0 +1,14 @@
+# GSMA SGP.22 v2.7 clause 3.4 Device and eUICC Initialisation: 3.4.1 eUICC Initialisation, 3.4.2
+# RSP Device Capabilities (Table 7), 3.4.3 eUICC File Structure, 3.4.4 Device Setup (the
+# LPA's); SGP.32 v1.3 clauses 3.8.1 and 3.8.3 make 3.4.1 and 3.4.3 the IoT eUICC's. Pages 111 to 113.
+step	actor	receives	checks	produces	results	page	verdict	code	test
+3.4.1	eUICC	-	-	"The eUICC SHALL indicate its support of eUICC functionality in ATR Global Interface byte": TB3 b2	-	p111	card	core/src/atr.c:102-111 (eUICC-related functions)	tests/test_conf_atr.c:test_global_interface_bytes
+3.4.1	eUICC	-	-	"The eUICC initialisation SHALL follow the procedure as defined in ETSI TS 102 221"; with no Enabled Profile the limited file system and a TERMINAL PROFILE that offers REFRESH (UICC Reset)	-	p111	card	core/src/card.c:630-635 (A start of the card on its platform)	tests/test_es10c.c:test_refresh_at_the_reset; tests/test_card.c:test_atr
+3.4.2	eUICC	-	-	the Terminal Capability bit in the MF's FCP; tag '83' of 'A9': b1 LUId, b2 LPDd, b3 LDSd	-	p111-p112	card	core/src/fcp.c:268-269 (terminal_capability); core/src/isdr.c:108-110 (URDOS_DEVICE_LUID)	tests/test_terminal.c:test_terminal_capability
+3.4.2	ISD-R	an ES10a, ES10b or ES10c function	ES10c only with LUId, ES10b with LPDd, ES10a with LDSd declared (the IPAd's declaration of SGP.32 v1.3 clause 3.8.2 opens the SGP.32 set)	'69 85'	-	p112	card	core/src/isdr.c:2054-2055 (URDOS_SW_CONDITIONS_NOT_SATISFIED)	tests/test_isdr.c:test_gate_table
+3.4.2	ISD-R	Device capabilities b4 to b8 of v3.1 (LUIe on SCWS, metadata update alerting, Enterprise, E4E, LPR)	-	-	-	p112	row A96	-	-
+3.4.3	eUICC	-	-	with no Enabled Profile a default file system with at least the MF; EF UMPC at the MF; the files not modifiable by ES6	-	p112	card	core/src/pkg_files.c:820 (EF UMPC)	tests/test_package_install.py:main
+3.4.3	eUICC	EF ENV-CLASSES in a Profile Package	"SHALL be ignored by the eUICC when installing the Profile"	-	-	p112	card	core/src/pkg_files.c:471-480 (FID_ENV_CLASSES)	tests/test_pkg_t20.c:test_others
+3.4.3	eUICC	EF UMPC in a Profile Package	the second byte of the default file modified by the Profile's when enabled, the other bytes ignored; the whole file when the default has none	-	-	p112	row A330	core/src/pkg_files.c:820 (EF UMPC); core/src/files.c:142-146 (urdos_umpc_t_op)	tests/test_admin19.c:test_umpc
+3.4.3	eUICC	an enabled Profile	-	the Profile's file system with the MF-level EFs above	-	p113	card	core/src/pkg_files.c:820 (EF UMPC)	tests/test_package_install.py:main
+3.4.4	LPA	-	-	Device setup and power-on Profile discovery (the Default SM-DP+, the Root SM-DS, the Activation Code)	-	p113	others	-	-
